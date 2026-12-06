@@ -65,7 +65,7 @@ def render(out):
             a.bar(np.r_[np.arange(6), np.arange(6) + 6.6], p[cat], bottom=bot, width=.85, color=colors[cat], lw=0); bot += p[cat].to_numpy()
         a.set_ylim(0, 100); a.set_yticks([0, 50, 100], ['0%', '50%', '100%']); a.set_xticks(np.r_[np.arange(6), np.arange(6) + 6.6], agel * 2, rotation=90, fontsize=5)
         a.set_xlim(-.6, 12.2); S.clean(a, ('left',)); a.tick_params(axis='x', length=0, pad=1); a.tick_params(axis='y', labelsize=5.5)
-        a.set_title(name + ('*' if m == 'Pfert' else ''), fontsize=6.6, pad=2); S.label(f, x0 - .035, y0 - .035, 'bcde'[j], 10)
+        a.set_title(name, fontsize=6.6, pad=2); S.label(f, x0 - .035, y0 - .035, 'bcde'[j], 10)
         f.text(x0 + .05, 1 - y0 - .22 - .08, 'Female', fontsize=6, ha='center', va='top'); f.text(x0 + .155, 1 - y0 - .22 - .08, 'Male', fontsize=6, ha='center', va='top')
     # legend: three-colour headers and sub-groups
     lx, ly = .52, .81
@@ -83,7 +83,7 @@ def render(out):
     S.label(f, .01, .80, 'f', 10); S.title(f, .045, .805, 'Factors decomposition', 7.5)
     g = pd.read_csv(DATA/'decomposition_pooled_means.csv').set_index('Age3')
     points = pd.read_csv(DATA/'decomposition_check.csv').set_index(['indicator','comparison'])
-    for j, (m, name, col, unit) in enumerate([('Pfert', 'Mineral P fertilizer*', '#F29A3F', 'g P'), ('GHG', 'Greenhouse gas emissions', '#E84D50', 'kg CO$_2$e')]):
+    for j, (m, name, col, unit) in enumerate([('Pfert', 'Mineral P fertilizer', '#F29A3F', 'g P'), ('GHG', 'Greenhouse gas emissions', '#E84D50', 'kg CO$_2$e')]):
         a = S.ax(f, .115 + j * .155, .858, .11, .085); rows = []
         for aa, bb in [('Young', 'Mid'), ('Mid', 'Elderly')]:
             qa, qb = g.at[aa, 'g'], g.at[bb, 'g']; ia, ib = g.at[aa, m] / qa, g.at[bb, m] / qb

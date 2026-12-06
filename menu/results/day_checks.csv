@@ -1,0 +1,6 @@
+row,result,evidence
+19,Y,verified menu
+49,Y,verified menu
+69,N,infeasible daily relaxation
+99,N,infeasible daily relaxation at each allowed rice amount
+109,Y,verified menu

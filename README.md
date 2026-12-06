@@ -7,8 +7,8 @@ Run the commands below from this directory.
 | Paper item | Files |
 |---|---|
 | Figures 1–4, Figures S1–S7, Tables S1–S10 | [Figure and table index](FIGURE_TABLE_INDEX.csv) lists source CSVs, upstream inputs, code, commands, units and Data S1 worksheet names. |
-| Data S1 | [Source-data workbook](Supplementary_Data_1_source_data.xlsx), with an index and 43 data sheets. |
-| Data S2 | [Menu workbook](menu/Supplementary_Data_2_menus.xlsx), with one-day selections, seven-day dish rotations, weekly outcomes and the 2019 benchmark. |
+| Data S1 | [Source-data workbook](Supplementary_Data_1_source_data.xlsx), with an index and 46 data sheets. |
+| Data S2 | [Menu workbook](menu/Supplementary_Data_2_menus.xlsx), with one-day selections, seven-day dish rotations, weekly outcomes, the 2019 benchmark and the 50 saved weeks from sensitivity tests. |
 | Table 1 | [Food replacement rules](publication/tables/Table_1_pathways.csv), [coded rules](scenario/inputs/scenario_rules.csv) and [basket construction](scenario/code/baskets.py). |
 | Tables S4 and S6 | The [published summary tables](publication/tables/) report means and ranges across 12 equally weighted groups. Data S1 sheets “ST4 NBS” and “ST6 group PIF” give the underlying group values. |
 | Main figure artwork | [Editable SVGs and PNG exports](publication/figures/) for Figures 1–4. |

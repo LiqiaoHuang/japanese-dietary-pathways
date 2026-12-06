@@ -6,6 +6,7 @@ import numpy as np
 import pandas as pd
 from baskets import scenarios, VEG, FRUIT, PULSES, FISH
 from health import DISEASES, compute_pif
+from health_sensitivity import sensitivity_results
 from nutrient_density import reconstruct
 
 MODULE = Path(__file__).resolve().parents[1]
@@ -96,6 +97,11 @@ def build(dest, coefficients=None, plot=True):
     )
     costs = pd.DataFrame(cost, columns=KEY + ["cost_JPY", "delta_JPY"])
     save(baskets, dest, "scenario_baskets")
+    sensitivity, group_sensitivity = sensitivity_results(
+        baskets, MAIN, read("dose_response_functions"), read("sensitivity_functions"),
+        pd.concat([read("dose_response_knots"), read("sensitivity_knots")], ignore_index=True))
+    save(sensitivity, dest, "PIF_sensitivity")
+    save(group_sensitivity, dest, "PIF_sensitivity_by_group")
     save(components[components.scenario.isin(MAIN)], dest, "main_nutrient_profiles")
     footprints = read("main_food_group_footprints")
     public_means = read("mean_footprint_changes").set_index("scenario")

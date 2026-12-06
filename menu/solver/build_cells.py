@@ -22,9 +22,19 @@ def day():
     def N(r): return 'Y' if 'Y' in (r.feasN, r.feasNE, r.costmin, r.envmin) else r.feasN
     def NE(r):
         if 'Y' in (r.feasNE, r.costmin): return 'Y'
-        if 'N' in (r.feasNE, r.feas, r.feasE) or N(r) == 'N': return 'N'
+        if 'N' in (r.feasNE, r.costmin, r.feas, r.feasE) or N(r) == 'N': return 'N'   # costmin has the same constraints as feasNE
         return '?'
     P['N'] = P.apply(N, axis=1); P['NE'] = P.apply(NE, axis=1)
+    P['NE_initial'] = P['NE']
+    evidence = RES / 'day_checks.csv'
+    if evidence.is_file():
+        checks = pd.read_csv(evidence).set_index('row', verify_integrity=True)
+        target = (P.layer == 'basket') & P.row.isin(checks.index)
+        assert target.sum() == len(checks) and checks.result.isin(['Y', 'N']).all()
+        followup = P.loc[target, 'row'].map(checks.result)
+        assert (P.loc[target, 'NE'].eq('?') | P.loc[target, 'NE'].eq(followup)).all()
+        P.loc[target, 'NE'] = followup
+        P.loc[target & (P.NE == 'Y'), 'N'] = 'Y'
     P.to_csv(RES / 'feasibility_by_cell.csv', index=False, encoding='utf-8-sig')
     todo = P[(P.layer == 'basket') & (P.scenario != '2019')][['row', 'layer', 'scenario']]
     todo.to_csv(RES / 'week_todo.csv', index=False)

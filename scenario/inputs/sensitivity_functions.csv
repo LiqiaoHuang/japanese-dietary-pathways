@@ -1,0 +1,12 @@
+outcome,exposure,NHNS_ids,models,dose_g_day,estimate,cap_g_day,doi
+CHD,fruit,"39,40,41,42,43",separate_incidence_FV,,,,10.1093/ije/dyw319
+CHD,vegetables,"25,26,27,28,29,30,31,32,33,34,35",separate_incidence_FV,,,,10.1093/ije/dyw319
+Stroke,fruit,"39,40,41,42,43",separate_incidence_FV,,,,10.1093/ije/dyw319
+Stroke,vegetables,"25,26,27,28,29,30,31,32,33,34,35",separate_incidence_FV,,,,10.1093/ije/dyw319
+CHD,legumes,"19,23",Afshin_legumes,57.142857142857146,0.86,100,10.3945/ajcn.113.076901
+CHD,red_meat,"61,62,64",add_red_CHD|expanded_pairs,100,1.15,,10.1080/10408398.2017.1392288
+Stroke,red_meat,"61,62,64",expanded_pairs,100,1.12,,10.1080/10408398.2017.1392288
+Stroke,processed_meat,63,expanded_pairs,50,1.17,,10.1080/10408398.2017.1392288
+Stroke,fish,"48,49,50,51,52,56,57",fish_stroke_CRC|expanded_pairs,100,0.86,130,10.1080/10408398.2017.1392288
+Colorectal cancer,fish,"48,49,50,51,52,56,57",fish_stroke_CRC|expanded_pairs,50,0.96,,10.1002/ijc.31198
+Type 2 diabetes,poultry,"65,66",add_poultry_T2D|expanded_pairs,100,1.08,,10.1016/S2213-8587(24)00179-7

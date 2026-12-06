@@ -67,6 +67,10 @@ def caps_for(i, layer, pattern):
     if scen in ['PSC', 'VGT', 'VGN']: caps[~IT[scen.lower()].astype(bool).values] = 0
     if layer == 'basket':
         t = gmat(A['target_grams'][i]); caps[(gmat(GR)[:, t == 0] > 1e-10).any(1)] = 0
+        # dishes containing any food in the eight groups that the pathway removes (e.g. processed meat under Flex)
+        foods = np.concatenate([np.arange(a - 1, b) for a, b in GIX])
+        zero = foods[(A['target_grams'][i][foods] == 0) & (A['base_grams'][i][foods] > 0)]
+        caps[(GR[:, zero] > 1e-10).any(1)] = 0
     return caps
 
 

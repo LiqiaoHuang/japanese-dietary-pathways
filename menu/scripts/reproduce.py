@@ -1,4 +1,4 @@
-"""Recreate Fig. 4, Supplementary Tables 8–9 and the four numerical menu sheets."""
+"""Recreate Fig. 4, Supplementary Tables 8–9 and the menu data sheets."""
 import argparse
 import os
 from pathlib import Path
@@ -78,6 +78,32 @@ def table9(one_day):
             'Pescatarian NBS', 'Pescatarian largest footprint change (%)']
     return pd.DataFrame(rows, columns=cols).round(1)
 
+def sensitivity(records, cells):
+    """Status counts of the further sensitivity analyses in the note to Supplementary Table 8 (solver/sensitivity_extra.py)."""
+    runs = pd.read_csv(records / 'sensitivity.csv')
+    assert not runs.duplicated(['task', 'row']).any()
+    unresolved = cells[cells.feasNE == '?'].row
+    assert set(runs[runs.task == 'feasNE_1800'].row) == set(unresolved)
+    runs = runs.assign(sex=runs.sex.map(SEX), result=runs.status.map({'optimal': 'Y', 'time_limit': 'Y', 'infeasible': 'N', 'undetermined': '?'}))
+    runs['best'] = runs['result']
+    # A longer run or a separate model with identical constraints can settle a timeout.
+    long_day = runs.task.eq('feasNE_1800')
+    official = runs.loc[long_day, 'row'].map(cells.set_index('row').NE)
+    resolved = official.isin(['Y', 'N'])
+    existing = runs.loc[official[resolved].index, 'result']
+    assert (existing.eq('?') | existing.eq(official[resolved])).all()
+    runs.loc[official[resolved].index, 'best'] = official[resolved]
+    checks_path = records / 'sensitivity_checks.csv'
+    if checks_path.is_file():
+        for check in pd.read_csv(checks_path).itertuples():
+            hit = runs.task.eq(check.task) & runs.row.eq(check.row)
+            assert hit.sum() == 1 and runs.loc[hit, 'best'].iloc[0] in ('?', check.result)
+            runs.loc[hit, 'best'] = check.result
+    grouped = ['analysis', 'task', 'sex']
+    def counts(column):
+        return runs.groupby([*grouped, column]).size().unstack(fill_value=0).reindex(columns=['Y','N','?'], fill_value=0)
+    return counts('result').join(counts('best').set_axis(['best_Y','best_N','best_undetermined'],axis=1)).reset_index()
+
 def workbook_tables(records, cells, one_day):
     week_days = pd.read_csv(records / 'week_menus.csv').query("layer == 'basket'")
     week = pd.read_csv(records / 'week_summary.csv')
@@ -93,16 +119,27 @@ def workbook_tables(records, cells, one_day):
     runs = one_day[one_day.status.isin(SUCCESS)]
     day = runs[(runs.layer == 'basket') & runs.row.isin(hit) & runs.objective.isin(['costmin','feasNE'])]
     day = day.assign(priority=day.objective.map({'costmin': 0, 'feasNE': 1})).sort_values('priority').drop_duplicates('row')
-    assert len(day) == len(hit)
+    witness_file = records / 'day_witnesses.csv'
+    if witness_file.is_file():
+        missing = hit[~hit.isin(day.row)]
+        witnesses = pd.read_csv(witness_file).query('row in @missing').assign(
+            layer='basket', objective='verified')
+        day = pd.concat([day, witnesses], ignore_index=True)
+    assert set(day.row) == set(hit) and day.row.is_unique
     pat = runs[(runs.layer == 'pattern') & (runs.objective == 'envmin')]
     day = pd.concat([day, pat])
     day = translate(day).rename(columns={'pathway': 'pathway_or_pattern'})
-    day['selection'] = day.objective.map({'costmin':'lowest cost', 'feasNE':'first found', 'envmin':'smallest largest footprint change'})
+    day['selection'] = day.objective.map({'costmin':'lowest cost', 'feasNE':'first found', 'envmin':'smallest largest footprint change','verified':'verified feasible menu'})
     day = day[['layer','sex','age','pathway_or_pattern','selection','breakfast','lunch','dinner','NBS','NBS2019',
                *FOOTPRINTS,'salt_g']].round(2)
     bench = pd.read_csv(records / 'week2019_summary.csv')
     bench = translate(bench[bench.status.isin(SUCCESS)])[[c for c in week_cols if c != 'pathway']].round(2)
-    return {'Seven-day menus': week_days, 'Seven-day summary': week, 'Single-day menus': day, '2019 benchmark': bench}
+    result = {'Seven-day menus': week_days, 'Seven-day summary': week, 'Single-day menus': day, '2019 benchmark': bench}
+    path = records / 'sensitivity_menus.csv'
+    if path.is_file():
+        evidence = translate(pd.read_csv(path))
+        result['Sensitivity menus'] = evidence[['task', *day_columns]].round({'energy':0, 'cost':0})
+    return result
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
@@ -118,6 +155,8 @@ def main():
         stage = Path(temp)
         for name in ('all.csv','week_summary.csv'):
             shutil.copyfile(records / name, stage / name)
+        if (records / 'day_checks.csv').is_file():
+            shutil.copyfile(records / 'day_checks.csv', stage / 'day_checks.csv')
         for layer in ('day','week'):
             run_script('solver/build_cells.py', [layer], dict(env, MENU_OUT=temp))
         ref = pd.read_csv(records / 'day_week_by_cell.csv')
@@ -128,7 +167,10 @@ def main():
     assert len(cells) == 108 and not cells.duplicated(['sex','age','scenario']).any()
     if archived:
         assert cells.wk.value_counts().to_dict() == {'Y':66, 'N':42}
-        assert (cells.NE == '?').sum() == 13
+        assert cells.NE_initial.value_counts().to_dict() == {'N':61, 'Y':37, '?':10}
+        assert cells.NE.value_counts().to_dict() == {'N':63, 'Y':40, '?':5}
+        assert cells.loc[cells.scenario == 'WSK','NE'].value_counts().to_dict() == {'Y':8,'N':4}
+        run_script('solver/check_schedules.py', ['--records', str(records)], dict(env, MENU_OUT=str(dest / 'checks')))
     one_day = pd.read_csv(records / 'all.csv')
     s8, counts = table8(cells, records)
     s8.to_csv(dest / 'Table_S8.csv', index=False)
@@ -142,8 +184,19 @@ def main():
     diag = diagnostics.pivot(index=['sex','age','scenario'], columns='sets', values='status').reset_index()
     diag['sex'] = diag.sex.map(SEX)
     diag.to_csv(dest / 'Table_S8_week_diagnostics.csv', index=False)
+    if (records / 'sensitivity.csv').is_file():
+        extra = sensitivity(records, cells)
+        if archived:
+            n = extra.set_index(['task', 'sex'])[['Y', 'N', '?']]
+            total = n.groupby(level='task').sum()
+            assert total.loc['B_main3'].tolist() == [0, 33, 0]
+            assert n.loc[('nuts_week_all', 'Women')].tolist() == [6, 0, 0] and n.loc[('nuts_week_all', 'Men')].tolist() == [0, 6, 0]
+            assert total.loc['cap_GHG'].tolist() == [1, 63, 2]
+            assert n.loc[('cap_P', 'Women')].tolist() == [30, 0, 2] and n.loc[('cap_P', 'Men')].tolist() == [1, 31, 2]
+        extra.to_csv(dest / 'Table_S8_sensitivity.csv', index=False)
     keys = {'Seven-day menus':['sex','age','pathway','day'], 'Seven-day summary':['sex','age','pathway'],
-            'Single-day menus':['layer','sex','age','pathway_or_pattern'], '2019 benchmark':['sex','age']}
+            'Single-day menus':['layer','sex','age','pathway_or_pattern'], '2019 benchmark':['sex','age'],
+            'Sensitivity menus':['task','sex','age','pathway','day']}
     for sheet,frame in workbook_tables(records,cells,one_day).items():
         columns = keys[sheet]
         assert not frame.duplicated(columns).any()
@@ -154,7 +207,7 @@ def main():
                                           check_dtype=False, check_exact=False, rtol=1e-10, atol=1e-10)
         frame.to_csv(dest / ('Data2_' + sheet.replace(' ','_') + '.csv'), index=False)
     print(f'Wrote Fig. 4 and Tables S8–S9 to {dest}.')
-    if archived: print('All four data sheets match Supplementary Data 2.')
+    if archived: print('All five data sheets match Supplementary Data 2.')
 
 if __name__ == '__main__':
     main()

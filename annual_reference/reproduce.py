@@ -32,10 +32,49 @@ def old_age_weights(source,year,sex):
         w6569=.5
     return w6569,n75/n70
 
+def harmonize(raw,source):
+    """Put the nine survey years on one nutrient basis before the annual indices are compared.
+
+    Niacin: the 2011-2017 tables report niacin and the 2018-2019 tables report niacin equivalents, which add niacin
+    formed from tryptophan. For 2011-2017, niacin equivalents are estimated as niacin + protein (g) / 6, i.e. tryptophan
+    taken as 1% of protein and 60 mg tryptophan counted as 1 mg niacin (Standard Tables of Food Composition in Japan).
+    Supplements and fortified foods: only the 2011 totals include them. Their separately listed amounts are subtracted
+    so that every year counts nutrients from ordinary foods.
+    """
+    raw=raw.copy();keys=['year','sex','age']
+    protein=raw[raw.nutrient.eq('Protein')].set_index(keys).intake
+    niacin=raw.nutrient.eq('Niacin equivalents')&raw.year.le(2017)
+    raw.loc[niacin,'intake']=raw.loc[niacin,'intake'].values+protein.loc[list(zip(*[raw.loc[niacin,k] for k in keys]))].values/6
+    names={'ビタミンE':'Vitamin E','ビタミンB1':'Thiamin','ビタミンB2':'Riboflavin','ビタミンB6':'Vitamin B6',
+           'ビタミンC':'Vitamin C','カルシウム':'Calcium','鉄':'Iron'}
+    extra=[]
+    for sex,suffix in [('Female','3-f'),('Male','2-m')]:
+        workbook=load_workbook(source/f'2011-1-{suffix}.xlsx',read_only=True,data_only=True)
+        rows=list(workbook.worksheets[0].values);workbook.close()
+        header=next(i for i,row in enumerate(rows[:12]) if any(label(v)=='20-29歳' for v in row))
+        cols={}
+        for j,value in enumerate(rows[header]):
+            age=label(value).replace('歳以上','+').removesuffix('歳')
+            if age in AGES or age in ('70-79','80+'):cols.setdefault('70+' if age in ('70-79','80+') else age,[]).append(j)
+        counts=rows[header+2]
+        for row in rows:
+            name=label(row[0]) if row[0] else ''
+            if not (name.startswith('_') and ('補助食品:再掲' in name or '強化食品:再掲' in name)):continue
+            nutrient=names[name[1:name.index('(')]]
+            for age,idx in cols.items():
+                w=np.ones(1) if len(idx)==1 else np.array([float(counts[j]) for j in idx])
+                extra.append((2011,sex,age,nutrient,np.average([float(row[j]) for j in idx],weights=w)))
+    extra=pd.DataFrame(extra,columns=keys+['nutrient','other_sources']).groupby(keys+['nutrient'],as_index=False).sum()
+    assert len(extra)==2*6*len(names)
+    raw=raw.merge(extra,on=keys+['nutrient'],how='left',validate='one_to_one')
+    raw['intake']=raw.intake-raw.other_sources.fillna(0)
+    return raw.drop(columns='other_sources')
+
 def calculate(out):
     source=REPO/'upstream/data/official/nhns'
     base=REPO/'baseline/data'
     _,raw,_=extract(source,pd.read_csv(base/'three_color_mapping.csv'))
+    raw=harmonize(raw,source)
     dri=pd.read_csv(HERE/'dri_2025.csv')
     pieces=[]
     weights=[]

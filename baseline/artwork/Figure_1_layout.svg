@@ -1,0 +1,1704 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="figure-1-publication" data-name="图层_1" version="1.1" viewBox="13.5 42.5 820 883" width="160mm" height="172.292683mm">
+  <title>Dietary composition, estimated ingredient costs and nutrient profiles by age and sex in Japan</title><desc>Food intakes and nutrient indices for twelve age and sex groups in 2011–2019, and estimated 2019 ingredient costs.</desc><defs>
+    <style>
+.st0, .st25, .st26, .st28, .st30 {fill: none;}
+.st38 {fill: #79458b;
+        stroke: #79458b;}
+.st38, .st40, .st41, .st42, .st43, .st44, .st48, .st49, .st51, .st25, .st26, .st28, .st54 {stroke-linejoin: round;}
+.st59 {fill: #92d2e5;}
+.st72, .st73, .st75, .st76, .st77, .st78 {isolation: isolate;}
+.st72, .st73, .st44, .st79, .st78 {fill: #fff;}
+.st72, .st75, .st76, .st78 {font-family: ArialMT, Arial;}
+.st72, .st76 {font-size: 12px;}
+.st73, .st77 {font-family: Arial-BoldMT, Arial;
+        font-size: 14px;
+        font-weight: 700;}
+.st49 {fill: #4388cf;}
+.st40 {stroke: #ffa060;}
+.st86, .st87, .st88, .st25, .st26, .st28, .st54, .st30, .st89 {stroke-width: .8px;}
+.st48 {stroke: #d32e34;}
+.st90, .st89 {fill: #063;}
+.st43 {stroke: #f9db63;}
+.st43 {fill: #f9db63;}
+.st48 {fill: #d32e34;}
+.st75, .st78 {font-size: 10px;}
+.st40 {fill: #ffa060;}
+.st91 {fill: #cd3020;}
+.st92 {fill: #b5b5b5;}
+.st41 {fill: #e99bdb;}
+.st41 {stroke: #e99bdb;}
+.st93 {fill: #c66c61;}
+.st94 {fill: #64bdd6;}
+.st42 {stroke: #7ec5ea;}
+.st42 {fill: #7ec5ea;}
+.st25 {stroke-dasharray: 3 1.3;}
+.st95 {fill: #ff8c32;}
+.st96 {fill: #2183a3;}
+.st97 {fill: #da887b;}
+.st98 {fill: #fbe0d2;}
+.st99 {fill: #8bd76a;}
+.st100 {fill: #ffa600;}
+.st101 {fill: #ffe59b;}
+.st49 {stroke: #4388cf;}
+.st102 {fill: #f1c9c0;}
+.st44, .st86, .st87, .st88, .st25, .st26, .st103, .st54, .st30, .st89 {stroke: #000;}
+.st104 {fill: #3ca1be;}
+.st26, .st30 {stroke-linecap: square;}
+.st105 {fill: #b3e49e;}
+.st86, .st106 {fill: #ee702d;}
+.st107 {fill: #f9f24d;}
+.st118 {clip-path: url(#clippath-61);}
+.st121 {clip-path: url(#clippath-60);}
+.st123 {clip-path: url(#clippath-62);}
+.st126 {clip-path: url(#clippath-63);}
+.st207 {fill: #126780;}
+.st208 {fill: #e8a89b;}
+.st303 {clip-path: url(#clippath-212);}
+.st305 {clip-path: url(#clippath-214);}
+.st306 {clip-path: url(#clippath-211);}
+.st307 {clip-path: url(#clippath-213);}
+.st309 {clip-path: url(#clippath-215);}
+.st311 {clip-path: url(#clippath-216);}
+.st403 {clip-path: url(#clippath-178);}
+.st407 {clip-path: url(#clippath-179);}
+.st409 {clip-path: url(#clippath-176);}
+.st414 {clip-path: url(#clippath-182);}
+.st415 {clip-path: url(#clippath-185);}
+.st416 {clip-path: url(#clippath-181);}
+.st418 {clip-path: url(#clippath-184);}
+.st422 {clip-path: url(#clippath-183);}
+.st423 {clip-path: url(#clippath-180);}
+.st452 {clip-path: url(#clippath-177);}
+.st488 {clip-path: url(#clippath-136);}
+.st489 {clip-path: url(#clippath-139);}
+.st490 {clip-path: url(#clippath-137);}
+.st491 {clip-path: url(#clippath-138);}
+.st493 {fill: #d9efcf;}
+.st494 {fill: #ffc300;}
+.st495 {fill: #bfe6f0;}
+.st496 {fill: #eb4f50;}
+.st497 {fill: #e52e33;}
+.st498 {fill: #ff8c7b;}
+.st87, .st499 {fill: #c90000;}
+.st51 {fill: #cfaadc;
+        stroke: #cfaadc;}
+.st500 {fill: #4aa52c;}
+.st501 {fill: #aa5249;}
+.st502 {fill: #ffb7a6;}
+.st28 {stroke: #999;}
+.st503 {fill: #f8ccc5;}
+.st504 {fill: #ffda56;}
+.st505 {fill: #58c8eb;}
+.st506 {fill: #883c35;}
+</style>
+    <clipPath id="clippath-60">
+      <rect class="st0" x="54.8" y="49" width="230.8" height="61.9"/>
+    </clipPath>
+    <clipPath id="clippath-61">
+      <rect class="st0" x="54.8" y="49" width="230.8" height="61.9"/>
+    </clipPath>
+    <clipPath id="clippath-62">
+      <rect class="st0" x="54.8" y="49" width="230.8" height="61.9"/>
+    </clipPath>
+    <clipPath id="clippath-63">
+      <rect class="st0" x="54.8" y="49" width="230.8" height="61.9"/>
+    </clipPath>
+    <clipPath id="clippath-136">
+      <rect class="st0" x="318.5" y="49" width="230.8" height="61.9"/>
+    </clipPath>
+    <clipPath id="clippath-137">
+      <rect class="st0" x="318.5" y="49" width="230.8" height="61.9"/>
+    </clipPath>
+    <clipPath id="clippath-138">
+      <rect class="st0" x="318.5" y="49" width="230.8" height="61.9"/>
+    </clipPath>
+    <clipPath id="clippath-139">
+      <rect class="st0" x="318.5" y="49" width="230.8" height="61.9"/>
+    </clipPath>
+    <clipPath id="clippath-176">
+      <rect class="st0" x="582.2" y="49" width="230.8" height="61.9"/>
+    </clipPath>
+    <clipPath id="clippath-177">
+      <rect class="st0" x="582.2" y="49" width="230.8" height="61.9"/>
+    </clipPath>
+    <clipPath id="clippath-178">
+      <rect class="st0" x="582.2" y="49" width="230.8" height="61.9"/>
+    </clipPath>
+    <clipPath id="clippath-179">
+      <rect class="st0" x="582.2" y="49" width="230.8" height="61.9"/>
+    </clipPath>
+    <clipPath id="clippath-180">
+      <rect class="st0" x="155.3" y="477.3" width="68" height="91.8"/>
+    </clipPath>
+    <clipPath id="clippath-181">
+      <rect class="st0" x="155.3" y="477.3" width="68" height="91.8"/>
+    </clipPath>
+    <clipPath id="clippath-182">
+      <rect class="st0" x="155.3" y="477.3" width="68" height="91.8"/>
+    </clipPath>
+    <clipPath id="clippath-183">
+      <rect class="st0" x="155.3" y="477.3" width="68" height="91.8"/>
+    </clipPath>
+    <clipPath id="clippath-184">
+      <rect class="st0" x="155.3" y="477.3" width="68" height="91.8"/>
+    </clipPath>
+    <clipPath id="clippath-185">
+      <rect class="st0" x="155.3" y="477.3" width="68" height="91.8"/>
+    </clipPath>
+    <clipPath id="clippath-211">
+      <rect class="st0" x="567.4" y="477.3" width="68" height="91.8"/>
+    </clipPath>
+    <clipPath id="clippath-212">
+      <rect class="st0" x="567.4" y="477.3" width="68" height="91.8"/>
+    </clipPath>
+    <clipPath id="clippath-213">
+      <rect class="st0" x="567.4" y="477.3" width="68" height="91.8"/>
+    </clipPath>
+    <clipPath id="clippath-214">
+      <rect class="st0" x="567.4" y="477.3" width="68" height="91.8"/>
+    </clipPath>
+    <clipPath id="clippath-215">
+      <rect class="st0" x="567.4" y="477.3" width="68" height="91.8"/>
+    </clipPath>
+    <clipPath id="clippath-216">
+      <rect class="st0" x="567.4" y="477.3" width="68" height="91.8"/>
+    </clipPath>
+    </defs>
+  <g id="figure_1">
+    <g id="layout-panel-a-food-group-1">
+      <g id="patch_2" transform="matrix(1 0 0 0.68992248062 0 21.5813953488)">
+        <path class="st79" d="M54.8,340.5h230.7V121.2H54.8V340.5Z"/>
+      </g>
+      <g id="slot-panel-a-food-group-1" data-rect="54.8 105.2 230.7 151.3" data-xlim="-0.975 12.775" data-ylim="0.0 650.0"/><g id="matplotlib.axis_1" transform="translate(0 -84)">
+        <g id="xtick_1">
+          <g id="text_1">
+            <text class="st75" transform="translate(73.7 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">20-29</tspan></text>
+          </g>
+        </g>
+        <g id="xtick_2">
+          <g id="text_2">
+            <text class="st75" transform="translate(90.5 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">30-39</tspan></text>
+          </g>
+        </g>
+        <g id="xtick_3">
+          <g id="text_3">
+            <text class="st75" transform="translate(107.3 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">40-49</tspan></text>
+          </g>
+        </g>
+        <g id="xtick_4">
+          <g id="text_4">
+            <text class="st75" transform="translate(124.1 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">50-59</tspan></text>
+          </g>
+        </g>
+        <g id="xtick_5">
+          <g id="text_5">
+            <text class="st75" transform="translate(140.8 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">60-69</tspan></text>
+          </g>
+        </g>
+        <g id="xtick_6">
+          <g id="text_6">
+            <text class="st75" transform="translate(157.6 360.4) rotate(-90) translate(-1.399 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">70+</tspan></text>
+          </g>
+        </g>
+        <g id="xtick_7">
+          <g id="text_7">
+            <text class="st75" transform="translate(187.8 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">20-29</tspan></text>
+          </g>
+        </g>
+        <g id="xtick_8">
+          <g id="text_8">
+            <text class="st75" transform="translate(204.6 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">30-39</tspan></text>
+          </g>
+        </g>
+        <g id="xtick_9">
+          <g id="text_9">
+            <text class="st75" transform="translate(221.4 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">40-49</tspan></text>
+          </g>
+        </g>
+        <g id="xtick_10">
+          <g id="text_10">
+            <text class="st75" transform="translate(238.2 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">50-59</tspan></text>
+          </g>
+        </g>
+        <g id="xtick_11">
+          <g id="text_11">
+            <text class="st75" transform="translate(255 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">60-69</tspan></text>
+          </g>
+        </g>
+        <g id="xtick_12">
+          <g id="text_12">
+            <text class="st75" transform="translate(271.7 360.4) rotate(-90) translate(-1.399 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">70+</tspan></text>
+          </g>
+        </g>
+      </g>
+      <g id="matplotlib.axis_2">
+        <g id="ytick_1" transform="translate(0 -84)">
+          <g id="line2d_13">
+            <path id="mfceb8fa952" class="st54" d="M54.8,340.5h-2.7"/>
+          </g>
+          <g id="text_13">
+            <text class="st75" transform="translate(43.5 344) translate(-1.112 0)" style="font-size:12px"><tspan x="0" y="0">0</tspan></text>
+          </g>
+        </g>
+        <g id="ytick_2" transform="translate(0 -63.06976744)">
+          <g id="line2d_14">
+            <path id="mfceb8fa9521" data-name="mfceb8fa952" class="st54" d="M54.8,273h-2.7"/>
+          </g>
+          <g id="text_14">
+            <text class="st75" transform="translate(32.4 276.6) translate(-3.336 0)" style="font-size:12px"><tspan x="0" y="0">200</tspan></text>
+          </g>
+        </g>
+        <g id="ytick_3" transform="translate(0 -42.13953488)">
+          <g id="line2d_15">
+            <path id="mfceb8fa9522" data-name="mfceb8fa952" class="st54" d="M54.8,205.5h-2.7"/>
+          </g>
+          <g id="text_15">
+            <text class="st75" transform="translate(32.4 209.1) translate(-3.336 0)" style="font-size:12px"><tspan x="0" y="0">400</tspan></text>
+          </g>
+        </g>
+        <g id="ytick_4" transform="translate(0 -21.20930233)">
+          <g id="line2d_16">
+            <path id="mfceb8fa9523" data-name="mfceb8fa952" class="st54" d="M54.8,138h-2.7"/>
+          </g>
+          <g id="text_16">
+            <text class="st75" transform="translate(32.4 141.6) translate(-3.336 0)" style="font-size:12px"><tspan x="0" y="0">600</tspan></text>
+          </g>
+        </g>
+        <g id="text_17" transform="translate(0 -50)">
+          <text class="st75" transform="translate(-2.2 0) translate(27.3 273.9) rotate(-90) translate(-7.107 0)" style="font-size:11.65px"><tspan x="0" y="0">Food intake (g/day)</tspan></text>
+        </g>
+      </g>
+      <g id="patch_63" transform="matrix(1 0 0 0.68992248062 0 21.5813953488)">
+        <path class="st30" d="M54.8,340.5V121.2"/>
+      </g>
+      <g id="patch_64" transform="translate(0 -84)">
+        <path class="st30" d="M54.8,340.5h230.7"/>
+      </g>
+      <g id="text_18" transform="translate(0 -84)">
+        <g id="patch_65">
+          <path class="st88" d="M99.3,339.9h27.6v-15.1h-27.6V339.9Z"/>
+        </g>
+        <text class="st78" transform="translate(102.3 335)"><tspan x="0" y="0">Male</tspan></text>
+      </g>
+      <g id="text_19" transform="translate(0 -84)">
+        <g id="patch_66">
+          <path class="st88" d="M207.5,339.9h39.4v-15.1h-39.4V339.9Z"/>
+        </g>
+        <text class="st78" transform="translate(210.5 335)"><tspan x="0" y="0">Female</tspan></text>
+      </g>
+      <g id="legend_1" transform="translate(0 -84)">
+        <g id="patch_67">
+          <path class="st91" d="M59.6,386.7h8.5v-7h-8.5V386.7Z"/>
+        </g>
+        <g id="text_20">
+          <text class="st75" transform="translate(72.6 386.7)" style="font-size:11.25px"><tspan x="0" y="0">Meat</tspan></text>
+        </g>
+        <g id="patch_68">
+          <path class="st505" d="M59.6,400.8h8.5v-7h-8.5V400.8Z"/>
+        </g>
+        <g id="text_21">
+          <text class="st75" transform="translate(72.6 400.8)" style="font-size:11.25px"><tspan x="0" y="0">Seafood</tspan></text>
+        </g>
+        <g id="patch_69">
+          <path class="st496" d="M59.6,415h8.5v-7h-8.5V415Z"/>
+        </g>
+        <g id="text_22">
+          <text class="st75" transform="translate(72.6 415)" style="font-size:11.25px"><tspan x="0" y="0">Eggs</tspan></text>
+        </g>
+        <g id="patch_70">
+          <path class="st498" d="M120.9,386.7h8.5v-7h-8.5V386.7Z"/>
+        </g>
+        <g id="text_23">
+          <text class="st75" transform="translate(133.9 386.7)" style="font-size:11.25px"><tspan x="0" y="0">Soy products</tspan></text>
+        </g>
+        <g id="patch_71">
+          <path class="st502" d="M120.9,401h8.5v-7h-8.5V401Z"/>
+        </g>
+        <g id="text_24">
+          <text class="st75" transform="translate(133.9 401)" style="font-size:11.25px"><tspan x="0" y="0">Milk and dairy</tspan></text>
+        </g>
+      </g>
+    </g>
+    <g id="panel-a-heading-1">
+      <g id="patch_72" transform="matrix(1 0 0 0.741518578352 0 12.6655896607)">
+        <g class="st121">
+          <path class="st499" d="M110.2,110.9h175.3v-61.9H110.2V110.9Z"/>
+        </g>
+      </g>
+      <g id="patch_73" transform="matrix(1 0 0 0.741518578352 0 12.6655896607)">
+        <g class="st118">
+          <path class="st101" d="M57.5,109.7h22v-27.9h-22V109.7Z"/>
+        </g>
+      </g>
+      <g id="patch_74" transform="matrix(1 0 0 0.741518578352 0 12.6655896607)">
+        <g class="st123">
+          <path class="st493" d="M83.4,109.7h21.9v-27.9h-21.9V109.7Z"/>
+        </g>
+      </g>
+      <g id="patch_75" transform="matrix(1 0 0 0.741518578352 0 12.6655896607)">
+        <g class="st126">
+          <path class="st503" d="M57.5,77.5h22v-27.8h-22V77.5Z"/>
+        </g>
+      </g>
+      <g id="text_25" transform="translate(0 -8)">
+        <text class="st73" transform="translate(132.1 83.5)"><tspan x="0" y="0">Body-building foods</tspan></text>
+      </g>
+      <g id="text_26" transform="translate(0 -4.988691438)">
+        <g id="patch_76">
+          <path class="st87" d="M86.4,73.1h14.3v-17h-14.3V73.1Z"/>
+        </g>
+        <text class="st72" transform="translate(89.5 68.3)"><tspan x="0" y="0">B</tspan></text>
+      </g>
+    </g>
+    <g id="layout-panel-a-food-group-2">
+      <g id="patch_77" transform="matrix(1 0 0 0.68992248062 0 21.5813953488)">
+        <path class="st79" d="M318.5,340.5h230.7V121.2h-230.7V340.5Z"/>
+      </g>
+      <g id="slot-panel-a-food-group-2" data-rect="318.5 105.2 230.7 151.3" data-xlim="-0.975 12.775" data-ylim="0.0 650.0"/><g id="matplotlib.axis_3" transform="translate(0 -84)">
+        <g id="xtick_13">
+          <g id="text_27">
+            <text class="st75" transform="translate(337.4 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">20-29</tspan></text>
+          </g>
+        </g>
+        <g id="xtick_14">
+          <g id="text_28">
+            <text class="st75" transform="translate(354.2 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">30-39</tspan></text>
+          </g>
+        </g>
+        <g id="xtick_15">
+          <g id="text_29">
+            <text class="st75" transform="translate(371 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">40-49</tspan></text>
+          </g>
+        </g>
+        <g id="xtick_16">
+          <g id="text_30">
+            <text class="st75" transform="translate(387.8 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">50-59</tspan></text>
+          </g>
+        </g>
+        <g id="xtick_17">
+          <g id="text_31">
+            <text class="st75" transform="translate(404.6 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">60-69</tspan></text>
+          </g>
+        </g>
+        <g id="xtick_18">
+          <g id="text_32">
+            <text class="st75" transform="translate(421.3 360.4) rotate(-90) translate(-1.399 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">70+</tspan></text>
+          </g>
+        </g>
+        <g id="xtick_19">
+          <g id="text_33">
+            <text class="st75" transform="translate(451.6 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">20-29</tspan></text>
+          </g>
+        </g>
+        <g id="xtick_20">
+          <g id="text_34">
+            <text class="st75" transform="translate(468.3 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">30-39</tspan></text>
+          </g>
+        </g>
+        <g id="xtick_21">
+          <g id="text_35">
+            <text class="st75" transform="translate(485.1 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">40-49</tspan></text>
+          </g>
+        </g>
+        <g id="xtick_22">
+          <g id="text_36">
+            <text class="st75" transform="translate(501.9 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">50-59</tspan></text>
+          </g>
+        </g>
+        <g id="xtick_23">
+          <g id="text_37">
+            <text class="st75" transform="translate(518.7 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">60-69</tspan></text>
+          </g>
+        </g>
+        <g id="xtick_24">
+          <g id="text_38">
+            <text class="st75" transform="translate(535.5 360.4) rotate(-90) translate(-1.399 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">70+</tspan></text>
+          </g>
+        </g>
+      </g>
+      <g id="matplotlib.axis_4">
+        <g id="ytick_5" transform="translate(0 -84)">
+          <g id="line2d_29">
+            <path id="mfceb8fa9524" data-name="mfceb8fa952" class="st54" d="M318.5,340.5h-2.7"/>
+          </g>
+          <g id="text_39">
+            <text class="st75" transform="translate(307.2 344) translate(-1.112 0)" style="font-size:12px"><tspan x="0" y="0">0</tspan></text>
+          </g>
+        </g>
+        <g id="ytick_6" transform="translate(0 -63.06976744)">
+          <g id="line2d_30">
+            <path id="mfceb8fa9525" data-name="mfceb8fa952" class="st54" d="M318.5,273h-2.7"/>
+          </g>
+          <g id="text_40">
+            <text class="st75" transform="translate(296.1 276.6) translate(-3.336 0)" style="font-size:12px"><tspan x="0" y="0">200</tspan></text>
+          </g>
+        </g>
+        <g id="ytick_7" transform="translate(0 -42.13953488)">
+          <g id="line2d_31">
+            <path id="mfceb8fa9526" data-name="mfceb8fa952" class="st54" d="M318.5,205.5h-2.7"/>
+          </g>
+          <g id="text_41">
+            <text class="st75" transform="translate(296.1 209.1) translate(-3.336 0)" style="font-size:12px"><tspan x="0" y="0">400</tspan></text>
+          </g>
+        </g>
+        <g id="ytick_8" transform="translate(0 -21.20930233)">
+          <g id="line2d_32">
+            <path id="mfceb8fa9527" data-name="mfceb8fa952" class="st54" d="M318.5,138h-2.7"/>
+          </g>
+          <g id="text_42">
+            <text class="st75" transform="translate(296.1 141.6) translate(-3.336 0)" style="font-size:12px"><tspan x="0" y="0">600</tspan></text>
+          </g>
+        </g>
+        <g id="text_43" transform="translate(0 -50)">
+          <text class="st75" transform="translate(-2.2 0) translate(291 273.9) rotate(-90) translate(-7.107 0)" style="font-size:11.65px"><tspan x="0" y="0">Food intake (g/day)</tspan></text>
+        </g>
+      </g>
+      <g id="patch_150" transform="matrix(1 0 0 0.68992248062 0 21.5813953488)">
+        <path class="st30" d="M318.5,340.5V121.2"/>
+      </g>
+      <g id="patch_151" transform="translate(0 -84)">
+        <path class="st30" d="M318.5,340.5h230.7"/>
+      </g>
+      <g id="text_44" transform="translate(0 -84)">
+        <g id="patch_152">
+          <path class="st88" d="M363,339.9h27.6v-15.1h-27.6V339.9Z"/>
+        </g>
+        <text class="st78" transform="translate(366 335)"><tspan x="0" y="0">Male</tspan></text>
+      </g>
+      <g id="text_45" transform="translate(0 -84)">
+        <g id="patch_153">
+          <path class="st88" d="M471.3,339.9h39.3v-15.1h-39.3V339.9Z"/>
+        </g>
+        <text class="st78" transform="translate(474.3 335)"><tspan x="0" y="0">Female</tspan></text>
+      </g>
+      <g id="legend_2" transform="translate(0 -84)">
+        <g id="patch_154">
+          <path class="st106" d="M323.3,386.6h8.5v-7h-8.5V386.6Z"/>
+        </g>
+        <g id="text_46">
+          <text class="st75" transform="translate(336.3 386.6)" style="font-size:11.25px"><tspan x="0" y="0">Rice</tspan></text>
+        </g>
+        <g id="patch_155">
+          <path class="st95" d="M323.3,400.7h8.5v-7h-8.5V400.7Z"/>
+        </g>
+        <g id="text_47">
+          <text class="st75" transform="translate(336.3 400.7)" style="font-size:11.25px"><tspan x="0" y="0">Bread</tspan></text>
+        </g>
+        <g id="patch_156">
+          <path class="st100" d="M323.3,414.9h8.5v-7h-8.5V414.9Z"/>
+        </g>
+        <g id="text_48">
+          <text class="st75" transform="translate(336.3 414.9)" style="font-size:11.25px"><tspan x="0" y="0">Noodles</tspan></text>
+        </g>
+        <g id="patch_157">
+          <path class="st504" d="M384,386.6h8.5v-7h-8.5V386.6Z"/>
+        </g>
+        <g id="text_49">
+          <text class="st75" transform="translate(397 386.6)" style="font-size:11.25px"><tspan x="0" y="0">Oil</tspan></text>
+        </g>
+        <g id="patch_158">
+          <path class="st107" d="M384,400.8h8.5v-7h-8.5V400.8Z"/>
+        </g>
+        <g id="text_50">
+          <text class="st75" transform="translate(397 400.8)" style="font-size:11.25px"><tspan x="0" y="0">Sugar</tspan></text>
+        </g>
+        <g id="patch_159">
+          <path class="st98" d="M384,415.1h8.5v-7h-8.5V415.1Z"/>
+        </g>
+        <g id="text_51">
+          <text class="st75" transform="translate(397 415.1)" style="font-size:11.25px"><tspan x="0" y="0">Tubers</tspan></text>
+        </g>
+      </g>
+    </g>
+    <g id="panel-a-heading-2">
+      <g id="patch_160" transform="matrix(1 0 0 0.741518578352 0 12.6655896607)">
+        <g class="st488">
+          <path class="st106" d="M373.9,110.9h175.3v-61.9h-175.3V110.9Z"/>
+        </g>
+      </g>
+      <g id="patch_161" transform="matrix(1 0 0 0.741518578352 0 12.6655896607)">
+        <g class="st490">
+          <path class="st101" d="M321.3,109.7h21.9v-27.9h-21.9V109.7Z"/>
+        </g>
+      </g>
+      <g id="patch_162" transform="matrix(1 0 0 0.741518578352 0 12.6655896607)">
+        <g class="st491">
+          <path class="st493" d="M347.1,109.7h21.9v-27.9h-21.9V109.7Z"/>
+        </g>
+      </g>
+      <g id="patch_163" transform="matrix(1 0 0 0.741518578352 0 12.6655896607)">
+        <g class="st489">
+          <path class="st503" d="M321.3,77.5h21.9v-27.8h-21.9V77.5Z"/>
+        </g>
+      </g>
+      <g id="text_52" transform="translate(0 -8)">
+        <text class="st73" transform="translate(396.5 83.5)"><tspan x="0" y="0">Energy-giving foods</tspan></text>
+      </g>
+      <g id="text_53" transform="translate(0 -4.988691438)">
+        <g id="patch_164">
+          <path class="st86" d="M350.5,73.1h13.5v-17h-13.5V73.1Z"/>
+        </g>
+        <text class="st72" transform="translate(353.3 68.3)"><tspan x="0" y="0">E</tspan></text>
+      </g>
+    </g>
+    <g id="layout-panel-a-food-group-3">
+      <g id="patch_165" transform="matrix(1 0 0 0.68992248062 0 21.5813953488)">
+        <path class="st79" d="M582.2,340.5h230.8V121.2h-230.8V340.5Z"/>
+      </g>
+      <g id="slot-panel-a-food-group-3" data-rect="582.2 105.2 230.8 151.3" data-xlim="-0.975 12.775" data-ylim="0.0 650.0"/><g id="matplotlib.axis_5" transform="translate(0 -84)">
+        <g id="xtick_25">
+          <g id="text_54">
+            <text class="st75" transform="translate(601.2 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">20-29</tspan></text>
+          </g>
+        </g>
+        <g id="xtick_26">
+          <g id="text_55">
+            <text class="st75" transform="translate(617.9 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">30-39</tspan></text>
+          </g>
+        </g>
+        <g id="xtick_27">
+          <g id="text_56">
+            <text class="st75" transform="translate(634.7 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">40-49</tspan></text>
+          </g>
+        </g>
+        <g id="xtick_28">
+          <g id="text_57">
+            <text class="st75" transform="translate(651.5 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">50-59</tspan></text>
+          </g>
+        </g>
+        <g id="xtick_29">
+          <g id="text_58">
+            <text class="st75" transform="translate(668.3 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">60-69</tspan></text>
+          </g>
+        </g>
+        <g id="xtick_30">
+          <g id="text_59">
+            <text class="st75" transform="translate(685.1 360.4) rotate(-90) translate(-1.399 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">70+</tspan></text>
+          </g>
+        </g>
+        <g id="xtick_31">
+          <g id="text_60">
+            <text class="st75" transform="translate(715.3 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">20-29</tspan></text>
+          </g>
+        </g>
+        <g id="xtick_32">
+          <g id="text_61">
+            <text class="st75" transform="translate(732.1 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">30-39</tspan></text>
+          </g>
+        </g>
+        <g id="xtick_33">
+          <g id="text_62">
+            <text class="st75" transform="translate(748.8 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">40-49</tspan></text>
+          </g>
+        </g>
+        <g id="xtick_34">
+          <g id="text_63">
+            <text class="st75" transform="translate(765.6 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">50-59</tspan></text>
+          </g>
+        </g>
+        <g id="xtick_35">
+          <g id="text_64">
+            <text class="st75" transform="translate(782.4 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">60-69</tspan></text>
+          </g>
+        </g>
+        <g id="xtick_36">
+          <g id="text_65">
+            <text class="st75" transform="translate(799.2 360.4) rotate(-90) translate(-1.399 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">70+</tspan></text>
+          </g>
+        </g>
+      </g>
+      <g id="matplotlib.axis_6">
+        <g id="ytick_9" transform="translate(0 -84)">
+          <g id="line2d_45">
+            <path id="mfceb8fa9528" data-name="mfceb8fa952" class="st54" d="M582.2,340.5h-2.7"/>
+          </g>
+          <g id="text_66">
+            <text class="st75" transform="translate(570.9 344) translate(-1.112 0)" style="font-size:12px"><tspan x="0" y="0">0</tspan></text>
+          </g>
+        </g>
+        <g id="ytick_10" transform="translate(0 -63.06976744)">
+          <g id="line2d_46">
+            <path id="mfceb8fa9529" data-name="mfceb8fa952" class="st54" d="M582.2,273h-2.7"/>
+          </g>
+          <g id="text_67">
+            <text class="st75" transform="translate(559.8 276.6) translate(-3.336 0)" style="font-size:12px"><tspan x="0" y="0">200</tspan></text>
+          </g>
+        </g>
+        <g id="ytick_11" transform="translate(0 -42.13953488)">
+          <g id="line2d_47">
+            <path id="mfceb8fa95210" data-name="mfceb8fa952" class="st54" d="M582.2,205.5h-2.7"/>
+          </g>
+          <g id="text_68">
+            <text class="st75" transform="translate(559.8 209.1) translate(-3.336 0)" style="font-size:12px"><tspan x="0" y="0">400</tspan></text>
+          </g>
+        </g>
+        <g id="ytick_12" transform="translate(0 -21.20930233)">
+          <g id="line2d_48">
+            <path id="mfceb8fa95211" data-name="mfceb8fa952" class="st54" d="M582.2,138h-2.7"/>
+          </g>
+          <g id="text_69">
+            <text class="st75" transform="translate(559.8 141.6) translate(-3.336 0)" style="font-size:12px"><tspan x="0" y="0">600</tspan></text>
+          </g>
+        </g>
+        <g id="text_70" transform="translate(0 -50)">
+          <text class="st75" transform="translate(-2.2 0) translate(554.7 273.9) rotate(-90) translate(-7.107 0)" style="font-size:11.65px"><tspan x="0" y="0">Food intake (g/day)</tspan></text>
+        </g>
+      </g>
+      <g id="patch_202" transform="matrix(1 0 0 0.68992248062 0 21.5813953488)">
+        <path class="st30" d="M582.2,340.5V121.2"/>
+      </g>
+      <g id="patch_203" transform="translate(0 -84)">
+        <path class="st30" d="M582.2,340.5h230.8"/>
+      </g>
+      <g id="text_71" transform="translate(0 -84)">
+        <g id="patch_204">
+          <path class="st88" d="M626.7,339.9h27.7v-15.1h-27.7V339.9Z"/>
+        </g>
+        <text class="st78" transform="translate(629.7 335)"><tspan x="0" y="0">Male</tspan></text>
+      </g>
+      <g id="text_72" transform="translate(0 -84)">
+        <g id="patch_205">
+          <path class="st88" d="M735,339.9h39.3v-15.1h-39.3V339.9Z"/>
+        </g>
+        <text class="st78" transform="translate(738 335)"><tspan x="0" y="0">Female</tspan></text>
+      </g>
+      <g id="legend_3" transform="translate(0 -84)">
+        <g id="patch_206">
+          <path class="st500" d="M587.1,386.6h8.5v-7h-8.5V386.6Z"/>
+        </g>
+        <g id="text_73">
+          <text class="st75" transform="translate(600.1 386.6)" style="font-size:11.25px"><tspan x="0" y="0">Vegetables</tspan></text>
+        </g>
+        <g id="patch_207">
+          <path class="st105" d="M587.1,400.8h8.5v-7h-8.5V400.8Z"/>
+        </g>
+        <g id="text_74">
+          <text class="st75" transform="translate(600.1 400.8)" style="font-size:11.25px"><tspan x="0" y="0">Fruits</tspan></text>
+        </g>
+        <g id="patch_208">
+          <path class="st99" d="M660.5,386.6h8.5v-7h-8.5V386.6Z"/>
+        </g>
+        <g id="text_75">
+          <text class="st75" transform="translate(673.5 386.6)" style="font-size:11.25px"><tspan x="0" y="0">Mushrooms</tspan></text>
+        </g>
+      </g>
+    </g>
+    <g id="panel-a-heading-3">
+      <g id="patch_209" transform="matrix(1 0 0 0.741518578352 0 12.6655896607)">
+        <g class="st409">
+          <path class="st90" d="M637.6,110.9h175.4v-61.9h-175.4V110.9Z"/>
+        </g>
+      </g>
+      <g id="patch_210" transform="matrix(1 0 0 0.741518578352 0 12.6655896607)">
+        <g class="st452">
+          <path class="st101" d="M585,109.7h21.9v-27.9h-21.9V109.7Z"/>
+        </g>
+      </g>
+      <g id="patch_211" transform="matrix(1 0 0 0.741518578352 0 12.6655896607)">
+        <g class="st403">
+          <path class="st493" d="M610.8,109.7h21.9v-27.9h-21.9V109.7Z"/>
+        </g>
+      </g>
+      <g id="patch_212" transform="matrix(1 0 0 0.741518578352 0 12.6655896607)">
+        <g class="st407">
+          <path class="st503" d="M585,77.5h21.9v-27.8h-21.9V77.5Z"/>
+        </g>
+      </g>
+      <g id="text_76" transform="translate(0 -8)">
+        <text class="st73" transform="translate(653.9 83.5)"><tspan x="0" y="0">Body-regulating foods</tspan></text>
+      </g>
+      <g id="text_77" transform="translate(0 -4.988691438)">
+        <g id="patch_213">
+          <path class="st89" d="M613.8,73.1h14.3v-17h-14.3V73.1Z"/>
+        </g>
+        <text class="st72" transform="translate(616.6 68.3)"><tspan x="0" y="0">R</tspan></text>
+      </g>
+    </g>
+    <g id="layout-panel-b-cost-rings" transform="translate(0 -84)">
+      <g id="slot-panel-b-cost-rings" data-rect="27.576 462.126 122.048 122.048" data-xlim="-1.035 1.035" data-ylim="-1.035 1.035"/></g>
+    <g id="panel-b-ring-values" transform="translate(0 -84)">
+      <g id="patch_226">
+        <g class="st423">
+          <path class="st102" d="M155.3,486.8h7.3v-6.2h-7.3V486.8Z"/>
+        </g>
+      </g>
+      <g id="patch_227">
+        <g class="st416">
+          <path class="st208" d="M155.3,502.4h7.3v-6.2h-7.3V502.4Z"/>
+        </g>
+      </g>
+      <g id="patch_228">
+        <g class="st414">
+          <path class="st97" d="M155.3,518h7.3v-6.2h-7.3V518Z"/>
+        </g>
+      </g>
+      <g id="patch_229">
+        <g class="st422">
+          <path class="st93" d="M155.3,533.6h7.3v-6.2h-7.3V533.6Z"/>
+        </g>
+      </g>
+      <g id="patch_230">
+        <g class="st418">
+          <path class="st501" d="M155.3,549.2h7.3v-6.2h-7.3V549.2Z"/>
+        </g>
+      </g>
+      <g id="patch_231">
+        <g class="st415">
+          <path class="st506" d="M155.3,564.8h7.3v-6.2h-7.3V564.8Z"/>
+        </g>
+      </g>
+      <g id="text_78">
+        <text class="st75" transform="translate(166.6 486.3) translate(-1 0)" style="font-size:11px"><tspan x="0" y="0">20-29</tspan></text>
+      </g>
+      <g id="text_79">
+        <text class="st75" transform="translate(223.9 486.3)" style="font-size:11px" text-anchor="end"><tspan x="0" y="0" data-cost-panel="b" data-age="20-29"></tspan></text>
+      </g>
+      <g id="text_80">
+        <text class="st75" transform="translate(166.6 501.9) translate(-1 0)" style="font-size:11px"><tspan x="0" y="0">30-39</tspan></text>
+      </g>
+      <g id="text_81">
+        <text class="st75" transform="translate(223.9 501.9)" style="font-size:11px" text-anchor="end"><tspan x="0" y="0" data-cost-panel="b" data-age="30-39"></tspan></text>
+      </g>
+      <g id="text_82">
+        <text class="st75" transform="translate(166.6 517.5) translate(-1 0)" style="font-size:11px"><tspan x="0" y="0">40-49</tspan></text>
+      </g>
+      <g id="text_83">
+        <text class="st75" transform="translate(223.9 517.5)" style="font-size:11px" text-anchor="end"><tspan x="0" y="0" data-cost-panel="b" data-age="40-49"></tspan></text>
+      </g>
+      <g id="text_84">
+        <text class="st75" transform="translate(166.6 533.1) translate(-1 0)" style="font-size:11px"><tspan x="0" y="0">50-59</tspan></text>
+      </g>
+      <g id="text_85">
+        <text class="st75" transform="translate(223.9 533.1)" style="font-size:11px" text-anchor="end"><tspan x="0" y="0" data-cost-panel="b" data-age="50-59"></tspan></text>
+      </g>
+      <g id="text_86">
+        <text class="st75" transform="translate(166.6 548.7) translate(-1 0)" style="font-size:11px"><tspan x="0" y="0">60-69</tspan></text>
+      </g>
+      <g id="text_87">
+        <text class="st75" transform="translate(223.9 548.7)" style="font-size:11px" text-anchor="end"><tspan x="0" y="0" data-cost-panel="b" data-age="60-69"></tspan></text>
+      </g>
+      <g id="text_88">
+        <text class="st75" transform="translate(166.6 564.3) translate(-1 0)" style="font-size:11px"><tspan x="0" y="0">70+</tspan></text>
+      </g>
+      <g id="text_89">
+        <text class="st75" transform="translate(223.9 564.3)" style="font-size:11px" text-anchor="end"><tspan x="0" y="0" data-cost-panel="b" data-age="70+"></tspan></text>
+      </g>
+    </g>
+    <g id="layout-panel-b-food-share" transform="translate(0 -84)">
+      <g id="patch_232">
+        <path class="st79" d="M251.7,582.7h132.3v-119.1h-132.3V582.7Z"/>
+      </g>
+      <g id="slot-panel-b-food-share" data-rect="251.7 463.6 132.3 119.1" data-xlim="-0.52 5.52" data-ylim="0.0 100.0"/><g id="matplotlib.axis_7">
+        <g id="xtick_37">
+          <g id="text_90">
+            <text class="st75" transform="translate(250.1 608.8) rotate(-45) translate(-2.110 0)" style="font-size:11.65px"><tspan x="0" y="0">20-29</tspan></text>
+          </g>
+        </g>
+        <g id="xtick_38">
+          <g id="text_91">
+            <text class="st75" transform="translate(272 608.8) rotate(-45) translate(-2.110 0)" style="font-size:11.65px"><tspan x="0" y="0">30-39</tspan></text>
+          </g>
+        </g>
+        <g id="xtick_39">
+          <g id="text_92">
+            <text class="st75" transform="translate(293.9 608.8) rotate(-45) translate(-2.110 0)" style="font-size:11.65px"><tspan x="0" y="0">40-49</tspan></text>
+          </g>
+        </g>
+        <g id="xtick_40">
+          <g id="text_93">
+            <text class="st75" transform="translate(315.8 608.8) rotate(-45) translate(-2.110 0)" style="font-size:11.65px"><tspan x="0" y="0">50-59</tspan></text>
+          </g>
+        </g>
+        <g id="xtick_41">
+          <g id="text_94">
+            <text class="st75" transform="translate(337.7 608.8) rotate(-45) translate(-2.110 0)" style="font-size:11.65px"><tspan x="0" y="0">60-69</tspan></text>
+          </g>
+        </g>
+        <g id="xtick_42">
+          <g id="text_95">
+            <text class="st75" transform="translate(365.7 602.7) rotate(-45) translate(-1.399 0)" style="font-size:11.65px"><tspan x="0" y="0">70+</tspan></text>
+          </g>
+        </g>
+      </g>
+      <g id="matplotlib.axis_8">
+        <g id="ytick_13">
+          <g id="line2d_55">
+            <path id="mfceb8fa95212" data-name="mfceb8fa952" class="st54" d="M251.7,582.7h-2.7"/>
+          </g>
+          <g id="text_96">
+            <text class="st75" transform="translate(247.6 586.2)" style="font-size:12px" text-anchor="end"><tspan x="0" y="0">0%</tspan></text>
+          </g>
+        </g>
+        <g id="ytick_14">
+          <g id="line2d_56">
+            <path id="mfceb8fa95213" data-name="mfceb8fa952" class="st54" d="M251.7,523.2h-2.7"/>
+          </g>
+          <g id="text_97">
+            <text class="st75" transform="translate(247.6 526.7)" style="font-size:12px" text-anchor="end"><tspan x="0" y="0">50%</tspan></text>
+          </g>
+        </g>
+        <g id="ytick_15">
+          <g id="line2d_57">
+            <path id="mfceb8fa95214" data-name="mfceb8fa952" class="st54" d="M251.7,463.6h-2.7"/>
+          </g>
+          <g id="text_98">
+            <text class="st75" transform="translate(247.6 467.2)" style="font-size:12px" text-anchor="end"><tspan x="0" y="0">100%</tspan></text>
+          </g>
+        </g>
+      </g>
+      <g id="patch_257">
+        <path class="st30" d="M251.7,582.7v-119.1"/>
+      </g>
+      <g id="patch_258">
+        <path class="st30" d="M251.7,582.7h132.3"/>
+      </g>
+    </g>
+    <g id="layout-panel-c-cost-rings" transform="translate(0 -84)">
+      <g id="slot-panel-c-cost-rings" data-rect="439.576 462.126 122.048 122.048" data-xlim="-1.035 1.035" data-ylim="-1.035 1.035"/></g>
+    <g id="panel-c-ring-values" transform="translate(0 -84)">
+      <g id="patch_272">
+        <g class="st306">
+          <path class="st495" d="M567.4,486.8h7.2v-6.2h-7.2V486.8Z"/>
+        </g>
+      </g>
+      <g id="patch_273">
+        <g class="st303">
+          <path class="st59" d="M567.4,502.4h7.2v-6.2h-7.2V502.4Z"/>
+        </g>
+      </g>
+      <g id="patch_274">
+        <g class="st307">
+          <path class="st94" d="M567.4,518h7.2v-6.2h-7.2V518Z"/>
+        </g>
+      </g>
+      <g id="patch_275">
+        <g class="st305">
+          <path class="st104" d="M567.4,533.6h7.2v-6.2h-7.2V533.6Z"/>
+        </g>
+      </g>
+      <g id="patch_276">
+        <g class="st309">
+          <path class="st96" d="M567.4,549.2h7.2v-6.2h-7.2V549.2Z"/>
+        </g>
+      </g>
+      <g id="patch_277">
+        <g class="st311">
+          <path class="st207" d="M567.4,564.8h7.2v-6.2h-7.2V564.8Z"/>
+        </g>
+      </g>
+      <g id="text_104">
+        <text class="st75" transform="translate(578.7 486.3) translate(-1 0)" style="font-size:11px"><tspan x="0" y="0">20-29</tspan></text>
+      </g>
+      <g id="text_105">
+        <text class="st75" transform="translate(636.0 486.3)" style="font-size:11px" text-anchor="end"><tspan x="0" y="0" data-cost-panel="c" data-age="20-29"></tspan></text>
+      </g>
+      <g id="text_106">
+        <text class="st75" transform="translate(578.7 501.9) translate(-1 0)" style="font-size:11px"><tspan x="0" y="0">30-39</tspan></text>
+      </g>
+      <g id="text_107">
+        <text class="st75" transform="translate(636.0 501.9)" style="font-size:11px" text-anchor="end"><tspan x="0" y="0" data-cost-panel="c" data-age="30-39"></tspan></text>
+      </g>
+      <g id="text_108">
+        <text class="st75" transform="translate(578.7 517.5) translate(-1 0)" style="font-size:11px"><tspan x="0" y="0">40-49</tspan></text>
+      </g>
+      <g id="text_109">
+        <text class="st75" transform="translate(636.0 517.5)" style="font-size:11px" text-anchor="end"><tspan x="0" y="0" data-cost-panel="c" data-age="40-49"></tspan></text>
+      </g>
+      <g id="text_110">
+        <text class="st75" transform="translate(578.7 533.1) translate(-1 0)" style="font-size:11px"><tspan x="0" y="0">50-59</tspan></text>
+      </g>
+      <g id="text_111">
+        <text class="st75" transform="translate(636.0 533.1)" style="font-size:11px" text-anchor="end"><tspan x="0" y="0" data-cost-panel="c" data-age="50-59"></tspan></text>
+      </g>
+      <g id="text_112">
+        <text class="st75" transform="translate(578.7 548.7) translate(-1 0)" style="font-size:11px"><tspan x="0" y="0">60-69</tspan></text>
+      </g>
+      <g id="text_113">
+        <text class="st75" transform="translate(636.0 548.7)" style="font-size:11px" text-anchor="end"><tspan x="0" y="0" data-cost-panel="c" data-age="60-69"></tspan></text>
+      </g>
+      <g id="text_114">
+        <text class="st75" transform="translate(578.7 564.3) translate(-1 0)" style="font-size:11px"><tspan x="0" y="0">70+</tspan></text>
+      </g>
+      <g id="text_115">
+        <text class="st75" transform="translate(636.0 564.3)" style="font-size:11px" text-anchor="end"><tspan x="0" y="0" data-cost-panel="c" data-age="70+"></tspan></text>
+      </g>
+    </g>
+    <g id="layout-panel-c-food-share" transform="translate(0 -84)">
+      <g id="patch_278">
+        <path class="st79" d="M663.8,582.7h132.3v-119.1h-132.3V582.7Z"/>
+      </g>
+      <g id="slot-panel-c-food-share" data-rect="663.8 463.6 132.3 119.1" data-xlim="-0.52 5.52" data-ylim="0.0 100.0"/><g id="matplotlib.axis_10">
+        <g id="xtick_43">
+          <g id="text_116">
+            <text class="st75" transform="translate(662.2 608.8) rotate(-45) translate(-2.110 0)" style="font-size:11.65px"><tspan x="0" y="0">20-29</tspan></text>
+          </g>
+        </g>
+        <g id="xtick_44">
+          <g id="text_117">
+            <text class="st75" transform="translate(684.1 608.8) rotate(-45) translate(-2.110 0)" style="font-size:11.65px"><tspan x="0" y="0">30-39</tspan></text>
+          </g>
+        </g>
+        <g id="xtick_45">
+          <g id="text_118">
+            <text class="st75" transform="translate(706 608.8) rotate(-45) translate(-2.110 0)" style="font-size:11.65px"><tspan x="0" y="0">40-49</tspan></text>
+          </g>
+        </g>
+        <g id="xtick_46">
+          <g id="text_119">
+            <text class="st75" transform="translate(727.9 608.8) rotate(-45) translate(-2.110 0)" style="font-size:11.65px"><tspan x="0" y="0">50-59</tspan></text>
+          </g>
+        </g>
+        <g id="xtick_47">
+          <g id="text_120">
+            <text class="st75" transform="translate(749.8 608.8) rotate(-45) translate(-2.110 0)" style="font-size:11.65px"><tspan x="0" y="0">60-69</tspan></text>
+          </g>
+        </g>
+        <g id="xtick_48">
+          <g id="text_121">
+            <text class="st75" transform="translate(777.7 602.7) rotate(-45) translate(-1.399 0)" style="font-size:11.65px"><tspan x="0" y="0">70+</tspan></text>
+          </g>
+        </g>
+      </g>
+      <g id="matplotlib.axis_11">
+        <g id="ytick_21">
+          <g id="line2d_69">
+            <path id="mfceb8fa95215" data-name="mfceb8fa952" class="st54" d="M663.8,582.7h-2.7"/>
+          </g>
+          <g id="text_122">
+            <text class="st75" transform="translate(659.7 586.2)" style="font-size:12px" text-anchor="end"><tspan x="0" y="0">0%</tspan></text>
+          </g>
+        </g>
+        <g id="ytick_22">
+          <g id="line2d_70">
+            <path id="mfceb8fa95216" data-name="mfceb8fa952" class="st54" d="M663.8,523.2h-2.7"/>
+          </g>
+          <g id="text_123">
+            <text class="st75" transform="translate(659.7 526.7)" style="font-size:12px" text-anchor="end"><tspan x="0" y="0">50%</tspan></text>
+          </g>
+        </g>
+        <g id="ytick_23">
+          <g id="line2d_71">
+            <path id="mfceb8fa95217" data-name="mfceb8fa952" class="st54" d="M663.8,463.6h-2.7"/>
+          </g>
+          <g id="text_124">
+            <text class="st75" transform="translate(659.7 467.2)" style="font-size:12px" text-anchor="end"><tspan x="0" y="0">100%</tspan></text>
+          </g>
+        </g>
+      </g>
+      <g id="patch_303">
+        <path class="st30" d="M663.8,582.7v-119.1"/>
+      </g>
+      <g id="patch_304">
+        <path class="st30" d="M663.8,582.7h132.3"/>
+      </g>
+    </g>
+    <g id="layout-panel-d-qi-di" transform="translate(0 -84)">
+      <g id="patch_306">
+        <path class="st79" d="M71.3,976.7h369.7v-330.4H71.3V976.7Z"/>
+      </g>
+      <g id="slot-panel-d-qi-di" data-rect="71.3 646.3 369.7 330.4" data-xlim="1.0 1.5837307756562748" data-ylim="1.0 1.9670743053190596"/><g id="matplotlib.axis_13">
+        <g id="xtick_49">
+          <g id="line2d_77">
+            <path id="m4c2b8c310d" class="st54" d="M71.3,976.7v2.7"/>
+          </g>
+          <g id="text_130">
+            <text class="st75" transform="translate(64.3 989.6) translate(-1.390 0)" style="font-size:12px"><tspan x="0" y="0">1.0</tspan></text>
+          </g>
+        </g>
+        <g id="xtick_50">
+          <g id="line2d_78">
+            <path id="m4c2b8c310d1" data-name="m4c2b8c310d" class="st54" d="M134.6,976.7v2.7"/>
+          </g>
+          <g id="text_131">
+            <text class="st75" transform="translate(127.7 989.6) translate(-1.390 0)" style="font-size:12px"><tspan x="0" y="0">1.1</tspan></text>
+          </g>
+        </g>
+        <g id="xtick_51">
+          <g id="line2d_79">
+            <path id="m4c2b8c310d2" data-name="m4c2b8c310d" class="st54" d="M197.9,976.7v2.7"/>
+          </g>
+          <g id="text_132">
+            <text class="st75" transform="translate(191 989.6) translate(-1.390 0)" style="font-size:12px"><tspan x="0" y="0">1.2</tspan></text>
+          </g>
+        </g>
+        <g id="xtick_52">
+          <g id="line2d_80">
+            <path id="m4c2b8c310d3" data-name="m4c2b8c310d" class="st54" d="M261.3,976.7v2.7"/>
+          </g>
+          <g id="text_133">
+            <text class="st75" transform="translate(254.3 989.6) translate(-1.390 0)" style="font-size:12px"><tspan x="0" y="0">1.3</tspan></text>
+          </g>
+        </g>
+        <g id="xtick_53">
+          <g id="line2d_81">
+            <path id="m4c2b8c310d4" data-name="m4c2b8c310d" class="st54" d="M324.6,976.7v2.7"/>
+          </g>
+          <g id="text_134">
+            <text class="st75" transform="translate(317.7 989.6) translate(-1.390 0)" style="font-size:12px"><tspan x="0" y="0">1.4</tspan></text>
+          </g>
+        </g>
+        <g id="xtick_54">
+          <g id="line2d_82">
+            <path id="m4c2b8c310d5" data-name="m4c2b8c310d" class="st54" d="M387.9,976.7v2.7"/>
+          </g>
+          <g id="text_135">
+            <text class="st75" transform="translate(381 989.6) translate(-1.390 0)" style="font-size:12px"><tspan x="0" y="0">1.5</tspan></text>
+          </g>
+        </g>
+        <g id="text_136">
+          <text class="st75" transform="translate(250.8463 1002.7447) translate(-1.056 0)" style="font-size:12px"><tspan x="0" y="0">QI</tspan></text>
+        </g>
+      </g>
+      <g id="matplotlib.axis_14">
+        <g id="ytick_29">
+          <g id="line2d_83">
+            <path id="mfceb8fa95218" data-name="mfceb8fa952" class="st54" d="M71.3,976.7h-2.7"/>
+          </g>
+          <g id="text_137">
+            <text class="st75" transform="translate(51.7 980.3) translate(-2.780 0)" style="font-size:12px"><tspan x="0" y="0">1.0</tspan></text>
+          </g>
+        </g>
+        <g id="ytick_30">
+          <g id="line2d_84">
+            <path id="mfceb8fa95219" data-name="mfceb8fa952" class="st54" d="M71.3,908.4h-2.7"/>
+          </g>
+          <g id="text_138">
+            <text class="st75" transform="translate(51.7 912) translate(-2.780 0)" style="font-size:12px"><tspan x="0" y="0">1.2</tspan></text>
+          </g>
+        </g>
+        <g id="ytick_31">
+          <g id="line2d_85">
+            <path id="mfceb8fa95220" data-name="mfceb8fa952" class="st54" d="M71.3,840.1h-2.7"/>
+          </g>
+          <g id="text_139">
+            <text class="st75" transform="translate(51.7 843.7) translate(-2.780 0)" style="font-size:12px"><tspan x="0" y="0">1.4</tspan></text>
+          </g>
+        </g>
+        <g id="ytick_32">
+          <g id="line2d_86">
+            <path id="mfceb8fa95221" data-name="mfceb8fa952" class="st54" d="M71.3,771.7h-2.7"/>
+          </g>
+          <g id="text_140">
+            <text class="st75" transform="translate(51.7 775.3) translate(-2.780 0)" style="font-size:12px"><tspan x="0" y="0">1.6</tspan></text>
+          </g>
+        </g>
+        <g id="ytick_33">
+          <g id="line2d_87">
+            <path id="mfceb8fa95222" data-name="mfceb8fa952" class="st54" d="M71.3,703.4h-2.7"/>
+          </g>
+          <g id="text_141">
+            <text class="st75" transform="translate(51.7 707) translate(-2.780 0)" style="font-size:12px"><tspan x="0" y="0">1.8</tspan></text>
+          </g>
+        </g>
+        <g id="text_142">
+          <text class="st75" transform="translate(45.6 871.7) rotate(-90) translate(-9.926 0)" style="font-size:11.65px"><tspan x="0" y="0">DI (higher = less favorable)</tspan></text>
+        </g>
+      </g>
+      <g id="patch_319">
+        <path class="st30" d="M71.3,976.7v-330.4"/>
+      </g>
+      <g id="patch_320">
+        <path class="st30" d="M71.3,976.7h369.7"/>
+      </g>
+      <g id="text_143">
+        <text class="st75" transform="translate(105 738.1)" style="font-size:12px"><tspan x="0" y="0">Ellipses: annual spread (1 SD)</tspan></text>
+      </g>
+      <g id="legend_4">
+        <g id="line2d_88">
+          <path class="st26" d="M109.5,715.1h20"/>
+          <path id="m66c76dcaf0" class="st44" d="M119.5,718.1c.8,0,1.6-.4,2.2-.9.5-.6.8-1.3.8-2.1s-.3-1.6-.8-2.2c-.6-.5-1.4-.8-2.2-.8s-1.5.3-2.1.8c-.5.6-.9,1.4-.9,2.2s.4,1.5.9,2.1C118,717.7,118.7,718.1,119.5,718.1Z"/>
+        </g>
+        <g id="text_144">
+          <text class="st75" transform="translate(133.5 718.6)" style="font-size:11.25px"><tspan x="0" y="0">Female</tspan></text>
+        </g>
+        <g id="line2d_89">
+          <path class="st25" d="M174.9,715.1h20"/>
+          <path id="m35a8c86d1d" class="st103" d="M181.9,718.1h6v-6h-6V718.1Z"/>
+        </g>
+        <g id="text_145">
+          <text class="st75" transform="translate(198.9 718.6)" style="font-size:11.25px"><tspan x="0" y="0">Male</tspan></text>
+        </g>
+      </g>
+      <g id="legend_5">
+        <g id="line2d_90">
+          <path class="st0" d="M111.5,667h20"/>
+          <path id="mafe89049da" class="st40" d="M121.5,669c.6,0,1.1-.2,1.5-.6.3-.4.5-.9.5-1.4s-.2-1.1-.5-1.4c-.4-.4-.9-.6-1.5-.6s-1,.2-1.4.6c-.3.3-.6.8-.6,1.4s.3,1,.6,1.4C120.5,668.8,121,669,121.5,669Z"/>
+        </g>
+        <g id="text_146">
+          <text class="st75" transform="translate(134.5 670.5)" style="font-size:11.25px"><tspan x="0" y="0">20-29</tspan></text>
+        </g>
+        <g id="line2d_91">
+          <path class="st0" d="M111.5,681.1h20"/>
+          <path id="m950e995913" class="st43" d="M121.5,683.1c.6,0,1.1-.2,1.5-.6.3-.3.5-.9.5-1.4s-.2-1-.5-1.4c-.4-.4-.9-.6-1.5-.6s-1,.2-1.4.6c-.3.4-.6.9-.6,1.4s.3,1.1.6,1.4C120.5,682.9,121,683.1,121.5,683.1Z"/>
+        </g>
+        <g id="text_147">
+          <text class="st75" transform="translate(134.5 684.6)" style="font-size:11.25px"><tspan x="0" y="0">30-39</tspan></text>
+        </g>
+        <g id="line2d_92">
+          <path class="st0" d="M111.5,695.3h20"/>
+          <path id="m06849bd534" class="st48" d="M121.5,697.3c.6,0,1.1-.2,1.5-.6.3-.4.5-.9.5-1.4s-.2-1.1-.5-1.5c-.4-.3-.9-.5-1.5-.5s-1,.2-1.4.5c-.3.4-.6.9-.6,1.5s.3,1,.6,1.4C120.5,697.1,121,697.3,121.5,697.3Z"/>
+        </g>
+        <g id="text_148">
+          <text class="st75" transform="translate(134.5 698.8)" style="font-size:11.25px"><tspan x="0" y="0">40-49</tspan></text>
+        </g>
+        <g id="line2d_93">
+          <path class="st0" d="M168.1,667h20"/>
+          <path id="ma961a75e9c" class="st41" d="M178.1,669c.5,0,1.1-.2,1.4-.6.4-.4.6-.9.6-1.4s-.2-1.1-.6-1.4c-.3-.4-.9-.6-1.4-.6s-1,.2-1.4.6c-.4.3-.6.8-.6,1.4s.2,1,.6,1.4C177.1,668.8,177.6,669,178.1,669Z"/>
+        </g>
+        <g id="text_149">
+          <text class="st75" transform="translate(191.1 670.5)" style="font-size:11.25px"><tspan x="0" y="0">50-59</tspan></text>
+        </g>
+        <g id="line2d_94">
+          <path class="st0" d="M168.1,681.1h20"/>
+          <path id="m6708371cb6" class="st42" d="M178.1,683.1c.5,0,1.1-.2,1.4-.6.4-.3.6-.9.6-1.4s-.2-1-.6-1.4c-.3-.4-.9-.6-1.4-.6s-1,.2-1.4.6c-.4.4-.6.9-.6,1.4s.2,1.1.6,1.4C177.1,682.9,177.6,683.1,178.1,683.1Z"/>
+        </g>
+        <g id="text_150">
+          <text class="st75" transform="translate(191.1 684.6)" style="font-size:11.25px"><tspan x="0" y="0">60-69</tspan></text>
+        </g>
+        <g id="line2d_95">
+          <path class="st0" d="M168.1,695.3h20"/>
+          <path id="md905cbcd57" class="st49" d="M178.1,697.3c.5,0,1.1-.2,1.4-.6.4-.4.6-.9.6-1.4s-.2-1.1-.6-1.5c-.3-.3-.9-.5-1.4-.5s-1,.2-1.4.5c-.4.4-.6.9-.6,1.5s.2,1,.6,1.4C177.1,697.1,177.6,697.3,178.1,697.3Z"/>
+        </g>
+        <g id="text_151">
+          <text class="st75" transform="translate(191.1 698.8)" style="font-size:11.25px"><tspan x="0" y="0">70+</tspan></text>
+        </g>
+      </g>
+    </g>
+    <g id="layout-panel-d-nbs-inset" transform="translate(0 -84)">
+      <g id="patch_321">
+        <path class="st79" d="M280.2,783.4h160.3v-129.4h-160.3V783.4Z"/>
+      </g>
+      <g id="matplotlib.axis_15">
+        <g id="xtick_55">
+          <g id="line2d_96">
+            <path id="m4c2b8c310d6" data-name="m4c2b8c310d" class="st54" d="M287.5,783.4v2.7"/>
+          </g>
+          <g id="text_152">
+            <text class="st75" transform="translate(276.7 796.3) translate(-2.223 0)" style="font-size:12px"><tspan x="0" y="0">2011</tspan></text>
+          </g>
+        </g>
+        <g id="xtick_56">
+          <g id="line2d_97">
+            <path id="m4c2b8c310d7" data-name="m4c2b8c310d" class="st54" d="M360.4,783.4v2.7"/>
+          </g>
+          <g id="text_153">
+            <text class="st75" transform="translate(349.2 796.3) translate(-2.224 0)" style="font-size:12px"><tspan x="0" y="0">2015</tspan></text>
+          </g>
+        </g>
+        <g id="xtick_57">
+          <g id="line2d_98">
+            <path id="m4c2b8c310d8" data-name="m4c2b8c310d" class="st54" d="M433.2,783.4v2.7"/>
+          </g>
+          <g id="text_154">
+            <text class="st75" transform="translate(422.1 796.3) translate(-2.224 0)" style="font-size:12px"><tspan x="0" y="0">2019</tspan></text>
+          </g>
+        </g>
+      </g>
+      <g id="matplotlib.axis_16">
+        <g id="ytick_34">
+          <g id="line2d_99">
+            <path id="mfceb8fa95223" data-name="mfceb8fa952" class="st54" d="M280.2,769.7h-2.7"/>
+          </g>
+          <g id="text_155">
+            <text class="st75" transform="translate(263.4 773.2) translate(-2.224 0)" style="font-size:12px"><tspan x="0" y="0">92</tspan></text>
+          </g>
+        </g>
+        <g id="ytick_35">
+          <g id="line2d_100">
+            <path id="mfceb8fa95224" data-name="mfceb8fa952" class="st54" d="M280.2,714.6h-2.7"/>
+          </g>
+          <g id="text_156">
+            <text class="st75" transform="translate(263.4 718.2) translate(-2.224 0)" style="font-size:12px"><tspan x="0" y="0">96</tspan></text>
+          </g>
+        </g>
+        <g id="ytick_36">
+          <g id="line2d_101">
+            <path id="mfceb8fa95225" data-name="mfceb8fa952" class="st54" d="M280.2,659.5h-2.7"/>
+          </g>
+          <g id="text_157">
+            <text class="st75" transform="translate(257.8 663.1) translate(-3.336 0)" style="font-size:12px"><tspan x="0" y="0">100</tspan></text>
+          </g>
+        </g>
+      </g>
+      <g id="slot-panel-d-nbs-inset" data-rect="280.2 654 160.3 129.4" data-xlim="2010.6 2019.4" data-ylim="91.0 100.4"/><g id="patch_322">
+        <path class="st30" d="M280.2,783.4v-129.4"/>
+      </g>
+      <g id="patch_323">
+        <path class="st30" d="M440.5,783.4v-129.4"/>
+      </g>
+      <g id="patch_324">
+        <path class="st30" d="M280.2,783.4h160.3"/>
+      </g>
+      <g id="patch_325">
+        <path class="st30" d="M280.2,654h160.3"/>
+      </g>
+      <g id="text_158">
+        <text class="st75" transform="translate(314.8 650) translate(-9.116 0)" style="font-size:12px"><tspan x="0" y="0">NBS by age and sex</tspan></text>
+      </g>
+    </g>
+    <g id="layout-panel-e-nutrients" transform="translate(0 -84)">
+      <g id="patch_326">
+        <path class="st79" d="M505.6,758.3h218v-103.6h-218V758.3Z"/>
+      </g>
+      <g id="matplotlib.axis_17">
+        <g id="xtick_58">
+          <g id="line2d_102">
+            <path id="m4c2b8c310d9" data-name="m4c2b8c310d" class="st54" d="M519.4,758.3v2.7"/>
+          </g>
+          <g id="text_159">
+            <text class="st75" transform="translate(497.9 788.4) rotate(-36) translate(-2.614 0)" style="font-size:11.65px"><tspan x="0" y="0">Energy</tspan></text>
+          </g>
+        </g>
+        <g id="xtick_59">
+          <g id="line2d_103">
+            <path id="m4c2b8c310d10" data-name="m4c2b8c310d" class="st54" d="M557.5,758.3v2.7"/>
+          </g>
+          <g id="text_160">
+            <text class="st75" transform="translate(526.6 795.3) rotate(-36) translate(-3.667 0)" style="font-size:11.65px"><tspan x="0" y="0">Total fiber</tspan></text>
+          </g>
+        </g>
+        <g id="xtick_60">
+          <g id="line2d_104">
+            <path id="m4c2b8c310d11" data-name="m4c2b8c310d" class="st54" d="M595.6,758.3v2.7"/>
+          </g>
+          <g id="text_161">
+            <text class="st75" transform="translate(570.6 791) rotate(-36) translate(-2.979 0)" style="font-size:11.65px"><tspan x="0" y="0">Calcium</tspan></text>
+          </g>
+        </g>
+        <g id="xtick_61">
+          <g id="line2d_105">
+            <path id="m4c2b8c310d12" data-name="m4c2b8c310d" class="st54" d="M633.7,758.3v2.7"/>
+          </g>
+          <g id="text_162">
+            <text class="st75" transform="translate(596.1 800.2) rotate(-36) translate(-4.264 0)" style="font-size:11.65px"><tspan x="0" y="0">Magnesium</tspan></text>
+          </g>
+        </g>
+        <g id="xtick_62">
+          <g id="line2d_106">
+            <path id="m4c2b8c310d13" data-name="m4c2b8c310d" class="st54" d="M671.8,758.3v2.7"/>
+          </g>
+          <g id="text_163">
+            <text class="st75" transform="translate(641.1 795.1) rotate(-36) translate(-3.575 0)" style="font-size:11.65px"><tspan x="0" y="0">Vitamin C</tspan></text>
+          </g>
+        </g>
+        <g id="xtick_63">
+          <g id="line2d_107">
+            <path id="m4c2b8c310d14" data-name="m4c2b8c310d" class="st54" d="M709.9,758.3v2.7"/>
+          </g>
+          <g id="text_164">
+            <text class="st75" transform="translate(679.2 795.1) rotate(-36) translate(-3.575 0)" style="font-size:11.65px"><tspan x="0" y="0">Vitamin D</tspan></text>
+          </g>
+        </g>
+      </g>
+      <g id="matplotlib.axis_18">
+        <g id="ytick_37">
+          <g id="line2d_108">
+            <path id="mfceb8fa95226" data-name="mfceb8fa952" class="st54" d="M505.6,739.9h-2.7"/>
+          </g>
+          <g id="text_165">
+            <text class="st75" transform="translate(486 743.5) translate(-2.780 0)" style="font-size:12px"><tspan x="0" y="0">0.8</tspan></text>
+          </g>
+        </g>
+        <g id="ytick_38">
+          <g id="line2d_109">
+            <path id="mfceb8fa95227" data-name="mfceb8fa952" class="st54" d="M505.6,714.3h-2.7"/>
+          </g>
+          <g id="text_166">
+            <text class="st75" transform="translate(486 717.9) translate(-2.780 0)" style="font-size:12px"><tspan x="0" y="0">1.0</tspan></text>
+          </g>
+        </g>
+        <g id="ytick_39">
+          <g id="line2d_110">
+            <path id="mfceb8fa95228" data-name="mfceb8fa952" class="st54" d="M505.6,688.7h-2.7"/>
+          </g>
+          <g id="text_167">
+            <text class="st75" transform="translate(486 692.3) translate(-2.780 0)" style="font-size:12px"><tspan x="0" y="0">1.2</tspan></text>
+          </g>
+        </g>
+        <g id="ytick_40">
+          <g id="line2d_111">
+            <path id="mfceb8fa95229" data-name="mfceb8fa952" class="st54" d="M505.6,663.2h-2.7"/>
+          </g>
+          <g id="text_168">
+            <text class="st75" transform="translate(486 666.7) translate(-2.780 0)" style="font-size:12px"><tspan x="0" y="0">1.4</tspan></text>
+          </g>
+        </g>
+        <g id="text_169">
+          <text class="st75" transform="translate(480.1 740.7) rotate(-90) translate(-5.640 0)" style="font-size:11.65px"><tspan x="0" y="0">Reference ratio</tspan></text>
+        </g>
+      </g>
+      <g id="slot-panel-e-nutrients" data-rect="505.6 654.7 218 103.6" data-xlim="-0.36 5.359999999999999" data-ylim="0.6563371377965338 1.4665318375565188"/><g id="patch_327">
+        <path class="st30" d="M505.6,758.3v-103.6"/>
+      </g>
+      <g id="patch_328">
+        <path class="st30" d="M505.6,758.3h218"/>
+      </g>
+      <g id="text_170">
+        <text class="st75" transform="translate(558.9 649.7) translate(-11.227 0)" style="font-size:12px"><tspan x="0" y="0">Young (20–39) vs. others</tspan></text>
+      </g>
+      <g id="legend_6">
+        <g id="LineCollection_3">
+          <path class="st28" d="M524.6,672.3v-10"/>
+        </g>
+        <g id="line2d_116">
+          <path id="m66a08ef74d6" data-name="m66a08ef74d" class="st51" d="M524.6,669.3c.6,0,1.1-.2,1.5-.6.3-.3.5-.9.5-1.4s-.2-1-.5-1.4c-.4-.4-.9-.6-1.5-.6s-1,.2-1.4.6c-.3.4-.6.9-.6,1.4s.3,1.1.6,1.4C523.6,669.1,524.1,669.3,524.6,669.3Z"/>
+        </g>
+        <g id="text_171">
+          <text class="st75" transform="translate(539.1 670.8)" style="font-size:11.25px"><tspan x="0" y="0">Young</tspan></text>
+        </g>
+        <g id="LineCollection_4">
+          <path class="st28" d="M524.6,684.3v-10"/>
+        </g>
+        <g id="line2d_118">
+          <path id="mcf1b940b366" data-name="mcf1b940b36" class="st38" d="M524.6,681.3c.6,0,1.1-.2,1.5-.6.3-.4.5-.9.5-1.4s-.2-1.1-.5-1.4c-.4-.4-.9-.6-1.5-.6s-1,.2-1.4.6c-.3.3-.6.9-.6,1.4s.3,1,.6,1.4C523.6,681.1,524.1,681.3,524.6,681.3Z"/>
+        </g>
+        <g id="text_172">
+          <text class="st75" transform="translate(539.1 682.8)" style="font-size:11.25px"><tspan x="0" y="0">Others</tspan></text>
+        </g>
+      </g>
+    </g>
+    <g id="layout-panel-e-sodium" transform="translate(0 -84)">
+      <g id="patch_329">
+        <path class="st79" d="M767,758.3h57.9v-103.6h-57.9V758.3Z"/>
+      </g>
+      <g id="matplotlib.axis_19">
+        <g id="xtick_64">
+          <g id="line2d_119">
+            <path id="m4c2b8c310d15" data-name="m4c2b8c310d" class="st54" d="M784.9,758.3v2.7"/>
+          </g>
+          <g id="text_173">
+            <text class="st75" transform="translate(775.4 779.7) rotate(-36) translate(-1.399 0)" style="font-size:11.65px"><tspan x="0" y="0">60+</tspan></text>
+          </g>
+        </g>
+        <g id="xtick_65">
+          <g id="line2d_120">
+            <path id="m4c2b8c310d16" data-name="m4c2b8c310d" class="st54" d="M806.9,758.3v2.7"/>
+          </g>
+          <g id="text_174">
+            <text class="st75" transform="translate(786.8 787.4) rotate(-36) translate(-2.476 0)" style="font-size:11.65px"><tspan x="0" y="0">Others</tspan></text>
+          </g>
+        </g>
+      </g>
+      <g id="matplotlib.axis_20">
+        <g id="ytick_41">
+          <g id="line2d_121">
+            <path id="mfceb8fa95230" data-name="mfceb8fa952" class="st54" d="M767,746h-2.7"/>
+          </g>
+          <g id="text_175">
+            <text class="st75" transform="translate(741.8 749.6) translate(-3.892 0)" style="font-size:12px"><tspan x="0" y="0">1.60</tspan></text>
+          </g>
+        </g>
+        <g id="ytick_42">
+          <g id="line2d_122">
+            <path id="mfceb8fa95231" data-name="mfceb8fa952" class="st54" d="M767,725.8h-2.7"/>
+          </g>
+          <g id="text_176">
+            <text class="st75" transform="translate(741.8 729.4) translate(-3.892 0)" style="font-size:12px"><tspan x="0" y="0">1.65</tspan></text>
+          </g>
+        </g>
+        <g id="ytick_43">
+          <g id="line2d_123">
+            <path id="mfceb8fa95232" data-name="mfceb8fa952" class="st54" d="M767,705.6h-2.7"/>
+          </g>
+          <g id="text_177">
+            <text class="st75" transform="translate(741.8 709.1) translate(-3.892 0)" style="font-size:12px"><tspan x="0" y="0">1.70</tspan></text>
+          </g>
+        </g>
+        <g id="ytick_44">
+          <g id="line2d_124">
+            <path id="mfceb8fa95233" data-name="mfceb8fa952" class="st54" d="M767,685.3h-2.7"/>
+          </g>
+          <g id="text_178">
+            <text class="st75" transform="translate(741.8 688.9) translate(-3.892 0)" style="font-size:12px"><tspan x="0" y="0">1.75</tspan></text>
+          </g>
+        </g>
+        <g id="ytick_45">
+          <g id="line2d_125">
+            <path id="mfceb8fa95234" data-name="mfceb8fa952" class="st54" d="M767,665.1h-2.7"/>
+          </g>
+          <g id="text_179">
+            <text class="st75" transform="translate(741.8 668.7) translate(-3.892 0)" style="font-size:12px"><tspan x="0" y="0">1.80</tspan></text>
+          </g>
+        </g>
+        <g id="text_180">
+          <text class="st75" transform="translate(-2.2 0) translate(735.8 729.8) rotate(-90) translate(-3.851 0)" style="font-size:11.65px"><tspan x="0" y="0">Sodium DI</tspan></text>
+        </g>
+      </g>
+      <g id="slot-panel-e-sodium" data-rect="767 654.7 57.9 103.6" data-xlim="-0.82 1.82" data-ylim="1.5696083410172286 1.8258631398060823"/><g id="patch_330">
+        <path class="st30" d="M767,758.3v-103.6"/>
+      </g>
+      <g id="patch_331">
+        <path class="st30" d="M767,758.3h57.9"/>
+      </g>
+      <g id="text_181">
+        <text class="st75" transform="translate(780.6 649.7) translate(-3.056 0)" style="font-size:12px"><tspan x="0" y="0">Elderly</tspan></text>
+      </g>
+    </g>
+    <g id="layout-panel-f-energy_ratio" transform="translate(0 -84)">
+      <g id="patch_332">
+        <path class="st79" d="M505.3,974.8h89.3v-118.4h-89.3V974.8Z"/>
+      </g>
+      <g id="slot-panel-f-energy_adequacy" data-rect="505.3 856.4 89.3 118.4" data-xlim="1.0579217100872924 1.5249597787786073" data-ylim="0.7463633852646152 0.9714889094430814"/><g id="matplotlib.axis_21">
+        <g id="xtick_66">
+          <g id="line2d_128">
+            <path id="m4c2b8c310d17" data-name="m4c2b8c310d" class="st54" d="M532.5,974.8v2.7"/>
+          </g>
+          <g id="text_182">
+            <text class="st75" transform="translate(525.5 987.7) translate(-1.390 0)" style="font-size:12px"><tspan x="0" y="0">1.2</tspan></text>
+          </g>
+        </g>
+        <g id="xtick_67">
+          <g id="line2d_129">
+            <path id="m4c2b8c310d18" data-name="m4c2b8c310d" class="st54" d="M570.7,974.8v2.7"/>
+          </g>
+          <g id="text_183">
+            <text class="st75" transform="translate(563.8 987.7) translate(-1.390 0)" style="font-size:12px"><tspan x="0" y="0">1.4</tspan></text>
+          </g>
+        </g>
+        <g id="text_184">
+          <text class="st75" transform="translate(544.7 998.8) translate(-1.056 0)" style="font-size:12px"><tspan x="0" y="0">QI</tspan></text>
+        </g>
+      </g>
+      <g id="matplotlib.axis_22">
+        <g id="ytick_46">
+          <g id="line2d_130">
+            <path id="mfceb8fa95235" data-name="mfceb8fa952" class="st54" d="M505.3,946.6h-2.7"/>
+          </g>
+          <g id="text_185">
+            <text class="st75" transform="translate(485.7 950.2) translate(-2.780 0)" style="font-size:12px"><tspan x="0" y="0">0.8</tspan></text>
+          </g>
+        </g>
+        <g id="ytick_47">
+          <g id="line2d_131">
+            <path id="mfceb8fa95236" data-name="mfceb8fa952" class="st54" d="M505.3,894h-2.7"/>
+          </g>
+          <g id="text_186">
+            <text class="st75" transform="translate(485.7 897.6) translate(-2.780 0)" style="font-size:12px"><tspan x="0" y="0">0.9</tspan></text>
+          </g>
+        </g>
+      </g>
+      <g id="patch_333">
+        <path class="st30" d="M505.3,974.8v-118.4"/>
+      </g>
+      <g id="patch_334">
+        <path class="st30" d="M505.3,974.8h89.3"/>
+      </g>
+      <g id="text_187">
+        <text class="st75" transform="translate(505.3 842)" style="font-size:12px"><tspan x="0" y="0" data-stat="R2" data-outcome="energy_adequacy"></tspan></text>
+      </g>
+      <g id="text_188">
+        <text class="st75" transform="translate(505.3 853.8)" style="font-size:12px"><tspan x="0" y="0" data-stat="slope" data-outcome="energy_adequacy"></tspan></text>
+      </g>
+      <g id="text_189">
+        <text class="st75" transform="translate(523.2 829.1) translate(-5.391 0)" style="font-size:12px"><tspan x="0" y="0">Energy ratio</tspan></text>
+      </g>
+    </g>
+    <g id="layout-panel-f-fat_DI" transform="translate(0 -84)">
+      <g id="patch_335">
+        <path class="st79" d="M618.9,974.8h89.4v-118.4h-89.4V974.8Z"/>
+      </g>
+      <g id="slot-panel-f-fat_DI" data-rect="618.9 856.4 89.4 118.4" data-xlim="1.0579217100872924 1.5249597787786073" data-ylim="0.7269883597785737 1.0640921650242954"/><g id="matplotlib.axis_23">
+        <g id="xtick_68">
+          <g id="line2d_133">
+            <path id="m4c2b8c310d19" data-name="m4c2b8c310d" class="st54" d="M646.1,974.8v2.7"/>
+          </g>
+          <g id="text_190">
+            <text class="st75" transform="translate(639.1 987.7) translate(-1.390 0)" style="font-size:12px"><tspan x="0" y="0">1.2</tspan></text>
+          </g>
+        </g>
+        <g id="xtick_69">
+          <g id="line2d_134">
+            <path id="m4c2b8c310d20" data-name="m4c2b8c310d" class="st54" d="M684.4,974.8v2.7"/>
+          </g>
+          <g id="text_191">
+            <text class="st75" transform="translate(677.4 987.7) translate(-1.390 0)" style="font-size:12px"><tspan x="0" y="0">1.4</tspan></text>
+          </g>
+        </g>
+        <g id="text_192">
+          <text class="st75" transform="translate(658.3 998.8) translate(-1.056 0)" style="font-size:12px"><tspan x="0" y="0">QI</tspan></text>
+        </g>
+      </g>
+      <g id="matplotlib.axis_24">
+        <g id="ytick_48">
+          <g id="line2d_135">
+            <path id="mfceb8fa95237" data-name="mfceb8fa952" class="st54" d="M618.9,949.2h-2.7"/>
+          </g>
+          <g id="text_193">
+            <text class="st75" transform="translate(599.3 952.8) translate(-2.780 0)" style="font-size:12px"><tspan x="0" y="0">0.8</tspan></text>
+          </g>
+        </g>
+        <g id="ytick_49">
+          <g id="line2d_136">
+            <path id="mfceb8fa95238" data-name="mfceb8fa952" class="st54" d="M618.9,914h-2.7"/>
+          </g>
+          <g id="text_194">
+            <text class="st75" transform="translate(599.3 917.6) translate(-2.780 0)" style="font-size:12px"><tspan x="0" y="0">0.9</tspan></text>
+          </g>
+        </g>
+        <g id="ytick_50">
+          <g id="line2d_137">
+            <path id="mfceb8fa95239" data-name="mfceb8fa952" class="st54" d="M618.9,878.9h-2.7"/>
+          </g>
+          <g id="text_195">
+            <text class="st75" transform="translate(599.3 882.5) translate(-2.780 0)" style="font-size:12px"><tspan x="0" y="0">1.0</tspan></text>
+          </g>
+        </g>
+      </g>
+      <g id="patch_336">
+        <path class="st30" d="M618.9,974.8v-118.4"/>
+      </g>
+      <g id="patch_337">
+        <path class="st30" d="M618.9,974.8h89.4"/>
+      </g>
+      <g id="text_196">
+        <text class="st75" transform="translate(618.9 842)" style="font-size:12px"><tspan x="0" y="0" data-stat="R2" data-outcome="fat_DI"></tspan></text>
+      </g>
+      <g id="text_197">
+        <text class="st75" transform="translate(618.9 853.8)" style="font-size:12px"><tspan x="0" y="0" data-stat="slope" data-outcome="fat_DI"></tspan></text>
+      </g>
+      <g id="text_198">
+        <text class="st75" transform="translate(650 829.1) translate(-2.723 0)" style="font-size:12px"><tspan x="0" y="0">Fat DI</tspan></text>
+      </g>
+    </g>
+    <g id="layout-panel-f-sodium_DI" transform="translate(0 -84)">
+      <g id="patch_338">
+        <path class="st79" d="M732.6,974.8h89.3v-118.4h-89.3V974.8Z"/>
+      </g>
+      <g id="slot-panel-f-sodium_DI" data-rect="732.6 856.4 89.3 118.4" data-xlim="1.0579217100872924 1.5249597787786073" data-ylim="1.4029939944025231 2.020091848187233"/><g id="matplotlib.axis_25">
+        <g id="xtick_70">
+          <g id="line2d_139">
+            <path id="m4c2b8c310d21" data-name="m4c2b8c310d" class="st54" d="M759.7,974.8v2.7"/>
+          </g>
+          <g id="text_199">
+            <text class="st75" transform="translate(752.8 987.7) translate(-1.390 0)" style="font-size:12px"><tspan x="0" y="0">1.2</tspan></text>
+          </g>
+        </g>
+        <g id="xtick_71">
+          <g id="line2d_140">
+            <path id="m4c2b8c310d22" data-name="m4c2b8c310d" class="st54" d="M798,974.8v2.7"/>
+          </g>
+          <g id="text_200">
+            <text class="st75" transform="translate(791 987.7) translate(-1.390 0)" style="font-size:12px"><tspan x="0" y="0">1.4</tspan></text>
+          </g>
+        </g>
+        <g id="text_201">
+          <text class="st75" transform="translate(772 998.8) translate(-1.056 0)" style="font-size:12px"><tspan x="0" y="0">QI</tspan></text>
+        </g>
+      </g>
+      <g id="matplotlib.axis_26">
+        <g id="ytick_51">
+          <g id="line2d_141">
+            <path id="mfceb8fa95240" data-name="mfceb8fa952" class="st54" d="M732.6,937h-2.7"/>
+          </g>
+          <g id="text_202">
+            <text class="st75" transform="translate(713 940.6) translate(-2.780 0)" style="font-size:12px"><tspan x="0" y="0">1.6</tspan></text>
+          </g>
+        </g>
+        <g id="ytick_52">
+          <g id="line2d_142">
+            <path id="mfceb8fa95241" data-name="mfceb8fa952" class="st54" d="M732.6,898.6h-2.7"/>
+          </g>
+          <g id="text_203">
+            <text class="st75" transform="translate(713 902.2) translate(-2.780 0)" style="font-size:12px"><tspan x="0" y="0">1.8</tspan></text>
+          </g>
+        </g>
+        <g id="ytick_53">
+          <g id="line2d_143">
+            <path id="mfceb8fa95242" data-name="mfceb8fa952" class="st54" d="M732.6,860.2h-2.7"/>
+          </g>
+          <g id="text_204">
+            <text class="st75" transform="translate(713 863.8) translate(-2.780 0)" style="font-size:12px"><tspan x="0" y="0">2.0</tspan></text>
+          </g>
+        </g>
+      </g>
+      <g id="patch_339">
+        <path class="st30" d="M732.6,974.8v-118.4"/>
+      </g>
+      <g id="patch_340">
+        <path class="st30" d="M732.6,974.8h89.3"/>
+      </g>
+      <g id="text_205">
+        <text class="st75" transform="translate(732.6 842)" style="font-size:12px"><tspan x="0" y="0" data-stat="R2" data-outcome="sodium_DI"></tspan></text>
+      </g>
+      <g id="text_206">
+        <text class="st75" transform="translate(732.6 853.8)" style="font-size:12px"><tspan x="0" y="0" data-stat="slope" data-outcome="sodium_DI"></tspan></text>
+      </g>
+      <g id="text_207">
+        <text class="st75" transform="translate(753.9 829.1) translate(-4.668 0)" style="font-size:12px"><tspan x="0" y="0">Sodium DI</tspan></text>
+      </g>
+    </g>
+    <g id="line2d_146" transform="translate(0 -84)">
+      <path class="st26" d="M836.9,425.7"/>
+      <path class="st26" d="M12.7,425.7"/>
+    </g>
+    <g id="text_208">
+      <text class="st77" transform="translate(19.5 60.2)"><tspan x="0" y="0">a</tspan></text>
+    </g>
+    <g id="text_209" transform="translate(0 -84)">
+      <text class="st77" transform="translate(19.5 443.1)"><tspan x="0" y="0">b</tspan></text>
+    </g>
+    <g id="text_210" transform="translate(0 -84)">
+      <text class="st76" transform="translate(53.9 440.5)" style="font-size:13px"><tspan x="0" y="0">Female (2019)</tspan></text>
+    </g>
+    <g id="text_211" transform="translate(0 -84)">
+      <text class="st75" transform="translate(35.8 456.9)" style="font-size:12px"><tspan x="0" y="0">Ingredient cost (JPY/person/day)</tspan></text>
+    </g>
+    <g id="text_212" transform="translate(0 -84)">
+      <text class="st75" transform="translate(249.3 456.9)" style="font-size:12px"><tspan x="0" y="0">Cost share by food type</tspan></text>
+    </g>
+    <g id="text_213" transform="translate(0 -84)">
+      <text class="st75" transform="translate(36.2 600.5)" style="font-size:12px"><tspan x="0" y="0">Full ring = JPY 2,000</tspan></text>
+    </g>
+    <g id="text_214" transform="translate(0 -84)">
+      <text class="st77" transform="translate(431.6 443.1)"><tspan x="0" y="0">c</tspan></text>
+    </g>
+    <g id="text_215" transform="translate(0 -84)">
+      <text class="st76" transform="translate(466 440.5)" style="font-size:13px"><tspan x="0" y="0">Male (2019)</tspan></text>
+    </g>
+    <g id="text_216" transform="translate(0 -84)">
+      <text class="st75" transform="translate(447.9 456.9)" style="font-size:12px"><tspan x="0" y="0">Ingredient cost (JPY/person/day)</tspan></text>
+    </g>
+    <g id="text_217" transform="translate(0 -84)">
+      <text class="st75" transform="translate(661.3 456.9)" style="font-size:12px"><tspan x="0" y="0">Cost share by food type</tspan></text>
+    </g>
+    <g id="text_218" transform="translate(0 -84)">
+      <text class="st75" transform="translate(448.3 598.5)" style="font-size:12px"><tspan x="0" y="0">Full ring = JPY 2,000</tspan></text>
+    </g>
+    <g id="text_219" transform="translate(0 -84)">
+      <text class="st77" transform="translate(19.5 649.8)"><tspan x="0" y="0">d</tspan></text>
+    </g>
+    <g id="text_220" transform="translate(0 -84)">
+      <text class="st77" transform="translate(469.8 649.8)"><tspan x="0" y="0">e</tspan></text>
+    </g>
+    <g id="text_222" transform="translate(0 -84)">
+      <text class="st77" transform="translate(469.8 835.1)"><tspan x="0" y="0">f</tspan></text>
+    </g>
+    <g id="legend_7" transform="translate(0 -84)">
+      <g id="patch_341">
+        <path class="st497" d="M210.3,622.9h8v-7h-8V622.9Z"/>
+      </g>
+      <g id="text_223">
+        <text class="st75" transform="translate(222.3 622.9)" style="font-size:11.25px"><tspan x="0" y="0">Body-building</tspan></text>
+      </g>
+      <g id="patch_342">
+        <path class="st494" d="M291.9,622.9h8v-7h-8V622.9Z"/>
+      </g>
+      <g id="text_224">
+        <text class="st75" transform="translate(303.9 622.9)" style="font-size:11.25px"><tspan x="0" y="0">Energy-giving</tspan></text>
+      </g>
+      <g id="patch_343">
+        <path class="st500" d="M374,622.9h8v-7h-8V622.9Z"/>
+      </g>
+      <g id="text_225">
+        <text class="st75" transform="translate(386 622.9)" style="font-size:11.25px"><tspan x="0" y="0">Body-regulating</tspan></text>
+      </g>
+      <g id="patch_344">
+        <path class="st92" d="M465,622.9h8v-7h-8V622.9Z"/>
+      </g>
+      <g id="text_226">
+        <text class="st75" transform="translate(477 622.9)" style="font-size:11.25px"><tspan x="0" y="0">Other foods</tspan></text>
+      </g>
+    </g>
+    </g>
+</svg>

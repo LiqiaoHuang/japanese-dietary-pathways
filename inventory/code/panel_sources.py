@@ -1,6 +1,6 @@
 """Produce private, full-precision group aggregates from the regenerated inventories."""
 import pandas as pd
-from settings import PUBLIC, WORK
+from settings import WORK
 
 GROUPS = {
     'Meat':range(61,70),'Seafood':range(48,61),'Eggs':[70],'Soy products':range(18,24),
@@ -24,6 +24,8 @@ def main():
     food['Age3']=food.Group.map(AGES)
     assert food.Fine.notna().all() and len(food)==98*12
     src=pd.read_csv(WORK/'private/importP_g_per_g.csv').set_index('FoodID')
+    if not src.index.is_unique or not food.FoodID.isin(src.identified_feed.dropna().index).all():
+        raise ValueError("Missing or duplicate product factors for origin-adjusted phosphorus")
     food['Pfert']=food.g*food.FoodID.map(src.IDEA_original_trace)
     food['Pfert_primary']=food.g*food.FoodID.map(src.identified_feed)
     keys=['Gender','Group']
@@ -36,10 +38,12 @@ def main():
     tab.to_csv(dest/'Figure_2_panel_a_group_totals_and_ratios.csv',index=False)
     shares=[]
     for k in BUDGETS:
-        s=food.pivot_table(index=keys,columns='Fine',values=k,aggfunc='sum')
+        column = 'Pfert_primary' if k == 'Pfert' else k
+        s=food.pivot_table(index=keys,columns='Fine',values=column,aggfunc='sum')
         shares.append((s.div(s.sum(axis=1),axis=0)*100).assign(indicator=k).reset_index())
     pd.concat(shares).to_csv(dest/'Figure_2_panels_b-e_food_group_shares_pct.csv',index=False)
-    g=food.groupby(['Age3',*keys])[['g','GHG','Pfert']].sum().groupby('Age3').mean()
+    g=food.groupby(['Age3',*keys])[['g','GHG','Pfert_primary']].sum().groupby('Age3').mean()
+    g=g.rename(columns={'Pfert_primary':'Pfert'})
     rows=[]
     for m in ('Pfert','GHG'):
         for a,b in [('Young','Mid'),('Mid','Elderly')]:

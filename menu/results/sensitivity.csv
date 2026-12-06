@@ -1,0 +1,227 @@
+﻿analysis,task,row,sex,age,scenario,status,NBS,NBS2019,cost,cost2019,GHG_pct,Land_pct,Water_pct,P_pct,GHG_kg,P_g,nuts_g,salt_g,distinct_dishes,short
+budget,cap_GHG,1,女,20-29,Flex,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,2,女,20-29,PSC,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,5,女,20-29,Ani-25,undetermined,,,,,,,,,,,,,,
+budget,cap_GHG,6,女,20-29,Ani-50,time_limit,94.0422,93.7657,624.4047,726.7511,-42.322,-18.8233,-21.6568,-14.0224,1.2614,5.6205,1.0714,8.0095,21.0,"Vitamin D, Riboflavin, Vitamin B12, Calcium"
+budget,cap_GHG,7,女,20-29,Ani-75,undetermined,,,,,,,,,,,,,,
+budget,cap_GHG,9,女,20-29,WSK,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,11,女,30-39,Flex,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,12,女,30-39,PSC,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,15,女,30-39,Ani-25,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,16,女,30-39,Ani-50,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,17,女,30-39,Ani-75,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,19,女,30-39,WSK,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,21,女,40-49,Flex,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,22,女,40-49,PSC,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,25,女,40-49,Ani-25,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,26,女,40-49,Ani-50,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,27,女,40-49,Ani-75,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,29,女,40-49,WSK,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,31,女,50-59,Flex,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,32,女,50-59,PSC,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,35,女,50-59,Ani-25,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,36,女,50-59,Ani-50,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,37,女,50-59,Ani-75,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,39,女,50-59,WSK,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,41,女,60-69,Flex,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,45,女,60-69,Ani-25,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,46,女,60-69,Ani-50,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,49,女,60-69,WSK,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,51,女,70+,Flex,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,55,女,70+,Ani-25,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,56,女,70+,Ani-50,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,59,女,70+,WSK,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,61,男,20-29,Flex,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,62,男,20-29,PSC,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,65,男,20-29,Ani-25,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,66,男,20-29,Ani-50,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,67,男,20-29,Ani-75,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,69,男,20-29,WSK,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,71,男,30-39,Flex,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,72,男,30-39,PSC,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,75,男,30-39,Ani-25,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,76,男,30-39,Ani-50,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,77,男,30-39,Ani-75,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,79,男,30-39,WSK,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,81,男,40-49,Flex,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,82,男,40-49,PSC,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,85,男,40-49,Ani-25,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,86,男,40-49,Ani-50,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,87,男,40-49,Ani-75,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,89,男,40-49,WSK,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,91,男,50-59,Flex,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,92,男,50-59,PSC,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,95,男,50-59,Ani-25,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,96,男,50-59,Ani-50,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,97,男,50-59,Ani-75,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,99,男,50-59,WSK,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,101,男,60-69,Flex,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,102,男,60-69,PSC,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,105,男,60-69,Ani-25,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,106,男,60-69,Ani-50,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,107,男,60-69,Ani-75,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,109,男,60-69,WSK,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,111,男,70+,Flex,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,115,男,70+,Ani-25,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,116,男,70+,Ani-50,infeasible,,,,,,,,,,,,,,
+budget,cap_GHG,119,男,70+,WSK,infeasible,,,,,,,,,,,,,,
+budget,cap_P,1,女,20-29,Flex,time_limit,96.7037,93.7657,764.1706,726.7511,-7.7505,-0.2083,-4.8833,-15.7644,2.0174,5.5066,0.0,7.506,33.0,"Vitamin D, Riboflavin, Vitamin B12, Calcium"
+budget,cap_P,2,女,20-29,PSC,time_limit,99.6873,93.7657,784.6818,726.7511,-13.324,-3.4403,-0.0634,-14.8282,1.8955,5.5678,0.6429,8.3713,24.0,Vitamin B12
+budget,cap_P,5,女,20-29,Ani-25,time_limit,98.6551,93.7657,776.2695,726.7511,-12.7153,-2.8066,-0.0187,-14.2116,1.9088,5.6081,3.0357,7.6986,39.0,"Vitamin D, Riboflavin, Calcium, n-3 fatty acids"
+budget,cap_P,6,女,20-29,Ani-50,time_limit,96.2872,93.7657,734.7148,726.7511,-26.7156,-3.9778,-0.0147,-14.1501,1.6027,5.6121,1.75,8.0159,36.0,"Vitamin D, Riboflavin, Vitamin B12, Calcium"
+budget,cap_P,7,女,20-29,Ani-75,time_limit,94.2875,93.7657,775.1826,726.7511,-21.9805,-6.1914,-3.2186,-14.1,1.7062,5.6154,1.2857,8.0278,30.0,"Vitamin D, Riboflavin, Vitamin B12"
+budget,cap_P,9,女,20-29,WSK,time_limit,93.9145,93.7657,745.2568,726.7511,-7.95,-3.7218,-0.42,-14.0564,2.013,5.6183,0.0,8.378,34.0,"Vitamin D, Vitamin B12, Calcium, Iron"
+budget,cap_P,11,女,30-39,Flex,time_limit,95.1721,94.6341,846.2507,801.6564,-4.9073,-0.1161,-2.7698,-17.1307,2.1046,5.5877,0.0,7.7032,28.0,"Vitamin D, Vitamin K, Riboflavin, Vitamin B12, Calcium"
+budget,cap_P,12,女,30-39,PSC,time_limit,98.8962,94.6341,825.8217,801.6564,-12.1147,-0.1137,-0.4033,-17.9786,1.9451,5.5305,0.0,8.4742,26.0,"Thiamin, Riboflavin, Vitamin B12, Iron"
+budget,cap_P,15,女,30-39,Ani-25,time_limit,98.8044,94.6341,819.5339,801.6564,-15.3958,-0.0032,-1.963,-17.6083,1.8724,5.5555,1.25,8.4338,39.0,"Vitamin D, Riboflavin, Calcium"
+budget,cap_P,16,女,30-39,Ani-50,time_limit,95.2502,94.6341,907.2445,801.6564,-4.2822,-2.0401,-0.0614,-17.3299,2.1184,5.5743,0.3571,7.8117,36.0,"Vitamin D, Vitamin K, Vitamin B12, Calcium"
+budget,cap_P,17,女,30-39,Ani-75,time_limit,95.0736,94.6341,852.1644,801.6564,-17.0716,-0.3667,-2.5759,-16.9336,1.8353,5.601,1.1786,8.197,29.0,"Vitamin D, Riboflavin, Vitamin B12, Calcium"
+budget,cap_P,19,女,30-39,WSK,time_limit,95.7515,94.6341,903.6252,801.6564,-1.5922,-1.7185,-0.1219,-17.2388,2.1779,5.5804,0.5357,8.5907,34.0,"Vitamin D, Vitamin B12"
+budget,cap_P,21,女,40-49,Flex,time_limit,99.0388,95.6254,842.4808,845.6041,-14.1054,-0.3055,-7.7278,-23.1436,2.0879,5.5808,0.0,7.3542,25.0,"Vitamin B12, Calcium, Zinc"
+budget,cap_P,22,女,40-49,PSC,time_limit,99.503,95.6254,827.0941,845.6041,-16.018,-5.2009,-0.1016,-22.5978,2.0414,5.6205,0.0,8.6121,24.0,"Thiamin, Riboflavin, Vitamin B12"
+budget,cap_P,25,女,40-49,Ani-25,time_limit,98.2541,95.6254,836.108,845.6041,-16.9101,-3.0431,-1.3542,-22.5878,2.0197,5.6212,0.2857,7.8394,37.0,"Vitamin D, Calcium, Iron"
+budget,cap_P,26,女,40-49,Ani-50,time_limit,97.5259,95.6254,820.6822,845.6041,-20.9708,-8.5013,-0.4845,-22.6148,1.921,5.6192,0.2857,8.6486,36.0,"Riboflavin, Vitamin B12, Calcium"
+budget,cap_P,27,女,40-49,Ani-75,time_limit,95.8381,95.6254,811.4989,845.6041,-28.9143,-6.8315,-0.0601,-22.7543,1.7279,5.6091,0.0,8.3309,23.0,"Vitamin D, Riboflavin, Vitamin B12"
+budget,cap_P,29,女,40-49,WSK,time_limit,96.6258,95.6254,862.2642,845.6041,-7.8216,-3.0992,-0.0368,-22.7818,2.2406,5.6071,0.2143,8.3375,31.0,"Vitamin D, Vitamin B12, Calcium, Iron"
+budget,cap_P,31,女,50-59,Flex,time_limit,99.0593,97.4937,961.8314,915.7796,-6.8056,-0.3024,-8.5231,-21.659,2.2781,5.6145,0.0714,8.259,26.0,"Vitamin B12, Zinc"
+budget,cap_P,32,女,50-59,PSC,time_limit,100.0,97.4937,858.0635,915.7796,-17.9954,-7.5621,-0.4776,-21.5539,2.0045,5.622,0.0,8.091,22.0,
+budget,cap_P,35,女,50-59,Ani-25,time_limit,97.7475,97.4937,884.3441,915.7796,-13.4245,-10.5769,-1.9559,-22.1092,2.1163,5.5822,0.6429,8.5065,29.0,"Vitamin B12, Calcium"
+budget,cap_P,36,女,50-59,Ani-50,time_limit,98.1527,97.4937,833.457,915.7796,-21.808,-6.5443,-0.166,-21.8844,1.9114,5.5983,0.0,8.508,31.0,"Vitamin D, Riboflavin"
+budget,cap_P,37,女,50-59,Ani-75,time_limit,97.5373,97.4937,844.9135,915.7796,-25.6257,-8.119,-0.2574,-21.7638,1.818,5.607,0.0,8.8712,24.0,"Vitamin D, Riboflavin, Vitamin B12"
+budget,cap_P,39,女,50-59,WSK,time_limit,98.3152,97.4937,965.9554,915.7796,-5.0863,-7.916,-2.1432,-21.6564,2.3201,5.6147,0.2143,9.1411,28.0,"Vitamin D, Vitamin B12, Calcium"
+budget,cap_P,41,女,60-69,Flex,time_limit,99.2073,98.7139,1012.607,1042.1815,-9.6662,-1.559,-4.2643,-27.3278,2.3674,5.576,0.0,9.5619,26.0,Vitamin B12
+budget,cap_P,45,女,60-69,Ani-25,time_limit,98.8313,98.7139,849.381,1042.1815,-20.4141,-12.6481,-1.4027,-26.8122,2.0857,5.6156,0.0,8.9688,23.0,"Vitamin B12, Calcium"
+budget,cap_P,46,女,60-69,Ani-50,undetermined,,,,,,,,,,,,,,
+budget,cap_P,49,女,60-69,WSK,time_limit,99.3199,98.7139,980.1945,1042.1815,-6.2797,-7.416,-0.7788,-26.7541,2.4561,5.62,0.0,8.4708,23.0,"Vitamin D, Calcium"
+budget,cap_P,51,女,70+,Flex,time_limit,100.0,99.4652,960.9756,1017.6883,-9.9887,-0.0403,-1.8447,-23.0123,2.2298,5.6067,0.0,8.8303,24.0,
+budget,cap_P,55,女,70+,Ani-25,time_limit,99.5243,99.4652,886.3079,1017.6883,-17.1143,-6.7673,-0.358,-23.1138,2.0532,5.5994,0.0,8.2322,25.0,Calcium
+budget,cap_P,56,女,70+,Ani-50,undetermined,,,,,,,,,,,,,,
+budget,cap_P,59,女,70+,WSK,time_limit,99.7191,99.4652,981.2598,1017.6883,-6.6999,-6.566,-0.8775,-22.7866,2.3112,5.6232,0.3214,9.3022,32.0,Calcium
+budget,cap_P,61,男,20-29,Flex,infeasible,,,,,,,,,,,,,,
+budget,cap_P,62,男,20-29,PSC,infeasible,,,,,,,,,,,,,,
+budget,cap_P,65,男,20-29,Ani-25,undetermined,,,,,,,,,,,,,,
+budget,cap_P,66,男,20-29,Ani-50,infeasible,,,,,,,,,,,,,,
+budget,cap_P,67,男,20-29,Ani-75,infeasible,,,,,,,,,,,,,,
+budget,cap_P,69,男,20-29,WSK,infeasible,,,,,,,,,,,,,,
+budget,cap_P,71,男,30-39,Flex,time_limit,97.8472,95.6399,1017.6446,939.1975,-9.8365,-5.3639,-12.632,-31.8039,2.4766,5.6142,0.0,9.7051,23.0,"Vitamin D, Riboflavin"
+budget,cap_P,72,男,30-39,PSC,infeasible,,,,,,,,,,,,,,
+budget,cap_P,75,男,30-39,Ani-25,undetermined,,,,,,,,,,,,,,
+budget,cap_P,76,男,30-39,Ani-50,infeasible,,,,,,,,,,,,,,
+budget,cap_P,77,男,30-39,Ani-75,infeasible,,,,,,,,,,,,,,
+budget,cap_P,79,男,30-39,WSK,infeasible,,,,,,,,,,,,,,
+budget,cap_P,81,男,40-49,Flex,infeasible,,,,,,,,,,,,,,
+budget,cap_P,82,男,40-49,PSC,infeasible,,,,,,,,,,,,,,
+budget,cap_P,85,男,40-49,Ani-25,infeasible,,,,,,,,,,,,,,
+budget,cap_P,86,男,40-49,Ani-50,infeasible,,,,,,,,,,,,,,
+budget,cap_P,87,男,40-49,Ani-75,infeasible,,,,,,,,,,,,,,
+budget,cap_P,89,男,40-49,WSK,infeasible,,,,,,,,,,,,,,
+budget,cap_P,91,男,50-59,Flex,infeasible,,,,,,,,,,,,,,
+budget,cap_P,92,男,50-59,PSC,infeasible,,,,,,,,,,,,,,
+budget,cap_P,95,男,50-59,Ani-25,infeasible,,,,,,,,,,,,,,
+budget,cap_P,96,男,50-59,Ani-50,infeasible,,,,,,,,,,,,,,
+budget,cap_P,97,男,50-59,Ani-75,infeasible,,,,,,,,,,,,,,
+budget,cap_P,99,男,50-59,WSK,infeasible,,,,,,,,,,,,,,
+budget,cap_P,101,男,60-69,Flex,infeasible,,,,,,,,,,,,,,
+budget,cap_P,102,男,60-69,PSC,infeasible,,,,,,,,,,,,,,
+budget,cap_P,105,男,60-69,Ani-25,infeasible,,,,,,,,,,,,,,
+budget,cap_P,106,男,60-69,Ani-50,infeasible,,,,,,,,,,,,,,
+budget,cap_P,107,男,60-69,Ani-75,infeasible,,,,,,,,,,,,,,
+budget,cap_P,109,男,60-69,WSK,infeasible,,,,,,,,,,,,,,
+budget,cap_P,111,男,70+,Flex,infeasible,,,,,,,,,,,,,,
+budget,cap_P,115,男,70+,Ani-25,infeasible,,,,,,,,,,,,,,
+budget,cap_P,116,男,70+,Ani-50,infeasible,,,,,,,,,,,,,,
+budget,cap_P,119,男,70+,WSK,infeasible,,,,,,,,,,,,,,
+day_long,feasNE_1800,6,女,20-29,Ani-50,undetermined,,,,,,,,,,,,,,
+day_long,feasNE_1800,16,女,30-39,Ani-50,infeasible,,,,,,,,,,,,,,
+day_long,feasNE_1800,19,女,30-39,WSK,optimal,96.089,94.6341,963.0878,801.6564,-1.938,-12.8781,-7.8923,-0.7369,,,,8.575,10.0,"Vitamin D, Vitamin B12"
+day_long,feasNE_1800,31,女,50-59,Flex,infeasible,,,,,,,,,,,,,,
+day_long,feasNE_1800,42,女,60-69,PSC,undetermined,,,,,,,,,,,,,,
+day_long,feasNE_1800,49,女,60-69,WSK,optimal,99.64,98.7139,1132.2469,1042.1815,-17.5538,-11.9492,-1.3972,-8.1805,,,,6.9653,11.0,"Calcium, Magnesium"
+day_long,feasNE_1800,69,男,20-29,WSK,undetermined,,,,,,,,,,,,,,
+day_long,feasNE_1800,96,男,50-59,Ani-50,undetermined,,,,,,,,,,,,,,
+day_long,feasNE_1800,99,男,50-59,WSK,undetermined,,,,,,,,,,,,,,
+day_long,feasNE_1800,107,男,60-69,Ani-75,undetermined,,,,,,,,,,,,,,
+day_long,feasNE_1800,109,男,60-69,WSK,undetermined,,,,,,,,,,,,,,
+day_long,feasNE_1800,112,男,70+,PSC,undetermined,,,,,,,,,,,,,,
+day_long,feasNE_1800,116,男,70+,Ani-50,undetermined,,,,,,,,,,,,,,
+maincap3,B_main3,3,女,20-29,VGT,infeasible,,,,,,,,,,,,,,
+maincap3,B_main3,4,女,20-29,VGN,infeasible,,,,,,,,,,,,,,
+maincap3,B_main3,13,女,30-39,VGT,infeasible,,,,,,,,,,,,,,
+maincap3,B_main3,14,女,30-39,VGN,infeasible,,,,,,,,,,,,,,
+maincap3,B_main3,23,女,40-49,VGT,infeasible,,,,,,,,,,,,,,
+maincap3,B_main3,24,女,40-49,VGN,infeasible,,,,,,,,,,,,,,
+maincap3,B_main3,33,女,50-59,VGT,infeasible,,,,,,,,,,,,,,
+maincap3,B_main3,34,女,50-59,VGN,infeasible,,,,,,,,,,,,,,
+maincap3,B_main3,38,女,50-59,Ani-100,infeasible,,,,,,,,,,,,,,
+maincap3,B_main3,43,女,60-69,VGT,infeasible,,,,,,,,,,,,,,
+maincap3,B_main3,44,女,60-69,VGN,infeasible,,,,,,,,,,,,,,
+maincap3,B_main3,48,女,60-69,Ani-100,infeasible,,,,,,,,,,,,,,
+maincap3,B_main3,52,女,70+,PSC,infeasible,,,,,,,,,,,,,,
+maincap3,B_main3,53,女,70+,VGT,infeasible,,,,,,,,,,,,,,
+maincap3,B_main3,54,女,70+,VGN,infeasible,,,,,,,,,,,,,,
+maincap3,B_main3,57,女,70+,Ani-75,infeasible,,,,,,,,,,,,,,
+maincap3,B_main3,58,女,70+,Ani-100,infeasible,,,,,,,,,,,,,,
+maincap3,B_main3,63,男,20-29,VGT,infeasible,,,,,,,,,,,,,,
+maincap3,B_main3,64,男,20-29,VGN,infeasible,,,,,,,,,,,,,,
+maincap3,B_main3,73,男,30-39,VGT,infeasible,,,,,,,,,,,,,,
+maincap3,B_main3,74,男,30-39,VGN,infeasible,,,,,,,,,,,,,,
+maincap3,B_main3,83,男,40-49,VGT,infeasible,,,,,,,,,,,,,,
+maincap3,B_main3,84,男,40-49,VGN,infeasible,,,,,,,,,,,,,,
+maincap3,B_main3,93,男,50-59,VGT,infeasible,,,,,,,,,,,,,,
+maincap3,B_main3,94,男,50-59,VGN,infeasible,,,,,,,,,,,,,,
+maincap3,B_main3,103,男,60-69,VGT,infeasible,,,,,,,,,,,,,,
+maincap3,B_main3,104,男,60-69,VGN,infeasible,,,,,,,,,,,,,,
+maincap3,B_main3,108,男,60-69,Ani-100,infeasible,,,,,,,,,,,,,,
+maincap3,B_main3,112,男,70+,PSC,infeasible,,,,,,,,,,,,,,
+maincap3,B_main3,113,男,70+,VGT,infeasible,,,,,,,,,,,,,,
+maincap3,B_main3,114,男,70+,VGN,infeasible,,,,,,,,,,,,,,
+maincap3,B_main3,117,男,70+,Ani-75,infeasible,,,,,,,,,,,,,,
+maincap3,B_main3,118,男,70+,Ani-100,infeasible,,,,,,,,,,,,,,
+nuts,nuts_day_B,1,女,20-29,Flex,infeasible,,,,,,,,,,,,,,
+nuts,nuts_day_B,11,女,30-39,Flex,infeasible,,,,,,,,,,,,,,
+nuts,nuts_day_B,21,女,40-49,Flex,undetermined,,,,,,,,,,,,,,
+nuts,nuts_day_B,31,女,50-59,Flex,infeasible,,,,,,,,,,,,,,
+nuts,nuts_day_B,41,女,60-69,Flex,undetermined,,,,,,,,,,,,,,
+nuts,nuts_day_B,51,女,70+,Flex,optimal,95.7272,99.4652,1210.2238,1017.6883,24.3335,39.0407,9.7613,-4.5145,,,,10.8583,14.0,"Vitamin D, Vitamin B12"
+nuts,nuts_day_B,61,男,20-29,Flex,optimal,96.474,94.2177,1174.5727,916.7861,12.9291,42.454,-10.3399,8.5911,,,,12.4414,13.0,"Vitamin D, Vitamin B12"
+nuts,nuts_day_B,71,男,30-39,Flex,optimal,94.852,95.6399,1127.2683,939.1975,19.3976,43.193,12.5635,-17.7823,,,,11.0991,13.0,"Vitamin D, Vitamin B12"
+nuts,nuts_day_B,81,男,40-49,Flex,optimal,96.8747,96.8432,1304.5821,1045.396,11.4729,37.961,-10.472,5.1289,,,,12.6232,14.0,"Vitamin D, Vitamin B12"
+nuts,nuts_day_B,91,男,50-59,Flex,optimal,96.6051,97.4362,1319.198,1124.9886,10.4762,37.6852,-5.0701,4.7857,,,,14.1185,13.0,"Vitamin D, Vitamin B12"
+nuts,nuts_day_B,101,男,60-69,Flex,optimal,96.7689,98.6657,1549.0795,1220.0705,31.0796,44.9683,17.9944,-0.6804,,,,14.8866,15.0,"Vitamin D, Vitamin B12"
+nuts,nuts_day_B,111,男,70+,Flex,optimal,97.9326,99.0245,1457.8094,1205.964,30.8093,47.2167,11.6781,-2.1677,,,,11.1886,14.0,"Vitamin D, Vitamin B12"
+nuts,nuts_day_all,1,女,20-29,Flex,infeasible,,,,,,,,,,,,,,
+nuts,nuts_day_all,11,女,30-39,Flex,infeasible,,,,,,,,,,,,,,
+nuts,nuts_day_all,21,女,40-49,Flex,infeasible,,,,,,,,,,,,,,
+nuts,nuts_day_all,31,女,50-59,Flex,infeasible,,,,,,,,,,,,,,
+nuts,nuts_day_all,41,女,60-69,Flex,infeasible,,,,,,,,,,,,,,
+nuts,nuts_day_all,51,女,70+,Flex,infeasible,,,,,,,,,,,,,,
+nuts,nuts_day_all,61,男,20-29,Flex,infeasible,,,,,,,,,,,,,,
+nuts,nuts_day_all,71,男,30-39,Flex,infeasible,,,,,,,,,,,,,,
+nuts,nuts_day_all,81,男,40-49,Flex,infeasible,,,,,,,,,,,,,,
+nuts,nuts_day_all,91,男,50-59,Flex,infeasible,,,,,,,,,,,,,,
+nuts,nuts_day_all,101,男,60-69,Flex,infeasible,,,,,,,,,,,,,,
+nuts,nuts_day_all,111,男,70+,Flex,infeasible,,,,,,,,,,,,,,
+nuts,nuts_week_B,1,女,20-29,Flex,time_limit,96.4753,93.7657,843.8467,726.7511,10.3429,27.5743,4.7772,-8.4515,2.4131,5.9847,11.7857,7.9711,29.0,"Vitamin D, Vitamin B12"
+nuts,nuts_week_B,11,女,30-39,Flex,time_limit,99.2915,94.6341,875.6483,801.6564,5.3886,37.4192,10.7021,-12.8607,2.3324,5.8756,13.8214,7.497,26.0,Vitamin B12
+nuts,nuts_week_B,21,女,40-49,Flex,time_limit,96.5193,95.6254,933.6309,845.6041,10.9508,35.9211,10.8841,-9.0274,2.6969,6.6059,15.0,8.2107,28.0,"Vitamin D, Vitamin B12"
+nuts,nuts_week_B,31,女,50-59,Flex,time_limit,94.5704,97.4937,1023.1947,915.7796,15.3026,35.8021,7.3445,-7.8787,2.8185,6.6021,14.6786,8.9433,27.0,"Vitamin D, Vitamin B12"
+nuts,nuts_week_B,41,女,60-69,Flex,time_limit,97.7203,98.7139,1088.5385,1042.1815,9.3167,35.9137,11.6544,-10.888,2.8649,6.8374,16.1786,8.9936,30.0,"Vitamin D, Vitamin B12"
+nuts,nuts_week_B,51,女,70+,Flex,time_limit,100.0,99.4652,1109.842,1017.6883,13.188,39.8559,12.3423,-7.236,2.8039,6.7557,15.75,8.446,26.0,
+nuts,nuts_week_B,61,男,20-29,Flex,time_limit,100.0,94.2177,1061.8636,916.7861,-0.8869,27.2348,-7.9258,-6.2621,2.7976,7.9277,18.9643,11.511,29.0,
+nuts,nuts_week_B,71,男,30-39,Flex,time_limit,99.9808,95.6399,1166.4486,939.1975,6.9154,32.4733,1.1845,-5.3144,2.9367,7.7949,17.0357,11.3578,31.0,Vitamin B12
+nuts,nuts_week_B,81,男,40-49,Flex,time_limit,100.0,96.8432,1202.5647,1045.396,0.2346,23.3175,-7.4072,-7.7504,3.0554,8.1994,18.5357,11.182,31.0,
+nuts,nuts_week_B,91,男,50-59,Flex,time_limit,100.0,97.4362,1325.5035,1124.9886,5.6634,29.0616,0.7731,-6.7016,3.2827,8.3093,18.6429,11.2779,32.0,
+nuts,nuts_week_B,101,男,60-69,Flex,time_limit,100.0,98.6657,1322.8686,1220.0705,1.8903,34.3326,6.9731,-8.1855,3.2321,8.2608,18.8571,10.2703,31.0,
+nuts,nuts_week_B,111,男,70+,Flex,time_limit,100.0,99.0245,1293.2465,1205.964,7.7437,33.47,4.497,-7.7949,3.2069,7.902,17.0357,10.8125,33.0,
+nuts,nuts_week_all,1,女,20-29,Flex,time_limit,96.8441,93.7657,798.3402,726.7511,-7.6747,-0.7757,-8.2703,-12.5552,2.0191,5.7164,8.6429,8.0309,30.0,"Vitamin D, Vitamin B12"
+nuts,nuts_week_all,11,女,30-39,Flex,time_limit,96.9963,94.6341,891.5662,801.6564,-6.7666,-0.2187,-9.192,-12.1486,2.0634,5.9236,8.6786,7.5783,27.0,"Vitamin D, Vitamin B12"
+nuts,nuts_week_all,21,女,40-49,Flex,time_limit,99.0668,95.6254,915.432,845.6041,-9.3663,-0.9772,-5.8353,-15.9096,2.2031,6.1061,9.9643,7.7146,27.0,Vitamin B12
+nuts,nuts_week_all,31,女,50-59,Flex,time_limit,99.0209,97.4937,983.7676,915.7796,-6.7165,-0.0834,-5.1098,-12.7576,2.2803,6.2524,9.2857,7.8317,27.0,Vitamin B12
+nuts,nuts_week_all,41,女,60-69,Flex,time_limit,99.0744,98.7139,1062.3357,1042.1815,-6.9864,-0.0049,-0.8567,-16.5473,2.4376,6.4032,10.9286,8.443,29.0,Vitamin B12
+nuts,nuts_week_all,51,女,70+,Flex,time_limit,100.0,99.4652,1009.2605,1017.6883,-6.0006,-0.0166,-4.4649,-17.3664,2.3286,6.0179,9.75,7.6537,24.0,
+nuts,nuts_week_all,61,男,20-29,Flex,infeasible,,,,,,,,,,,,,,
+nuts,nuts_week_all,71,男,30-39,Flex,infeasible,,,,,,,,,,,,,,
+nuts,nuts_week_all,81,男,40-49,Flex,infeasible,,,,,,,,,,,,,,
+nuts,nuts_week_all,91,男,50-59,Flex,infeasible,,,,,,,,,,,,,,
+nuts,nuts_week_all,101,男,60-69,Flex,infeasible,,,,,,,,,,,,,,
+nuts,nuts_week_all,111,男,70+,Flex,infeasible,,,,,,,,,,,,,,
