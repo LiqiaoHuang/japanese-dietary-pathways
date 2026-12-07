@@ -153,7 +153,7 @@ def main():
     env = dict(os.environ, PYTHONDONTWRITEBYTECODE='1')
     with tempfile.TemporaryDirectory() as temp:
         stage = Path(temp)
-        for name in ('all.csv','week_summary.csv'):
+        for name in ('all.csv','week_summary.csv','week2019_summary.csv'):
             shutil.copyfile(records / name, stage / name)
         if (records / 'day_checks.csv').is_file():
             shutil.copyfile(records / 'day_checks.csv', stage / 'day_checks.csv')

@@ -112,7 +112,7 @@ def calculate(out):
     scores=qual.groupby(keys).agg(QI_common22=('ratio','mean'),NBS_common22_percent=('capped_percent','mean'))
     factors=merged.pivot(index=keys,columns='nutrient',values='ratio')
     scores['DI']=factors[disq].mean(axis=1)
-    scores['energy_adequacy']=merged[merged.nutrient.eq('Energy')].set_index(keys).eval('intake/reference')
+    scores['energy_ratio']=merged[merged.nutrient.eq('Energy')].set_index(keys).eval('intake/reference')
     scores['fat_DI']=factors['Total fat']
     scores['sodium_DI']=factors['Sodium']
     actual=pd.read_csv(base/'annual_scores.csv').set_index(keys).sort_index()
@@ -121,12 +121,12 @@ def calculate(out):
     merged.to_csv(out/'nutrient_ratios.csv',index=False)
     for var in actual.columns:
         np.testing.assert_allclose(scores[var],actual[var],rtol=1e-10,atol=1e-10,err_msg=var)
-    # Energy adequacy is raw intake divided by the group's reference. All other points are nutrient-density ratios.
+    # The energy ratio is raw intake divided by the group's reference. All other points are nutrient-density ratios.
     summaries=[]
     for name,group,mask,items in [('Young','Young',merged.age.isin(AGES[:2]),['Energy','Dietary fiber','Calcium','Magnesium','Vitamin C','Vitamin D']),
                                   ('Young','Others',~merged.age.isin(AGES[:2]),['Energy','Dietary fiber','Calcium','Magnesium','Vitamin C','Vitamin D']),
-                                  ('Elderly','Elderly',merged.age.isin(AGES[4:]),['Sodium']),
-                                  ('Elderly','Others',~merged.age.isin(AGES[4:]),['Sodium'])]:
+                                  ('Older','Older',merged.age.isin(AGES[4:]),['Sodium']),
+                                  ('Older','Others',~merged.age.isin(AGES[4:]),['Sodium'])]:
         z=merged[mask&merged.nutrient.isin(items)].groupby('nutrient').ratio.agg(['mean','std','size']).reset_index()
         summaries.append(z.assign(contrast=name,group=group))
     c=pd.concat(summaries).rename(columns={'std':'sd','size':'n_stratum_year'}).set_index(['nutrient','contrast','group']).sort_index()

@@ -4142,14 +4142,11 @@
     <text style="fill: #ffffff; font: 700 7px 'Arial'; text-anchor: middle" x="179.149606" y="273.623412" transform="rotate(-0 179.149606 273.623412)">Greenhouse gas emissions</text>
    </g>
   </g>
-  <g id="patch_1004">
-   <path d="M 5.102362 348.661417  L 14.456693 348.661417  L 14.456693 342.992126  L 5.102362 342.992126  z " style="fill: #f4a6a0; stroke: #555555; stroke-width: 0.45; stroke-linejoin: miter"/>
-  </g>
   <g id="patch_1005">
-   <path d="M 85.03937 348.661417  L 94.393701 348.661417  L 94.393701 342.992126  L 85.03937 342.992126  z " style="fill: #8ec9e2; stroke: #555555; stroke-width: 0.45; stroke-linejoin: miter"/>
+   <path d="M 5.102362 348.661417  L 14.456693 348.661417  L 14.456693 342.992126  L 5.102362 342.992126  z " style="fill: #8ec9e2; stroke: #555555; stroke-width: 0.45; stroke-linejoin: miter"/>
   </g>
   <g id="patch_1006">
-   <path d="M 167.244094 348.661417  L 176.598425 348.661417  L 176.598425 342.992126  L 167.244094 342.992126  z " style="fill: url(#h8e4a9204cc); stroke: #bb342b; stroke-width: 0.45; stroke-linejoin: miter"/>
+   <path d="M 85.039370 348.661417  L 94.393701 348.661417  L 94.393701 342.992126  L 85.039370 342.992126  z " style="fill: url(#h8e4a9204cc); stroke: #bb342b; stroke-width: 0.45; stroke-linejoin: miter"/>
   </g>
   <g id="patch_1007">
    <path d="M 228.755906 262.913386  L 301.322835 262.913386  L 301.322835 249.732283  L 228.755906 249.732283  z " style="fill: #bd2427"/>
@@ -4275,16 +4272,13 @@
    <text style="font: 700 10px 'Arial'; text-anchor: start" x="1.417323" y="253.771986" transform="rotate(-0 1.417323 253.771986)">f</text>
   </g>
   <g id="text_271">
-   <text style="font: 8px 'Arial'; text-anchor: start" x="17.858268" y="253.757746" transform="rotate(-0 17.858268 253.757746)">Factors decomposition</text>
-  </g>
-  <g id="text_272">
-   <text style="font: 7px 'Arial'; text-anchor: start" x="17.574803" y="347.095781" transform="rotate(-0 17.574803 347.095781)">Composition +</text>
+   <text style="font: 8px 'Arial'; text-anchor: start" x="17.858268" y="253.757746" transform="rotate(-0 17.858268 253.757746)">Factor decomposition</text>
   </g>
   <g id="text_273">
-   <text style="font: 7px 'Arial'; text-anchor: start" x="97.511811" y="347.095781" transform="rotate(-0 97.511811 347.095781)">Composition −</text>
+   <text style="font: 7px 'Arial'; text-anchor: start" x="17.574803" y="347.095781" transform="rotate(-0 17.574803 347.095781)">Composition −</text>
   </g>
   <g id="text_274">
-   <text style="font: 7px 'Arial'; text-anchor: start" x="179.716535" y="347.100156" transform="rotate(-0 179.716535 347.100156)">Quantity</text>
+   <text style="font: 7px 'Arial'; text-anchor: start" x="97.511811" y="347.100156" transform="rotate(-0 97.511811 347.100156)">Quantity</text>
   </g>
   <g id="text_275">
    <text style="fill: #ffffff; font: 700 7.5px 'Arial'; text-anchor: middle" x="265.03937" y="256.659698" transform="rotate(-0 265.03937 256.659698)">Body-building</text>
@@ -4317,7 +4311,7 @@
    <text style="font: 7.5px 'Arial'; text-anchor: start" x="313.228346" y="293.368359" transform="rotate(-0 313.228346 293.368359)">Tubers</text>
   </g>
   <g id="text_285">
-   <text style="font: 7.5px 'Arial'; text-anchor: start" x="313.228346" y="303.573084" transform="rotate(-0 313.228346 303.573084)">Noodle</text>
+   <text style="font: 7.5px 'Arial'; text-anchor: start" x="313.228346" y="303.573084" transform="rotate(-0 313.228346 303.573084)">Noodles</text>
   </g>
   <g id="text_286">
    <text style="font: 7.5px 'Arial'; text-anchor: start" x="313.228346" y="313.777808" transform="rotate(-0 313.228346 313.777808)">Bread</text>

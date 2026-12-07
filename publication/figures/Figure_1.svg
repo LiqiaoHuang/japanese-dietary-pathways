@@ -391,62 +391,62 @@
   </g><g id="matplotlib.axis_1" transform="translate(0 -84)">
         <g id="xtick_1">
           <g id="text_1">
-            <text class="st75" transform="translate(73.7 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">20-29</tspan></text>
+            <text class="st75" transform="translate(73.7 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">20–29</tspan></text>
           </g>
         </g>
         <g id="xtick_2">
           <g id="text_2">
-            <text class="st75" transform="translate(90.5 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">30-39</tspan></text>
+            <text class="st75" transform="translate(90.5 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">30–39</tspan></text>
           </g>
         </g>
         <g id="xtick_3">
           <g id="text_3">
-            <text class="st75" transform="translate(107.3 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">40-49</tspan></text>
+            <text class="st75" transform="translate(107.3 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">40–49</tspan></text>
           </g>
         </g>
         <g id="xtick_4">
           <g id="text_4">
-            <text class="st75" transform="translate(124.1 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">50-59</tspan></text>
+            <text class="st75" transform="translate(124.1 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">50–59</tspan></text>
           </g>
         </g>
         <g id="xtick_5">
           <g id="text_5">
-            <text class="st75" transform="translate(140.8 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">60-69</tspan></text>
+            <text class="st75" transform="translate(140.8 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">60–69</tspan></text>
           </g>
         </g>
         <g id="xtick_6">
           <g id="text_6">
-            <text class="st75" transform="translate(157.6 360.4) rotate(-90) translate(-1.399 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">70+</tspan></text>
+            <text class="st75" transform="translate(157.6 360.4) rotate(-90) translate(-1.399 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">≥70</tspan></text>
           </g>
         </g>
         <g id="xtick_7">
           <g id="text_7">
-            <text class="st75" transform="translate(187.8 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">20-29</tspan></text>
+            <text class="st75" transform="translate(187.8 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">20–29</tspan></text>
           </g>
         </g>
         <g id="xtick_8">
           <g id="text_8">
-            <text class="st75" transform="translate(204.6 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">30-39</tspan></text>
+            <text class="st75" transform="translate(204.6 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">30–39</tspan></text>
           </g>
         </g>
         <g id="xtick_9">
           <g id="text_9">
-            <text class="st75" transform="translate(221.4 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">40-49</tspan></text>
+            <text class="st75" transform="translate(221.4 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">40–49</tspan></text>
           </g>
         </g>
         <g id="xtick_10">
           <g id="text_10">
-            <text class="st75" transform="translate(238.2 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">50-59</tspan></text>
+            <text class="st75" transform="translate(238.2 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">50–59</tspan></text>
           </g>
         </g>
         <g id="xtick_11">
           <g id="text_11">
-            <text class="st75" transform="translate(255 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">60-69</tspan></text>
+            <text class="st75" transform="translate(255 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">60–69</tspan></text>
           </g>
         </g>
         <g id="xtick_12">
           <g id="text_12">
-            <text class="st75" transform="translate(271.7 360.4) rotate(-90) translate(-1.399 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">70+</tspan></text>
+            <text class="st75" transform="translate(271.7 360.4) rotate(-90) translate(-1.399 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">≥70</tspan></text>
           </g>
         </g>
       </g>
@@ -534,7 +534,7 @@
           <path class="st502" d="M120.9,401h8.5v-7h-8.5V401Z"/>
         </g>
         <g id="text_24">
-          <text class="st75" transform="translate(133.9 401)" style="font-size:11.25px"><tspan x="0" y="0">Milk and dairy</tspan></text>
+          <text class="st75" transform="translate(133.9 401)" style="font-size:11.25px"><tspan x="0" y="0">Dairy</tspan></text>
         </g>
       </g>
     </g>
@@ -794,62 +794,62 @@
   </g><g id="matplotlib.axis_3" transform="translate(0 -84)">
         <g id="xtick_13">
           <g id="text_27">
-            <text class="st75" transform="translate(337.4 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">20-29</tspan></text>
+            <text class="st75" transform="translate(337.4 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">20–29</tspan></text>
           </g>
         </g>
         <g id="xtick_14">
           <g id="text_28">
-            <text class="st75" transform="translate(354.2 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">30-39</tspan></text>
+            <text class="st75" transform="translate(354.2 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">30–39</tspan></text>
           </g>
         </g>
         <g id="xtick_15">
           <g id="text_29">
-            <text class="st75" transform="translate(371 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">40-49</tspan></text>
+            <text class="st75" transform="translate(371 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">40–49</tspan></text>
           </g>
         </g>
         <g id="xtick_16">
           <g id="text_30">
-            <text class="st75" transform="translate(387.8 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">50-59</tspan></text>
+            <text class="st75" transform="translate(387.8 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">50–59</tspan></text>
           </g>
         </g>
         <g id="xtick_17">
           <g id="text_31">
-            <text class="st75" transform="translate(404.6 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">60-69</tspan></text>
+            <text class="st75" transform="translate(404.6 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">60–69</tspan></text>
           </g>
         </g>
         <g id="xtick_18">
           <g id="text_32">
-            <text class="st75" transform="translate(421.3 360.4) rotate(-90) translate(-1.399 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">70+</tspan></text>
+            <text class="st75" transform="translate(421.3 360.4) rotate(-90) translate(-1.399 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">≥70</tspan></text>
           </g>
         </g>
         <g id="xtick_19">
           <g id="text_33">
-            <text class="st75" transform="translate(451.6 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">20-29</tspan></text>
+            <text class="st75" transform="translate(451.6 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">20–29</tspan></text>
           </g>
         </g>
         <g id="xtick_20">
           <g id="text_34">
-            <text class="st75" transform="translate(468.3 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">30-39</tspan></text>
+            <text class="st75" transform="translate(468.3 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">30–39</tspan></text>
           </g>
         </g>
         <g id="xtick_21">
           <g id="text_35">
-            <text class="st75" transform="translate(485.1 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">40-49</tspan></text>
+            <text class="st75" transform="translate(485.1 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">40–49</tspan></text>
           </g>
         </g>
         <g id="xtick_22">
           <g id="text_36">
-            <text class="st75" transform="translate(501.9 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">50-59</tspan></text>
+            <text class="st75" transform="translate(501.9 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">50–59</tspan></text>
           </g>
         </g>
         <g id="xtick_23">
           <g id="text_37">
-            <text class="st75" transform="translate(518.7 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">60-69</tspan></text>
+            <text class="st75" transform="translate(518.7 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">60–69</tspan></text>
           </g>
         </g>
         <g id="xtick_24">
           <g id="text_38">
-            <text class="st75" transform="translate(535.5 360.4) rotate(-90) translate(-1.399 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">70+</tspan></text>
+            <text class="st75" transform="translate(535.5 360.4) rotate(-90) translate(-1.399 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">≥70</tspan></text>
           </g>
         </g>
       </g>
@@ -1095,62 +1095,62 @@
   </g><g id="matplotlib.axis_5" transform="translate(0 -84)">
         <g id="xtick_25">
           <g id="text_54">
-            <text class="st75" transform="translate(601.2 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">20-29</tspan></text>
+            <text class="st75" transform="translate(601.2 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">20–29</tspan></text>
           </g>
         </g>
         <g id="xtick_26">
           <g id="text_55">
-            <text class="st75" transform="translate(617.9 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">30-39</tspan></text>
+            <text class="st75" transform="translate(617.9 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">30–39</tspan></text>
           </g>
         </g>
         <g id="xtick_27">
           <g id="text_56">
-            <text class="st75" transform="translate(634.7 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">40-49</tspan></text>
+            <text class="st75" transform="translate(634.7 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">40–49</tspan></text>
           </g>
         </g>
         <g id="xtick_28">
           <g id="text_57">
-            <text class="st75" transform="translate(651.5 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">50-59</tspan></text>
+            <text class="st75" transform="translate(651.5 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">50–59</tspan></text>
           </g>
         </g>
         <g id="xtick_29">
           <g id="text_58">
-            <text class="st75" transform="translate(668.3 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">60-69</tspan></text>
+            <text class="st75" transform="translate(668.3 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">60–69</tspan></text>
           </g>
         </g>
         <g id="xtick_30">
           <g id="text_59">
-            <text class="st75" transform="translate(685.1 360.4) rotate(-90) translate(-1.399 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">70+</tspan></text>
+            <text class="st75" transform="translate(685.1 360.4) rotate(-90) translate(-1.399 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">≥70</tspan></text>
           </g>
         </g>
         <g id="xtick_31">
           <g id="text_60">
-            <text class="st75" transform="translate(715.3 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">20-29</tspan></text>
+            <text class="st75" transform="translate(715.3 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">20–29</tspan></text>
           </g>
         </g>
         <g id="xtick_32">
           <g id="text_61">
-            <text class="st75" transform="translate(732.1 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">30-39</tspan></text>
+            <text class="st75" transform="translate(732.1 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">30–39</tspan></text>
           </g>
         </g>
         <g id="xtick_33">
           <g id="text_62">
-            <text class="st75" transform="translate(748.8 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">40-49</tspan></text>
+            <text class="st75" transform="translate(748.8 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">40–49</tspan></text>
           </g>
         </g>
         <g id="xtick_34">
           <g id="text_63">
-            <text class="st75" transform="translate(765.6 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">50-59</tspan></text>
+            <text class="st75" transform="translate(765.6 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">50–59</tspan></text>
           </g>
         </g>
         <g id="xtick_35">
           <g id="text_64">
-            <text class="st75" transform="translate(782.4 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">60-69</tspan></text>
+            <text class="st75" transform="translate(782.4 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">60–69</tspan></text>
           </g>
         </g>
         <g id="xtick_36">
           <g id="text_65">
-            <text class="st75" transform="translate(799.2 360.4) rotate(-90) translate(-1.399 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">70+</tspan></text>
+            <text class="st75" transform="translate(799.2 360.4) rotate(-90) translate(-1.399 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">≥70</tspan></text>
           </g>
         </g>
       </g>
@@ -1304,66 +1304,66 @@
     <g id="panel-b-ring-values" transform="translate(0 -84)">
       <g id="patch_226">
         <g class="st423">
-          <path class="st102" d="M155.3,486.8h7.3v-6.2h-7.3V486.8Z"/>
+          <path class="st102" d="M152.3,486.8h7.3v-6.2h-7.3V486.8Z"/>
         </g>
       </g>
       <g id="patch_227">
         <g class="st416">
-          <path class="st208" d="M155.3,502.4h7.3v-6.2h-7.3V502.4Z"/>
+          <path class="st208" d="M152.3,502.4h7.3v-6.2h-7.3V502.4Z"/>
         </g>
       </g>
       <g id="patch_228">
         <g class="st414">
-          <path class="st97" d="M155.3,518h7.3v-6.2h-7.3V518Z"/>
+          <path class="st97" d="M152.3,518h7.3v-6.2h-7.3V518Z"/>
         </g>
       </g>
       <g id="patch_229">
         <g class="st422">
-          <path class="st93" d="M155.3,533.6h7.3v-6.2h-7.3V533.6Z"/>
+          <path class="st93" d="M152.3,533.6h7.3v-6.2h-7.3V533.6Z"/>
         </g>
       </g>
       <g id="patch_230">
         <g class="st418">
-          <path class="st501" d="M155.3,549.2h7.3v-6.2h-7.3V549.2Z"/>
+          <path class="st501" d="M152.3,549.2h7.3v-6.2h-7.3V549.2Z"/>
         </g>
       </g>
       <g id="patch_231">
         <g class="st415">
-          <path class="st506" d="M155.3,564.8h7.3v-6.2h-7.3V564.8Z"/>
+          <path class="st506" d="M152.3,564.8h7.3v-6.2h-7.3V564.8Z"/>
         </g>
       </g>
       <g id="text_78">
-        <text class="st75" transform="translate(166.6 486.3) translate(-1 0)" style="font-size:11px"><tspan x="0" y="0">20-29</tspan></text>
+        <text class="st75" transform="translate(166.6 486.3) translate(-4 0)" style="font-size:11px"><tspan x="0" y="0">20–29</tspan></text>
       </g>
       <g id="text_79">
         <text class="st75" transform="translate(223.9 486.3)" style="font-size:11px" text-anchor="end"><tspan x="0" y="0" data-cost-panel="b" data-age="20-29">727</tspan></text>
       </g>
       <g id="text_80">
-        <text class="st75" transform="translate(166.6 501.9) translate(-1 0)" style="font-size:11px"><tspan x="0" y="0">30-39</tspan></text>
+        <text class="st75" transform="translate(166.6 501.9) translate(-4 0)" style="font-size:11px"><tspan x="0" y="0">30–39</tspan></text>
       </g>
       <g id="text_81">
         <text class="st75" transform="translate(223.9 501.9)" style="font-size:11px" text-anchor="end"><tspan x="0" y="0" data-cost-panel="b" data-age="30-39">802</tspan></text>
       </g>
       <g id="text_82">
-        <text class="st75" transform="translate(166.6 517.5) translate(-1 0)" style="font-size:11px"><tspan x="0" y="0">40-49</tspan></text>
+        <text class="st75" transform="translate(166.6 517.5) translate(-4 0)" style="font-size:11px"><tspan x="0" y="0">40–49</tspan></text>
       </g>
       <g id="text_83">
         <text class="st75" transform="translate(223.9 517.5)" style="font-size:11px" text-anchor="end"><tspan x="0" y="0" data-cost-panel="b" data-age="40-49">846</tspan></text>
       </g>
       <g id="text_84">
-        <text class="st75" transform="translate(166.6 533.1) translate(-1 0)" style="font-size:11px"><tspan x="0" y="0">50-59</tspan></text>
+        <text class="st75" transform="translate(166.6 533.1) translate(-4 0)" style="font-size:11px"><tspan x="0" y="0">50–59</tspan></text>
       </g>
       <g id="text_85">
         <text class="st75" transform="translate(223.9 533.1)" style="font-size:11px" text-anchor="end"><tspan x="0" y="0" data-cost-panel="b" data-age="50-59">916</tspan></text>
       </g>
       <g id="text_86">
-        <text class="st75" transform="translate(166.6 548.7) translate(-1 0)" style="font-size:11px"><tspan x="0" y="0">60-69</tspan></text>
+        <text class="st75" transform="translate(166.6 548.7) translate(-4 0)" style="font-size:11px"><tspan x="0" y="0">60–69</tspan></text>
       </g>
       <g id="text_87">
         <text class="st75" transform="translate(223.9 548.7)" style="font-size:11px" text-anchor="end"><tspan x="0" y="0" data-cost-panel="b" data-age="60-69">1,042</tspan></text>
       </g>
       <g id="text_88">
-        <text class="st75" transform="translate(166.6 564.3) translate(-1 0)" style="font-size:11px"><tspan x="0" y="0">70+</tspan></text>
+        <text class="st75" transform="translate(166.6 564.3) translate(-4 0)" style="font-size:11px"><tspan x="0" y="0">≥70</tspan></text>
       </g>
       <g id="text_89">
         <text class="st75" transform="translate(223.9 564.3)" style="font-size:11px" text-anchor="end"><tspan x="0" y="0" data-cost-panel="b" data-age="70+">1,018</tspan></text>
@@ -1450,32 +1450,32 @@
   </g><g id="matplotlib.axis_7">
         <g id="xtick_37">
           <g id="text_90">
-            <text class="st75" transform="translate(250.1 608.8) rotate(-45) translate(-2.110 0)" style="font-size:11.65px"><tspan x="0" y="0">20-29</tspan></text>
+            <text class="st75" transform="translate(250.1 608.8) rotate(-45) translate(-2.110 0)" style="font-size:11.65px"><tspan x="0" y="0">20–29</tspan></text>
           </g>
         </g>
         <g id="xtick_38">
           <g id="text_91">
-            <text class="st75" transform="translate(272 608.8) rotate(-45) translate(-2.110 0)" style="font-size:11.65px"><tspan x="0" y="0">30-39</tspan></text>
+            <text class="st75" transform="translate(272 608.8) rotate(-45) translate(-2.110 0)" style="font-size:11.65px"><tspan x="0" y="0">30–39</tspan></text>
           </g>
         </g>
         <g id="xtick_39">
           <g id="text_92">
-            <text class="st75" transform="translate(293.9 608.8) rotate(-45) translate(-2.110 0)" style="font-size:11.65px"><tspan x="0" y="0">40-49</tspan></text>
+            <text class="st75" transform="translate(293.9 608.8) rotate(-45) translate(-2.110 0)" style="font-size:11.65px"><tspan x="0" y="0">40–49</tspan></text>
           </g>
         </g>
         <g id="xtick_40">
           <g id="text_93">
-            <text class="st75" transform="translate(315.8 608.8) rotate(-45) translate(-2.110 0)" style="font-size:11.65px"><tspan x="0" y="0">50-59</tspan></text>
+            <text class="st75" transform="translate(315.8 608.8) rotate(-45) translate(-2.110 0)" style="font-size:11.65px"><tspan x="0" y="0">50–59</tspan></text>
           </g>
         </g>
         <g id="xtick_41">
           <g id="text_94">
-            <text class="st75" transform="translate(337.7 608.8) rotate(-45) translate(-2.110 0)" style="font-size:11.65px"><tspan x="0" y="0">60-69</tspan></text>
+            <text class="st75" transform="translate(337.7 608.8) rotate(-45) translate(-2.110 0)" style="font-size:11.65px"><tspan x="0" y="0">60–69</tspan></text>
           </g>
         </g>
         <g id="xtick_42">
           <g id="text_95">
-            <text class="st75" transform="translate(365.7 602.7) rotate(-45) translate(-1.399 0)" style="font-size:11.65px"><tspan x="0" y="0">70+</tspan></text>
+            <text class="st75" transform="translate(365.7 602.7) rotate(-45) translate(-1.399 0)" style="font-size:11.65px"><tspan x="0" y="0">≥70</tspan></text>
           </g>
         </g>
       </g>
@@ -1555,66 +1555,66 @@
     <g id="panel-c-ring-values" transform="translate(0 -84)">
       <g id="patch_272">
         <g class="st306">
-          <path class="st495" d="M567.4,486.8h7.2v-6.2h-7.2V486.8Z"/>
+          <path class="st495" d="M564.4,486.8h7.2v-6.2h-7.2V486.8Z"/>
         </g>
       </g>
       <g id="patch_273">
         <g class="st303">
-          <path class="st59" d="M567.4,502.4h7.2v-6.2h-7.2V502.4Z"/>
+          <path class="st59" d="M564.4,502.4h7.2v-6.2h-7.2V502.4Z"/>
         </g>
       </g>
       <g id="patch_274">
         <g class="st307">
-          <path class="st94" d="M567.4,518h7.2v-6.2h-7.2V518Z"/>
+          <path class="st94" d="M564.4,518h7.2v-6.2h-7.2V518Z"/>
         </g>
       </g>
       <g id="patch_275">
         <g class="st305">
-          <path class="st104" d="M567.4,533.6h7.2v-6.2h-7.2V533.6Z"/>
+          <path class="st104" d="M564.4,533.6h7.2v-6.2h-7.2V533.6Z"/>
         </g>
       </g>
       <g id="patch_276">
         <g class="st309">
-          <path class="st96" d="M567.4,549.2h7.2v-6.2h-7.2V549.2Z"/>
+          <path class="st96" d="M564.4,549.2h7.2v-6.2h-7.2V549.2Z"/>
         </g>
       </g>
       <g id="patch_277">
         <g class="st311">
-          <path class="st207" d="M567.4,564.8h7.2v-6.2h-7.2V564.8Z"/>
+          <path class="st207" d="M564.4,564.8h7.2v-6.2h-7.2V564.8Z"/>
         </g>
       </g>
       <g id="text_104">
-        <text class="st75" transform="translate(578.7 486.3) translate(-1 0)" style="font-size:11px"><tspan x="0" y="0">20-29</tspan></text>
+        <text class="st75" transform="translate(578.7 486.3) translate(-4 0)" style="font-size:11px"><tspan x="0" y="0">20–29</tspan></text>
       </g>
       <g id="text_105">
         <text class="st75" transform="translate(636.0 486.3)" style="font-size:11px" text-anchor="end"><tspan x="0" y="0" data-cost-panel="c" data-age="20-29">917</tspan></text>
       </g>
       <g id="text_106">
-        <text class="st75" transform="translate(578.7 501.9) translate(-1 0)" style="font-size:11px"><tspan x="0" y="0">30-39</tspan></text>
+        <text class="st75" transform="translate(578.7 501.9) translate(-4 0)" style="font-size:11px"><tspan x="0" y="0">30–39</tspan></text>
       </g>
       <g id="text_107">
         <text class="st75" transform="translate(636.0 501.9)" style="font-size:11px" text-anchor="end"><tspan x="0" y="0" data-cost-panel="c" data-age="30-39">939</tspan></text>
       </g>
       <g id="text_108">
-        <text class="st75" transform="translate(578.7 517.5) translate(-1 0)" style="font-size:11px"><tspan x="0" y="0">40-49</tspan></text>
+        <text class="st75" transform="translate(578.7 517.5) translate(-4 0)" style="font-size:11px"><tspan x="0" y="0">40–49</tspan></text>
       </g>
       <g id="text_109">
         <text class="st75" transform="translate(636.0 517.5)" style="font-size:11px" text-anchor="end"><tspan x="0" y="0" data-cost-panel="c" data-age="40-49">1,045</tspan></text>
       </g>
       <g id="text_110">
-        <text class="st75" transform="translate(578.7 533.1) translate(-1 0)" style="font-size:11px"><tspan x="0" y="0">50-59</tspan></text>
+        <text class="st75" transform="translate(578.7 533.1) translate(-4 0)" style="font-size:11px"><tspan x="0" y="0">50–59</tspan></text>
       </g>
       <g id="text_111">
         <text class="st75" transform="translate(636.0 533.1)" style="font-size:11px" text-anchor="end"><tspan x="0" y="0" data-cost-panel="c" data-age="50-59">1,125</tspan></text>
       </g>
       <g id="text_112">
-        <text class="st75" transform="translate(578.7 548.7) translate(-1 0)" style="font-size:11px"><tspan x="0" y="0">60-69</tspan></text>
+        <text class="st75" transform="translate(578.7 548.7) translate(-4 0)" style="font-size:11px"><tspan x="0" y="0">60–69</tspan></text>
       </g>
       <g id="text_113">
         <text class="st75" transform="translate(636.0 548.7)" style="font-size:11px" text-anchor="end"><tspan x="0" y="0" data-cost-panel="c" data-age="60-69">1,220</tspan></text>
       </g>
       <g id="text_114">
-        <text class="st75" transform="translate(578.7 564.3) translate(-1 0)" style="font-size:11px"><tspan x="0" y="0">70+</tspan></text>
+        <text class="st75" transform="translate(578.7 564.3) translate(-4 0)" style="font-size:11px"><tspan x="0" y="0">≥70</tspan></text>
       </g>
       <g id="text_115">
         <text class="st75" transform="translate(636.0 564.3)" style="font-size:11px" text-anchor="end"><tspan x="0" y="0" data-cost-panel="c" data-age="70+">1,206</tspan></text>
@@ -1701,32 +1701,32 @@
   </g><g id="matplotlib.axis_10">
         <g id="xtick_43">
           <g id="text_116">
-            <text class="st75" transform="translate(662.2 608.8) rotate(-45) translate(-2.110 0)" style="font-size:11.65px"><tspan x="0" y="0">20-29</tspan></text>
+            <text class="st75" transform="translate(662.2 608.8) rotate(-45) translate(-2.110 0)" style="font-size:11.65px"><tspan x="0" y="0">20–29</tspan></text>
           </g>
         </g>
         <g id="xtick_44">
           <g id="text_117">
-            <text class="st75" transform="translate(684.1 608.8) rotate(-45) translate(-2.110 0)" style="font-size:11.65px"><tspan x="0" y="0">30-39</tspan></text>
+            <text class="st75" transform="translate(684.1 608.8) rotate(-45) translate(-2.110 0)" style="font-size:11.65px"><tspan x="0" y="0">30–39</tspan></text>
           </g>
         </g>
         <g id="xtick_45">
           <g id="text_118">
-            <text class="st75" transform="translate(706 608.8) rotate(-45) translate(-2.110 0)" style="font-size:11.65px"><tspan x="0" y="0">40-49</tspan></text>
+            <text class="st75" transform="translate(706 608.8) rotate(-45) translate(-2.110 0)" style="font-size:11.65px"><tspan x="0" y="0">40–49</tspan></text>
           </g>
         </g>
         <g id="xtick_46">
           <g id="text_119">
-            <text class="st75" transform="translate(727.9 608.8) rotate(-45) translate(-2.110 0)" style="font-size:11.65px"><tspan x="0" y="0">50-59</tspan></text>
+            <text class="st75" transform="translate(727.9 608.8) rotate(-45) translate(-2.110 0)" style="font-size:11.65px"><tspan x="0" y="0">50–59</tspan></text>
           </g>
         </g>
         <g id="xtick_47">
           <g id="text_120">
-            <text class="st75" transform="translate(749.8 608.8) rotate(-45) translate(-2.110 0)" style="font-size:11.65px"><tspan x="0" y="0">60-69</tspan></text>
+            <text class="st75" transform="translate(749.8 608.8) rotate(-45) translate(-2.110 0)" style="font-size:11.65px"><tspan x="0" y="0">60–69</tspan></text>
           </g>
         </g>
         <g id="xtick_48">
           <g id="text_121">
-            <text class="st75" transform="translate(777.7 602.7) rotate(-45) translate(-1.399 0)" style="font-size:11.65px"><tspan x="0" y="0">70+</tspan></text>
+            <text class="st75" transform="translate(777.7 602.7) rotate(-45) translate(-1.399 0)" style="font-size:11.65px"><tspan x="0" y="0">≥70</tspan></text>
           </g>
         </g>
       </g>
@@ -2222,42 +2222,42 @@
           <path id="mafe89049da" class="st40" d="M121.5,669c.6,0,1.1-.2,1.5-.6.3-.4.5-.9.5-1.4s-.2-1.1-.5-1.4c-.4-.4-.9-.6-1.5-.6s-1,.2-1.4.6c-.3.3-.6.8-.6,1.4s.3,1,.6,1.4C120.5,668.8,121,669,121.5,669Z"/>
         </g>
         <g id="text_146">
-          <text class="st75" transform="translate(134.5 670.5)" style="font-size:11.25px"><tspan x="0" y="0">20-29</tspan></text>
+          <text class="st75" transform="translate(134.5 670.5)" style="font-size:11.25px"><tspan x="0" y="0">20–29</tspan></text>
         </g>
         <g id="line2d_91">
           <path class="st0" d="M111.5,681.1h20"/>
           <path id="m950e995913" class="st43" d="M121.5,683.1c.6,0,1.1-.2,1.5-.6.3-.3.5-.9.5-1.4s-.2-1-.5-1.4c-.4-.4-.9-.6-1.5-.6s-1,.2-1.4.6c-.3.4-.6.9-.6,1.4s.3,1.1.6,1.4C120.5,682.9,121,683.1,121.5,683.1Z"/>
         </g>
         <g id="text_147">
-          <text class="st75" transform="translate(134.5 684.6)" style="font-size:11.25px"><tspan x="0" y="0">30-39</tspan></text>
+          <text class="st75" transform="translate(134.5 684.6)" style="font-size:11.25px"><tspan x="0" y="0">30–39</tspan></text>
         </g>
         <g id="line2d_92">
           <path class="st0" d="M111.5,695.3h20"/>
           <path id="m06849bd534" class="st48" d="M121.5,697.3c.6,0,1.1-.2,1.5-.6.3-.4.5-.9.5-1.4s-.2-1.1-.5-1.5c-.4-.3-.9-.5-1.5-.5s-1,.2-1.4.5c-.3.4-.6.9-.6,1.5s.3,1,.6,1.4C120.5,697.1,121,697.3,121.5,697.3Z"/>
         </g>
         <g id="text_148">
-          <text class="st75" transform="translate(134.5 698.8)" style="font-size:11.25px"><tspan x="0" y="0">40-49</tspan></text>
+          <text class="st75" transform="translate(134.5 698.8)" style="font-size:11.25px"><tspan x="0" y="0">40–49</tspan></text>
         </g>
         <g id="line2d_93">
           <path class="st0" d="M168.1,667h20"/>
           <path id="ma961a75e9c" class="st41" d="M178.1,669c.5,0,1.1-.2,1.4-.6.4-.4.6-.9.6-1.4s-.2-1.1-.6-1.4c-.3-.4-.9-.6-1.4-.6s-1,.2-1.4.6c-.4.3-.6.8-.6,1.4s.2,1,.6,1.4C177.1,668.8,177.6,669,178.1,669Z"/>
         </g>
         <g id="text_149">
-          <text class="st75" transform="translate(191.1 670.5)" style="font-size:11.25px"><tspan x="0" y="0">50-59</tspan></text>
+          <text class="st75" transform="translate(191.1 670.5)" style="font-size:11.25px"><tspan x="0" y="0">50–59</tspan></text>
         </g>
         <g id="line2d_94">
           <path class="st0" d="M168.1,681.1h20"/>
           <path id="m6708371cb6" class="st42" d="M178.1,683.1c.5,0,1.1-.2,1.4-.6.4-.3.6-.9.6-1.4s-.2-1-.6-1.4c-.3-.4-.9-.6-1.4-.6s-1,.2-1.4.6c-.4.4-.6.9-.6,1.4s.2,1.1.6,1.4C177.1,682.9,177.6,683.1,178.1,683.1Z"/>
         </g>
         <g id="text_150">
-          <text class="st75" transform="translate(191.1 684.6)" style="font-size:11.25px"><tspan x="0" y="0">60-69</tspan></text>
+          <text class="st75" transform="translate(191.1 684.6)" style="font-size:11.25px"><tspan x="0" y="0">60–69</tspan></text>
         </g>
         <g id="line2d_95">
           <path class="st0" d="M168.1,695.3h20"/>
           <path id="md905cbcd57" class="st49" d="M178.1,697.3c.5,0,1.1-.2,1.4-.6.4-.4.6-.9.6-1.4s-.2-1.1-.6-1.5c-.3-.3-.9-.5-1.4-.5s-1,.2-1.4.5c-.4.4-.6.9-.6,1.5s.2,1,.6,1.4C177.1,697.1,177.6,697.3,178.1,697.3Z"/>
         </g>
         <g id="text_151">
-          <text class="st75" transform="translate(191.1 698.8)" style="font-size:11.25px"><tspan x="0" y="0">70+</tspan></text>
+          <text class="st75" transform="translate(191.1 698.8)" style="font-size:11.25px"><tspan x="0" y="0">≥70</tspan></text>
         </g>
       </g>
     </g>
@@ -2319,40 +2319,208 @@
       </g>
       <g id="slot-panel-d-nbs-inset" data-rect="280.2 654 160.3 129.4" data-xlim="2010.6 2019.4" data-ylim="91.0 100.4" transform="translate(280.2 654.0) scale(0.99998422981826 0.9998432394154461) translate(-280.215072 -715.9997952)" stroke-linejoin="round" stroke-linecap="butt"><g id="plot-panel-d-nbs-inset">
    <g id="plot-nbs-20-29-female">
-    <path d="M 287.501551 817.954874  L 289.32317 814.855515  L 291.14479 812.168712  L 292.966409 809.874138  L 294.788029 807.951463  L 296.609649 806.380358  L 298.431268 805.140495  L 300.252888 804.211544  L 302.074508 803.573177  L 303.896127 803.205065  L 305.717747 803.086878  L 306.324953 803.157422  L 306.93216 803.362642  L 308.146573 804.13863  L 309.360986 805.337884  L 310.575399 806.883447  L 312.397019 809.682775  L 315.433052 814.989635  L 317.861878 819.119686  L 319.683497 821.74586  L 320.897911 823.127888  L 322.112324 824.125129  L 323.326737 824.660625  L 323.933943 824.731169  L 325.148356 824.529603  L 326.362769 823.960924  L 327.577183 823.079158  L 328.791596 821.938332  L 330.613215 819.859541  L 333.649248 815.864973  L 336.685281 811.939625  L 338.5069 809.968816  L 339.721313 808.927667  L 340.935727 808.167728  L 342.15014 807.743026  L 347.614999 806.782863  L 352.472651 806.159837  L 356.723097 805.832107  L 360.973543 805.741866  L 364.616782 805.902419  L 368.260021 806.280767  L 372.510467 806.957574  L 377.368119 807.983379  L 379.189739 808.471669  L 380.404152 809.141733  L 381.618565 810.131117  L 382.832978 811.383306  L 384.654598 813.630721  L 387.690631 817.889802  L 390.726663 822.025305  L 392.548283 824.079941  L 393.762696 825.15418  L 394.977109 825.926069  L 396.191522 826.339094  L 397.405935 826.356163  L 398.620348 826.072002  L 399.834761 825.538214  L 401.049175 824.79083  L 402.870794 823.348085  L 405.29962 821.01315  L 410.764479 815.446297  L 412.586099 813.926692  L 413.800512 813.112056  L 415.014925 812.498205  L 421.086991 810.105316  L 424.73023 808.893367  L 427.766263 808.097351  L 430.802295 807.55521  L 433.231121 807.341698  L 433.231121 807.341698  " clip-path="url(#plot-p281e7e24cf)" style="fill: none; stroke: #ffa060; stroke-width: 1.15; stroke-linecap: square"/>
+    <path d="M 287.501551 817.954874  L 305.717747 803.086878  L 323.933943 824.731169  L 342.15014 807.743026  L 360.366336 805.73838  L 378.582532 808.274043  L 396.798729 826.393372  L 415.014925 812.498205  L 433.231121 807.341698  " clip-path="url(#plot-p281e7e24cf)" style="fill: none; stroke: #ffa060; stroke-width: 0.9; stroke-linecap: square"/>
+    <defs>
+     <path id="plot-m46fae4b872" d="M 0 0.95  C 0.251943 0.95 0.493601 0.849902 0.671751 0.671751  C 0.849902 0.493601 0.95 0.251943 0.95 0  C 0.95 -0.251943 0.849902 -0.493601 0.671751 -0.671751  C 0.493601 -0.849902 0.251943 -0.95 0 -0.95  C -0.251943 -0.95 -0.493601 -0.849902 -0.671751 -0.671751  C -0.849902 -0.493601 -0.95 -0.251943 -0.95 0  C -0.95 0.251943 -0.849902 0.493601 -0.671751 0.671751  C -0.493601 0.849902 -0.251943 0.95 0 0.95  z " style="stroke: #ffa060; stroke-width: 0.6"/>
+    </defs>
+    <g clip-path="url(#plot-p281e7e24cf)">
+     <use xlink:href="#plot-m46fae4b872" x="287.501551" y="817.954874" style="fill: #ffffff; stroke: #ffa060; stroke-width: 0.6"/>
+     <use xlink:href="#plot-m46fae4b872" x="305.717747" y="803.086878" style="fill: #ffffff; stroke: #ffa060; stroke-width: 0.6"/>
+     <use xlink:href="#plot-m46fae4b872" x="323.933943" y="824.731169" style="fill: #ffffff; stroke: #ffa060; stroke-width: 0.6"/>
+     <use xlink:href="#plot-m46fae4b872" x="342.15014" y="807.743026" style="fill: #ffffff; stroke: #ffa060; stroke-width: 0.6"/>
+     <use xlink:href="#plot-m46fae4b872" x="360.366336" y="805.73838" style="fill: #ffffff; stroke: #ffa060; stroke-width: 0.6"/>
+     <use xlink:href="#plot-m46fae4b872" x="378.582532" y="808.274043" style="fill: #ffffff; stroke: #ffa060; stroke-width: 0.6"/>
+     <use xlink:href="#plot-m46fae4b872" x="396.798729" y="826.393372" style="fill: #ffffff; stroke: #ffa060; stroke-width: 0.6"/>
+     <use xlink:href="#plot-m46fae4b872" x="415.014925" y="812.498205" style="fill: #ffffff; stroke: #ffa060; stroke-width: 0.6"/>
+     <use xlink:href="#plot-m46fae4b872" x="433.231121" y="807.341698" style="fill: #ffffff; stroke: #ffa060; stroke-width: 0.6"/>
+    </g>
    </g>
    <g id="plot-nbs-20-29-male">
-    <path d="M 287.501551 796.647946  L 289.930377 795.986436  L 292.966409 795.402772  L 296.002442 795.040219  L 299.645681 794.822898  L 305.11054 794.752774  L 306.324953 794.795523  L 307.539367 795.122551  L 308.75378 795.736943  L 309.968193 796.597311  L 311.789812 798.258531  L 313.611432 800.240386  L 320.897911 808.580449  L 322.71953 810.070195  L 323.933943 810.784493  L 330.613215 813.919223  L 333.649248 815.130465  L 336.078074 815.914972  L 338.5069 816.484443  L 340.935727 816.791757  L 342.757346 816.782153  L 343.971759 816.400885  L 345.186172 815.690858  L 346.400585 814.706866  L 348.222205 812.837053  L 350.651031 809.896491  L 354.294271 805.417158  L 356.11589 803.547345  L 357.330303 802.563353  L 358.544716 801.853326  L 359.759129 801.472058  L 361.580749 801.431963  L 365.831195 801.613828  L 370.688847 802.053077  L 376.760913 802.844565  L 379.796945 803.370527  L 381.618565 803.986002  L 384.047391 805.128273  L 388.297837 807.527765  L 391.33387 809.122776  L 393.155489 809.87059  L 394.977109 810.372616  L 396.191522 810.534833  L 398.013142 810.488455  L 399.834761 810.158873  L 401.656381 809.604859  L 404.085207 808.612858  L 408.335653 806.549069  L 411.371686 805.147973  L 413.800512 804.267994  L 416.229338 803.690885  L 422.90861 802.366782  L 427.766263 801.620332  L 432.016708 801.192777  L 433.231121 801.11781  L 433.231121 801.11781  " clip-path="url(#plot-p281e7e24cf)" style="fill: none; stroke-dasharray: 4.255,1.84; stroke-dashoffset: 0; stroke: #ffa060; stroke-width: 1.15"/>
+    <path d="M 287.501551 796.647946  L 305.717747 794.752704  L 323.933943 810.784493  L 342.15014 816.83238  L 360.366336 801.421831  L 378.582532 803.115487  L 396.798729 810.55612  L 415.014925 803.953467  L 433.231121 801.11781  " clip-path="url(#plot-p281e7e24cf)" style="fill: none; stroke-dasharray: 3.33,1.44; stroke-dashoffset: 0; stroke: #ffa060; stroke-width: 0.9"/>
+    <defs>
+     <path id="plot-m4ae221ae3e" d="M -0.95 0.95  L 0.95 0.95  L 0.95 -0.95  L -0.95 -0.95  z " style="stroke: #ffa060; stroke-width: 0.6; stroke-linejoin: miter"/>
+    </defs>
+    <g clip-path="url(#plot-p281e7e24cf)">
+     <use xlink:href="#plot-m4ae221ae3e" x="287.501551" y="796.647946" style="fill: #ffa060; stroke: #ffa060; stroke-width: 0.6; stroke-linejoin: miter"/>
+     <use xlink:href="#plot-m4ae221ae3e" x="305.717747" y="794.752704" style="fill: #ffa060; stroke: #ffa060; stroke-width: 0.6; stroke-linejoin: miter"/>
+     <use xlink:href="#plot-m4ae221ae3e" x="323.933943" y="810.784493" style="fill: #ffa060; stroke: #ffa060; stroke-width: 0.6; stroke-linejoin: miter"/>
+     <use xlink:href="#plot-m4ae221ae3e" x="342.15014" y="816.83238" style="fill: #ffa060; stroke: #ffa060; stroke-width: 0.6; stroke-linejoin: miter"/>
+     <use xlink:href="#plot-m4ae221ae3e" x="360.366336" y="801.421831" style="fill: #ffa060; stroke: #ffa060; stroke-width: 0.6; stroke-linejoin: miter"/>
+     <use xlink:href="#plot-m4ae221ae3e" x="378.582532" y="803.115487" style="fill: #ffa060; stroke: #ffa060; stroke-width: 0.6; stroke-linejoin: miter"/>
+     <use xlink:href="#plot-m4ae221ae3e" x="396.798729" y="810.55612" style="fill: #ffa060; stroke: #ffa060; stroke-width: 0.6; stroke-linejoin: miter"/>
+     <use xlink:href="#plot-m4ae221ae3e" x="415.014925" y="803.953467" style="fill: #ffa060; stroke: #ffa060; stroke-width: 0.6; stroke-linejoin: miter"/>
+     <use xlink:href="#plot-m4ae221ae3e" x="433.231121" y="801.11781" style="fill: #ffa060; stroke: #ffa060; stroke-width: 0.6; stroke-linejoin: miter"/>
+    </g>
    </g>
    <g id="plot-nbs-30-39-female">
-    <path d="M 287.501551 798.773833  L 290.537583 794.624778  L 292.966409 791.616217  L 295.395236 788.961374  L 297.216855 787.245436  L 299.038475 785.798936  L 300.860095 784.652078  L 302.681714 783.835064  L 303.896127 783.48855  L 305.11054 783.311004  L 306.93216 783.324205  L 309.360986 783.595629  L 311.789812 784.099922  L 314.825845 784.996472  L 318.469084 786.359016  L 323.933943 788.706363  L 325.148356 789.366778  L 326.362769 790.253526  L 328.184389 791.919877  L 330.613215 794.557753  L 335.470868 800.051181  L 337.292487 801.770494  L 338.5069 802.70432  L 339.721313 803.421229  L 340.935727 803.880924  L 342.15014 804.04311  L 342.757346 803.982005  L 343.971759 803.518165  L 345.186172 802.654366  L 346.400585 801.457269  L 348.222205 799.182507  L 350.651031 795.605103  L 354.294271 790.155672  L 356.11589 787.880909  L 357.330303 786.683812  L 358.544716 785.820014  L 359.759129 785.356173  L 360.973543 785.313021  L 362.795162 785.568519  L 364.616782 786.090279  L 366.438401 786.831756  L 368.867228 788.081731  L 372.510467 790.29261  L 377.368119 793.288292  L 381.011359 795.429827  L 384.047391 797.664238  L 389.51225 801.786756  L 391.33387 802.922591  L 393.155489 803.821431  L 394.977109 804.412578  L 396.191522 804.600825  L 397.405935 804.580017  L 398.620348 804.235995  L 399.834761 803.59533  L 401.049175 802.707464  L 402.870794 801.020312  L 405.29962 798.367014  L 408.94286 794.325266  L 410.764479 792.638115  L 411.978892 791.750249  L 413.193305 791.109584  L 414.407719 790.765562  L 416.229338 790.721815  L 420.479784 790.849114  L 422.90861 791.104787  L 425.337436 791.575628  L 427.159056 792.109487  L 428.980676 792.829054  L 430.802295 793.762048  L 432.623915 794.936186  L 433.231121 795.385943  L 433.231121 795.385943  " clip-path="url(#plot-p281e7e24cf)" style="fill: none; stroke: #f9db63; stroke-width: 1.15; stroke-linecap: square"/>
+    <path d="M 287.501551 798.773833  L 305.717747 783.288392  L 323.933943 788.706363  L 342.15014 804.04311  L 360.366336 785.295068  L 378.582532 793.953819  L 396.798729 804.625337  L 415.014925 790.720241  L 433.231121 795.385943  " clip-path="url(#plot-p281e7e24cf)" style="fill: none; stroke: #f9db63; stroke-width: 0.9; stroke-linecap: square"/>
+    <defs>
+     <path id="plot-m2b6d2622d5" d="M 0 0.95  C 0.251943 0.95 0.493601 0.849902 0.671751 0.671751  C 0.849902 0.493601 0.95 0.251943 0.95 0  C 0.95 -0.251943 0.849902 -0.493601 0.671751 -0.671751  C 0.493601 -0.849902 0.251943 -0.95 0 -0.95  C -0.251943 -0.95 -0.493601 -0.849902 -0.671751 -0.671751  C -0.849902 -0.493601 -0.95 -0.251943 -0.95 0  C -0.95 0.251943 -0.849902 0.493601 -0.671751 0.671751  C -0.493601 0.849902 -0.251943 0.95 0 0.95  z " style="stroke: #f9db63; stroke-width: 0.6"/>
+    </defs>
+    <g clip-path="url(#plot-p281e7e24cf)">
+     <use xlink:href="#plot-m2b6d2622d5" x="287.501551" y="798.773833" style="fill: #ffffff; stroke: #f9db63; stroke-width: 0.6"/>
+     <use xlink:href="#plot-m2b6d2622d5" x="305.717747" y="783.288392" style="fill: #ffffff; stroke: #f9db63; stroke-width: 0.6"/>
+     <use xlink:href="#plot-m2b6d2622d5" x="323.933943" y="788.706363" style="fill: #ffffff; stroke: #f9db63; stroke-width: 0.6"/>
+     <use xlink:href="#plot-m2b6d2622d5" x="342.15014" y="804.04311" style="fill: #ffffff; stroke: #f9db63; stroke-width: 0.6"/>
+     <use xlink:href="#plot-m2b6d2622d5" x="360.366336" y="785.295068" style="fill: #ffffff; stroke: #f9db63; stroke-width: 0.6"/>
+     <use xlink:href="#plot-m2b6d2622d5" x="378.582532" y="793.953819" style="fill: #ffffff; stroke: #f9db63; stroke-width: 0.6"/>
+     <use xlink:href="#plot-m2b6d2622d5" x="396.798729" y="804.625337" style="fill: #ffffff; stroke: #f9db63; stroke-width: 0.6"/>
+     <use xlink:href="#plot-m2b6d2622d5" x="415.014925" y="790.720241" style="fill: #ffffff; stroke: #f9db63; stroke-width: 0.6"/>
+     <use xlink:href="#plot-m2b6d2622d5" x="433.231121" y="795.385943" style="fill: #ffffff; stroke: #f9db63; stroke-width: 0.6"/>
+    </g>
    </g>
    <g id="plot-nbs-30-39-male">
-    <path d="M 287.501551 787.408378  L 289.930377 784.859472  L 292.359203 782.603576  L 294.788029 780.664444  L 297.216855 779.065828  L 299.038475 778.104621  L 300.860095 777.358336  L 302.681714 776.836996  L 304.503334 776.550622  L 306.324953 776.512287  L 308.146573 776.754359  L 309.968193 777.244886  L 312.397019 778.20158  L 315.433052 779.722202  L 322.71953 783.561392  L 329.398802 786.53542  L 334.256455 788.785614  L 336.685281 789.700436  L 339.114107 790.358058  L 340.935727 790.629693  L 342.757346 790.683291  L 348.829412 790.530681  L 356.11589 790.096536  L 362.187956 789.54545  L 364.616782 789.054347  L 368.867228 787.900643  L 373.117673 786.76203  L 375.5465 786.293103  L 377.975326 786.062347  L 379.189739 786.087113  L 380.404152 786.355074  L 381.618565 786.854092  L 383.440185 787.95161  L 385.261804 789.352389  L 392.548283 795.388738  L 393.762696 796.080303  L 394.977109 796.579321  L 396.191522 796.847282  L 398.013142 796.85493  L 400.441968 796.64562  L 403.478001 796.136143  L 407.12124 795.243118  L 411.371686 793.948334  L 416.836545 792.07353  L 419.265371 790.984885  L 422.301404 789.344285  L 425.337436 787.435004  L 428.980676 784.852875  L 433.231121 781.537929  L 433.231121 781.537929  " clip-path="url(#plot-p281e7e24cf)" style="fill: none; stroke-dasharray: 4.255,1.84; stroke-dashoffset: 0; stroke: #f9db63; stroke-width: 1.15"/>
+    <path d="M 287.501551 787.408378  L 305.717747 776.495191  L 323.933943 784.068025  L 342.15014 790.684698  L 360.366336 789.768583  L 378.582532 786.051812  L 396.798729 796.882582  L 415.014925 792.74425  L 433.231121 781.537929  " clip-path="url(#plot-p281e7e24cf)" style="fill: none; stroke-dasharray: 3.33,1.44; stroke-dashoffset: 0; stroke: #f9db63; stroke-width: 0.9"/>
+    <defs>
+     <path id="plot-m28a8d4cb0c" d="M -0.95 0.95  L 0.95 0.95  L 0.95 -0.95  L -0.95 -0.95  z " style="stroke: #f9db63; stroke-width: 0.6; stroke-linejoin: miter"/>
+    </defs>
+    <g clip-path="url(#plot-p281e7e24cf)">
+     <use xlink:href="#plot-m28a8d4cb0c" x="287.501551" y="787.408378" style="fill: #f9db63; stroke: #f9db63; stroke-width: 0.6; stroke-linejoin: miter"/>
+     <use xlink:href="#plot-m28a8d4cb0c" x="305.717747" y="776.495191" style="fill: #f9db63; stroke: #f9db63; stroke-width: 0.6; stroke-linejoin: miter"/>
+     <use xlink:href="#plot-m28a8d4cb0c" x="323.933943" y="784.068025" style="fill: #f9db63; stroke: #f9db63; stroke-width: 0.6; stroke-linejoin: miter"/>
+     <use xlink:href="#plot-m28a8d4cb0c" x="342.15014" y="790.684698" style="fill: #f9db63; stroke: #f9db63; stroke-width: 0.6; stroke-linejoin: miter"/>
+     <use xlink:href="#plot-m28a8d4cb0c" x="360.366336" y="789.768583" style="fill: #f9db63; stroke: #f9db63; stroke-width: 0.6; stroke-linejoin: miter"/>
+     <use xlink:href="#plot-m28a8d4cb0c" x="378.582532" y="786.051812" style="fill: #f9db63; stroke: #f9db63; stroke-width: 0.6; stroke-linejoin: miter"/>
+     <use xlink:href="#plot-m28a8d4cb0c" x="396.798729" y="796.882582" style="fill: #f9db63; stroke: #f9db63; stroke-width: 0.6; stroke-linejoin: miter"/>
+     <use xlink:href="#plot-m28a8d4cb0c" x="415.014925" y="792.74425" style="fill: #f9db63; stroke: #f9db63; stroke-width: 0.6; stroke-linejoin: miter"/>
+     <use xlink:href="#plot-m28a8d4cb0c" x="433.231121" y="781.537929" style="fill: #f9db63; stroke: #f9db63; stroke-width: 0.6; stroke-linejoin: miter"/>
+    </g>
    </g>
    <g id="plot-nbs-40-49-female">
-    <path d="M 287.501551 779.708049  L 291.751996 779.987906  L 296.609649 780.530268  L 302.681714 781.441123  L 307.539367 782.354249  L 309.968193 783.09829  L 314.218639 784.701466  L 317.861878 786.035243  L 320.290704 786.7266  L 322.112324 787.070149  L 323.933943 787.216838  L 339.114107 787.388378  L 343.364553 787.300621  L 344.578966 787.039116  L 346.400585 786.387514  L 348.222205 785.502504  L 351.258238 783.74653  L 354.901477 781.675021  L 356.723097 780.858088  L 358.544716 780.303741  L 359.759129 780.123281  L 360.973543 780.121683  L 362.187956 780.290011  L 364.009575 780.807093  L 365.831195 781.569108  L 368.867228 783.16168  L 373.117673 785.433614  L 374.939293 786.195629  L 376.760913 786.712711  L 377.975326 786.88104  L 379.796945 786.87607  L 382.832978 786.609363  L 387.083424 785.944331  L 392.548283 785.066565  L 395.584316 784.799858  L 397.405935 784.79865  L 398.620348 784.995532  L 400.441968 785.600325  L 402.263588 786.491598  L 404.692414 787.960549  L 409.550066 791.011628  L 411.371686 791.902902  L 413.193305 792.507695  L 414.407719 792.704576  L 416.229338 792.675354  L 418.050958 792.389989  L 419.872577 791.869565  L 421.694197 791.123193  L 423.515817 790.159979  L 425.337436 788.989032  L 427.766263 787.120373  L 430.195089 784.920192  L 432.623915 782.41008  L 433.231121 781.736656  L 433.231121 781.736656  " clip-path="url(#plot-p281e7e24cf)" style="fill: none; stroke: #d32e34; stroke-width: 1.15; stroke-linecap: square"/>
+    <path d="M 287.501551 779.708049  L 305.717747 781.954919  L 323.933943 787.216838  L 342.15014 787.393552  L 360.366336 780.099507  L 378.582532 786.903215  L 396.798729 784.772714  L 415.014925 792.730513  L 433.231121 781.736656  " clip-path="url(#plot-p281e7e24cf)" style="fill: none; stroke: #d32e34; stroke-width: 0.9; stroke-linecap: square"/>
+    <defs>
+     <path id="plot-m2f0bed13f1" d="M 0 0.95  C 0.251943 0.95 0.493601 0.849902 0.671751 0.671751  C 0.849902 0.493601 0.95 0.251943 0.95 0  C 0.95 -0.251943 0.849902 -0.493601 0.671751 -0.671751  C 0.493601 -0.849902 0.251943 -0.95 0 -0.95  C -0.251943 -0.95 -0.493601 -0.849902 -0.671751 -0.671751  C -0.849902 -0.493601 -0.95 -0.251943 -0.95 0  C -0.95 0.251943 -0.849902 0.493601 -0.671751 0.671751  C -0.493601 0.849902 -0.251943 0.95 0 0.95  z " style="stroke: #d32e34; stroke-width: 0.6"/>
+    </defs>
+    <g clip-path="url(#plot-p281e7e24cf)">
+     <use xlink:href="#plot-m2f0bed13f1" x="287.501551" y="779.708049" style="fill: #ffffff; stroke: #d32e34; stroke-width: 0.6"/>
+     <use xlink:href="#plot-m2f0bed13f1" x="305.717747" y="781.954919" style="fill: #ffffff; stroke: #d32e34; stroke-width: 0.6"/>
+     <use xlink:href="#plot-m2f0bed13f1" x="323.933943" y="787.216838" style="fill: #ffffff; stroke: #d32e34; stroke-width: 0.6"/>
+     <use xlink:href="#plot-m2f0bed13f1" x="342.15014" y="787.393552" style="fill: #ffffff; stroke: #d32e34; stroke-width: 0.6"/>
+     <use xlink:href="#plot-m2f0bed13f1" x="360.366336" y="780.099507" style="fill: #ffffff; stroke: #d32e34; stroke-width: 0.6"/>
+     <use xlink:href="#plot-m2f0bed13f1" x="378.582532" y="786.903215" style="fill: #ffffff; stroke: #d32e34; stroke-width: 0.6"/>
+     <use xlink:href="#plot-m2f0bed13f1" x="396.798729" y="784.772714" style="fill: #ffffff; stroke: #d32e34; stroke-width: 0.6"/>
+     <use xlink:href="#plot-m2f0bed13f1" x="415.014925" y="792.730513" style="fill: #ffffff; stroke: #d32e34; stroke-width: 0.6"/>
+     <use xlink:href="#plot-m2f0bed13f1" x="433.231121" y="781.736656" style="fill: #ffffff; stroke: #d32e34; stroke-width: 0.6"/>
+    </g>
    </g>
    <g id="plot-nbs-40-49-male">
-    <path d="M 287.501551 771.451911  L 290.537583 770.734142  L 293.573616 770.252999  L 297.216855 769.921342  L 301.467301 769.769838  L 306.324953 769.768538  L 308.146573 770.056256  L 309.968193 770.638212  L 311.789812 771.455537  L 314.218639 772.80968  L 319.076291 775.901101  L 322.112324 777.691095  L 324.54115 778.840175  L 328.184389 780.620327  L 334.256455 783.6326  L 336.685281 784.593663  L 339.114107 785.281816  L 340.935727 785.565265  L 342.757346 785.592896  L 343.971759 785.367654  L 345.186172 784.948193  L 347.007792 784.025647  L 349.436618 782.417935  L 355.508684 778.115418  L 357.330303 777.192872  L 358.544716 776.77341  L 359.759129 776.548169  L 361.580749 776.533603  L 365.223988 776.741765  L 369.474434 777.227817  L 375.5465 778.188802  L 380.404152 779.103156  L 382.832978 779.848517  L 387.083424 781.460033  L 390.726663 782.792468  L 393.155489 783.471091  L 394.977109 783.795868  L 396.798729 783.9139  L 399.834761 783.776824  L 402.870794 783.392628  L 406.514033 782.662484  L 410.157273 781.704942  L 415.014925 780.195589  L 416.836545 779.473966  L 418.658164 778.518456  L 420.479784 777.350028  L 422.90861 775.49716  L 425.337436 773.35275  L 428.373469 770.337976  L 432.016708 766.358137  L 433.231121 764.970661  L 433.231121 764.970661  " clip-path="url(#plot-p281e7e24cf)" style="fill: none; stroke-dasharray: 4.255,1.84; stroke-dashoffset: 0; stroke: #d32e34; stroke-width: 1.15"/>
+    <path d="M 287.501551 771.451911  L 305.717747 769.748194  L 323.933943 778.573063  L 342.15014 785.622568  L 360.366336 776.518496  L 378.582532 778.707715  L 396.798729 783.9139  L 415.014925 780.195589  L 433.231121 764.970661  " clip-path="url(#plot-p281e7e24cf)" style="fill: none; stroke-dasharray: 3.33,1.44; stroke-dashoffset: 0; stroke: #d32e34; stroke-width: 0.9"/>
+    <defs>
+     <path id="plot-m5a7e402ffd" d="M -0.95 0.95  L 0.95 0.95  L 0.95 -0.95  L -0.95 -0.95  z " style="stroke: #d32e34; stroke-width: 0.6; stroke-linejoin: miter"/>
+    </defs>
+    <g clip-path="url(#plot-p281e7e24cf)">
+     <use xlink:href="#plot-m5a7e402ffd" x="287.501551" y="771.451911" style="fill: #d32e34; stroke: #d32e34; stroke-width: 0.6; stroke-linejoin: miter"/>
+     <use xlink:href="#plot-m5a7e402ffd" x="305.717747" y="769.748194" style="fill: #d32e34; stroke: #d32e34; stroke-width: 0.6; stroke-linejoin: miter"/>
+     <use xlink:href="#plot-m5a7e402ffd" x="323.933943" y="778.573063" style="fill: #d32e34; stroke: #d32e34; stroke-width: 0.6; stroke-linejoin: miter"/>
+     <use xlink:href="#plot-m5a7e402ffd" x="342.15014" y="785.622568" style="fill: #d32e34; stroke: #d32e34; stroke-width: 0.6; stroke-linejoin: miter"/>
+     <use xlink:href="#plot-m5a7e402ffd" x="360.366336" y="776.518496" style="fill: #d32e34; stroke: #d32e34; stroke-width: 0.6; stroke-linejoin: miter"/>
+     <use xlink:href="#plot-m5a7e402ffd" x="378.582532" y="778.707715" style="fill: #d32e34; stroke: #d32e34; stroke-width: 0.6; stroke-linejoin: miter"/>
+     <use xlink:href="#plot-m5a7e402ffd" x="396.798729" y="783.9139" style="fill: #d32e34; stroke: #d32e34; stroke-width: 0.6; stroke-linejoin: miter"/>
+     <use xlink:href="#plot-m5a7e402ffd" x="415.014925" y="780.195589" style="fill: #d32e34; stroke: #d32e34; stroke-width: 0.6; stroke-linejoin: miter"/>
+     <use xlink:href="#plot-m5a7e402ffd" x="433.231121" y="764.970661" style="fill: #d32e34; stroke: #d32e34; stroke-width: 0.6; stroke-linejoin: miter"/>
+    </g>
    </g>
    <g id="plot-nbs-50-59-female">
-    <path d="M 287.501551 749.483923  L 296.002442 749.004809  L 303.288921 748.810906  L 310.575399 748.842424  L 319.683497 749.117417  L 326.362769 749.494139  L 330.006009 750.017919  L 338.5069 751.385586  L 341.542933 751.591618  L 343.364553 751.530298  L 345.186172 751.20331  L 347.007792 750.663069  L 349.436618 749.721595  L 355.508684 747.202048  L 357.330303 746.661807  L 359.151923 746.334819  L 360.973543 746.271085  L 364.616782 746.451459  L 368.867228 746.908122  L 384.654598 748.857238  L 399.227555 750.372408  L 415.622132 751.853458  L 419.872577 752.563248  L 424.123023 753.492265  L 429.587882 754.936984  L 433.231121 756.013585  L 433.231121 756.013585  " clip-path="url(#plot-p281e7e24cf)" style="fill: none; stroke: #e99bdb; stroke-width: 1.15; stroke-linecap: square"/>
+    <path d="M 287.501551 749.483923  L 305.717747 748.797281  L 323.933943 749.299854  L 342.15014 751.598223  L 360.366336 746.266894  L 378.582532 748.192898  L 396.798729 750.152155  L 415.014925 751.772559  L 433.231121 756.013585  " clip-path="url(#plot-p281e7e24cf)" style="fill: none; stroke: #e99bdb; stroke-width: 0.9; stroke-linecap: square"/>
+    <defs>
+     <path id="plot-m6d83cf6882" d="M 0 0.95  C 0.251943 0.95 0.493601 0.849902 0.671751 0.671751  C 0.849902 0.493601 0.95 0.251943 0.95 0  C 0.95 -0.251943 0.849902 -0.493601 0.671751 -0.671751  C 0.493601 -0.849902 0.251943 -0.95 0 -0.95  C -0.251943 -0.95 -0.493601 -0.849902 -0.671751 -0.671751  C -0.849902 -0.493601 -0.95 -0.251943 -0.95 0  C -0.95 0.251943 -0.849902 0.493601 -0.671751 0.671751  C -0.493601 0.849902 -0.251943 0.95 0 0.95  z " style="stroke: #e99bdb; stroke-width: 0.6"/>
+    </defs>
+    <g clip-path="url(#plot-p281e7e24cf)">
+     <use xlink:href="#plot-m6d83cf6882" x="287.501551" y="749.483923" style="fill: #ffffff; stroke: #e99bdb; stroke-width: 0.6"/>
+     <use xlink:href="#plot-m6d83cf6882" x="305.717747" y="748.797281" style="fill: #ffffff; stroke: #e99bdb; stroke-width: 0.6"/>
+     <use xlink:href="#plot-m6d83cf6882" x="323.933943" y="749.299854" style="fill: #ffffff; stroke: #e99bdb; stroke-width: 0.6"/>
+     <use xlink:href="#plot-m6d83cf6882" x="342.15014" y="751.598223" style="fill: #ffffff; stroke: #e99bdb; stroke-width: 0.6"/>
+     <use xlink:href="#plot-m6d83cf6882" x="360.366336" y="746.266894" style="fill: #ffffff; stroke: #e99bdb; stroke-width: 0.6"/>
+     <use xlink:href="#plot-m6d83cf6882" x="378.582532" y="748.192898" style="fill: #ffffff; stroke: #e99bdb; stroke-width: 0.6"/>
+     <use xlink:href="#plot-m6d83cf6882" x="396.798729" y="750.152155" style="fill: #ffffff; stroke: #e99bdb; stroke-width: 0.6"/>
+     <use xlink:href="#plot-m6d83cf6882" x="415.014925" y="751.772559" style="fill: #ffffff; stroke: #e99bdb; stroke-width: 0.6"/>
+     <use xlink:href="#plot-m6d83cf6882" x="433.231121" y="756.013585" style="fill: #ffffff; stroke: #e99bdb; stroke-width: 0.6"/>
+    </g>
    </g>
    <g id="plot-nbs-50-59-male">
-    <path d="M 287.501551 754.762302  L 293.573616 755.481005  L 300.252888 756.504217  L 306.93216 757.73183  L 309.968193 758.569177  L 319.683497 761.534369  L 322.112324 761.922444  L 323.933943 762.019049  L 325.755563 761.918063  L 328.184389 761.518141  L 331.220422 760.726642  L 339.114107 758.436928  L 341.542933 758.038306  L 347.007792 757.652111  L 354.901477 757.273037  L 360.973543 757.19529  L 363.402369 757.430321  L 365.831195 757.901367  L 370.081641 759.009653  L 374.332087 760.04566  L 376.760913 760.410499  L 378.582532 760.50343  L 382.225772 760.370034  L 387.083424 759.926139  L 393.762696 759.315784  L 396.798729 759.220773  L 398.013142 759.340076  L 399.227555 759.675789  L 400.441968 760.194619  L 402.263588 761.243378  L 404.692414 762.971886  L 409.550066 766.56208  L 411.371686 767.610838  L 412.586099 768.129668  L 413.800512 768.465381  L 415.014925 768.584685  L 416.836545 768.456024  L 418.658164 768.074875  L 420.479784 767.448481  L 422.301404 766.58409  L 424.123023 765.488946  L 425.944643 764.170295  L 428.373469 762.07694  L 430.802295 759.616296  L 433.231121 756.805537  L 433.231121 756.805537  " clip-path="url(#plot-p281e7e24cf)" style="fill: none; stroke-dasharray: 4.255,1.84; stroke-dashoffset: 0; stroke: #e99bdb; stroke-width: 1.15"/>
+    <path d="M 287.501551 754.762302  L 305.717747 757.476614  L 323.933943 762.019049  L 342.15014 757.983599  L 360.366336 757.184472  L 378.582532 760.50343  L 396.798729 759.220773  L 415.014925 768.584685  L 433.231121 756.805537  " clip-path="url(#plot-p281e7e24cf)" style="fill: none; stroke-dasharray: 3.33,1.44; stroke-dashoffset: 0; stroke: #e99bdb; stroke-width: 0.9"/>
+    <defs>
+     <path id="plot-m472f5cd74a" d="M -0.95 0.95  L 0.95 0.95  L 0.95 -0.95  L -0.95 -0.95  z " style="stroke: #e99bdb; stroke-width: 0.6; stroke-linejoin: miter"/>
+    </defs>
+    <g clip-path="url(#plot-p281e7e24cf)">
+     <use xlink:href="#plot-m472f5cd74a" x="287.501551" y="754.762302" style="fill: #e99bdb; stroke: #e99bdb; stroke-width: 0.6; stroke-linejoin: miter"/>
+     <use xlink:href="#plot-m472f5cd74a" x="305.717747" y="757.476614" style="fill: #e99bdb; stroke: #e99bdb; stroke-width: 0.6; stroke-linejoin: miter"/>
+     <use xlink:href="#plot-m472f5cd74a" x="323.933943" y="762.019049" style="fill: #e99bdb; stroke: #e99bdb; stroke-width: 0.6; stroke-linejoin: miter"/>
+     <use xlink:href="#plot-m472f5cd74a" x="342.15014" y="757.983599" style="fill: #e99bdb; stroke: #e99bdb; stroke-width: 0.6; stroke-linejoin: miter"/>
+     <use xlink:href="#plot-m472f5cd74a" x="360.366336" y="757.184472" style="fill: #e99bdb; stroke: #e99bdb; stroke-width: 0.6; stroke-linejoin: miter"/>
+     <use xlink:href="#plot-m472f5cd74a" x="378.582532" y="760.50343" style="fill: #e99bdb; stroke: #e99bdb; stroke-width: 0.6; stroke-linejoin: miter"/>
+     <use xlink:href="#plot-m472f5cd74a" x="396.798729" y="759.220773" style="fill: #e99bdb; stroke: #e99bdb; stroke-width: 0.6; stroke-linejoin: miter"/>
+     <use xlink:href="#plot-m472f5cd74a" x="415.014925" y="768.584685" style="fill: #e99bdb; stroke: #e99bdb; stroke-width: 0.6; stroke-linejoin: miter"/>
+     <use xlink:href="#plot-m472f5cd74a" x="433.231121" y="756.805537" style="fill: #e99bdb; stroke: #e99bdb; stroke-width: 0.6; stroke-linejoin: miter"/>
+    </g>
    </g>
    <g id="plot-nbs-60-69-female">
-    <path d="M 287.501551 728.216016  L 292.966409 727.923564  L 300.252888 727.782902  L 308.146573 727.839538  L 311.789812 728.142425  L 323.933943 729.388256  L 337.292487 729.754043  L 343.364553 729.733305  L 345.186172 729.455257  L 347.614999 728.81185  L 351.258238 727.524364  L 355.508684 726.052856  L 357.93751 725.477954  L 359.759129 725.27244  L 361.580749 725.293617  L 364.009575 725.56177  L 366.438401 726.048308  L 369.474434 726.884473  L 374.332087 728.510157  L 381.618565 731.142777  L 384.654598 732.684052  L 390.119457 735.517179  L 392.548283 736.490885  L 394.369903 736.994692  L 396.191522 737.244813  L 398.620348 737.207834  L 401.656381 736.919793  L 406.514033 736.187966  L 411.371686 735.51172  L 414.407719 735.314868  L 417.443751 735.392956  L 420.479784 735.721427  L 423.515817 736.272273  L 427.159056 737.188667  L 430.802295 738.33943  L 433.231121 739.213686  L 433.231121 739.213686  " clip-path="url(#plot-p281e7e24cf)" style="fill: none; stroke: #7ec5ea; stroke-width: 1.15; stroke-linecap: square"/>
+    <path d="M 287.501551 728.216016  L 305.717747 727.770883  L 323.933943 729.388256  L 342.15014 729.791064  L 360.366336 725.257664  L 378.582532 729.939224  L 396.798729 737.262547  L 415.014925 735.308499  L 433.231121 739.213686  " clip-path="url(#plot-p281e7e24cf)" style="fill: none; stroke: #7ec5ea; stroke-width: 0.9; stroke-linecap: square"/>
+    <defs>
+     <path id="plot-mb2cb1a6b73" d="M 0 0.95  C 0.251943 0.95 0.493601 0.849902 0.671751 0.671751  C 0.849902 0.493601 0.95 0.251943 0.95 0  C 0.95 -0.251943 0.849902 -0.493601 0.671751 -0.671751  C 0.493601 -0.849902 0.251943 -0.95 0 -0.95  C -0.251943 -0.95 -0.493601 -0.849902 -0.671751 -0.671751  C -0.849902 -0.493601 -0.95 -0.251943 -0.95 0  C -0.95 0.251943 -0.849902 0.493601 -0.671751 0.671751  C -0.493601 0.849902 -0.251943 0.95 0 0.95  z " style="stroke: #7ec5ea; stroke-width: 0.6"/>
+    </defs>
+    <g clip-path="url(#plot-p281e7e24cf)">
+     <use xlink:href="#plot-mb2cb1a6b73" x="287.501551" y="728.216016" style="fill: #ffffff; stroke: #7ec5ea; stroke-width: 0.6"/>
+     <use xlink:href="#plot-mb2cb1a6b73" x="305.717747" y="727.770883" style="fill: #ffffff; stroke: #7ec5ea; stroke-width: 0.6"/>
+     <use xlink:href="#plot-mb2cb1a6b73" x="323.933943" y="729.388256" style="fill: #ffffff; stroke: #7ec5ea; stroke-width: 0.6"/>
+     <use xlink:href="#plot-mb2cb1a6b73" x="342.15014" y="729.791064" style="fill: #ffffff; stroke: #7ec5ea; stroke-width: 0.6"/>
+     <use xlink:href="#plot-mb2cb1a6b73" x="360.366336" y="725.257664" style="fill: #ffffff; stroke: #7ec5ea; stroke-width: 0.6"/>
+     <use xlink:href="#plot-mb2cb1a6b73" x="378.582532" y="729.939224" style="fill: #ffffff; stroke: #7ec5ea; stroke-width: 0.6"/>
+     <use xlink:href="#plot-mb2cb1a6b73" x="396.798729" y="737.262547" style="fill: #ffffff; stroke: #7ec5ea; stroke-width: 0.6"/>
+     <use xlink:href="#plot-mb2cb1a6b73" x="415.014925" y="735.308499" style="fill: #ffffff; stroke: #7ec5ea; stroke-width: 0.6"/>
+     <use xlink:href="#plot-mb2cb1a6b73" x="433.231121" y="739.213686" style="fill: #ffffff; stroke: #7ec5ea; stroke-width: 0.6"/>
+    </g>
    </g>
    <g id="plot-nbs-60-69-male">
-    <path d="M 287.501551 742.211572  L 296.002442 742.753736  L 306.324953 743.638422  L 313.611432 744.454945  L 325.148356 746.005007  L 330.006009 746.900794  L 336.078074 748.033941  L 339.114107 748.414445  L 342.15014 748.559798  L 343.971759 748.399771  L 345.793379 747.965413  L 348.222205 747.078069  L 351.865444 745.416839  L 354.901477 744.079049  L 357.330303 743.267908  L 359.151923 742.917373  L 360.973543 742.849281  L 364.009575 743.002149  L 367.652815 743.415015  L 372.510467 744.207268  L 381.618565 745.926163  L 385.869011 747.103083  L 390.726663 748.419615  L 393.762696 748.99372  L 396.191522 749.205427  L 398.013142 749.159163  L 399.834761 748.886134  L 402.263588 748.236281  L 405.29962 747.109289  L 413.193305 743.921929  L 415.622132 743.258016  L 422.90861 741.633888  L 428.980676 740.507317  L 433.231121 739.87716  L 433.231121 739.87716  " clip-path="url(#plot-p281e7e24cf)" style="fill: none; stroke-dasharray: 4.255,1.84; stroke-dashoffset: 0; stroke: #7ec5ea; stroke-width: 1.15"/>
+    <path d="M 287.501551 742.211572  L 305.717747 743.580756  L 323.933943 745.826993  L 342.15014 748.559798  L 360.366336 742.844557  L 378.582532 745.28658  L 396.798729 749.214996  L 415.014925 743.403671  L 433.231121 739.87716  " clip-path="url(#plot-p281e7e24cf)" style="fill: none; stroke-dasharray: 3.33,1.44; stroke-dashoffset: 0; stroke: #7ec5ea; stroke-width: 0.9"/>
+    <defs>
+     <path id="plot-m1deae8e113" d="M -0.95 0.95  L 0.95 0.95  L 0.95 -0.95  L -0.95 -0.95  z " style="stroke: #7ec5ea; stroke-width: 0.6; stroke-linejoin: miter"/>
+    </defs>
+    <g clip-path="url(#plot-p281e7e24cf)">
+     <use xlink:href="#plot-m1deae8e113" x="287.501551" y="742.211572" style="fill: #7ec5ea; stroke: #7ec5ea; stroke-width: 0.6; stroke-linejoin: miter"/>
+     <use xlink:href="#plot-m1deae8e113" x="305.717747" y="743.580756" style="fill: #7ec5ea; stroke: #7ec5ea; stroke-width: 0.6; stroke-linejoin: miter"/>
+     <use xlink:href="#plot-m1deae8e113" x="323.933943" y="745.826993" style="fill: #7ec5ea; stroke: #7ec5ea; stroke-width: 0.6; stroke-linejoin: miter"/>
+     <use xlink:href="#plot-m1deae8e113" x="342.15014" y="748.559798" style="fill: #7ec5ea; stroke: #7ec5ea; stroke-width: 0.6; stroke-linejoin: miter"/>
+     <use xlink:href="#plot-m1deae8e113" x="360.366336" y="742.844557" style="fill: #7ec5ea; stroke: #7ec5ea; stroke-width: 0.6; stroke-linejoin: miter"/>
+     <use xlink:href="#plot-m1deae8e113" x="378.582532" y="745.28658" style="fill: #7ec5ea; stroke: #7ec5ea; stroke-width: 0.6; stroke-linejoin: miter"/>
+     <use xlink:href="#plot-m1deae8e113" x="396.798729" y="749.214996" style="fill: #7ec5ea; stroke: #7ec5ea; stroke-width: 0.6; stroke-linejoin: miter"/>
+     <use xlink:href="#plot-m1deae8e113" x="415.014925" y="743.403671" style="fill: #7ec5ea; stroke: #7ec5ea; stroke-width: 0.6; stroke-linejoin: miter"/>
+     <use xlink:href="#plot-m1deae8e113" x="433.231121" y="739.87716" style="fill: #7ec5ea; stroke: #7ec5ea; stroke-width: 0.6; stroke-linejoin: miter"/>
+    </g>
    </g>
    <g id="plot-nbs-70+-female">
-    <path d="M 287.501551 730.787085  L 291.14479 729.796085  L 294.788029 729.038058  L 298.431268 728.50568  L 302.074508 728.191625  L 305.717747 728.088568  L 308.146573 728.234527  L 310.575399 728.615445  L 314.218639 729.440471  L 319.683497 730.67801  L 322.112324 731.008199  L 324.54115 731.091069  L 330.613215 730.952942  L 337.292487 730.578991  L 342.757346 730.128306  L 344.578966 729.736466  L 346.400585 729.119284  L 348.829412 728.059443  L 355.508684 724.953689  L 357.330303 724.364729  L 359.151923 724.010519  L 360.973543 723.954183  L 362.795162 724.189645  L 364.616782 724.653645  L 367.045608 725.520086  L 374.332087 728.414892  L 376.153706 728.878892  L 377.975326 729.114355  L 380.404152 729.082729  L 383.440185 728.82711  L 388.905044 728.091853  L 393.762696 727.525638  L 396.798729 727.397187  L 398.620348 727.518805  L 400.441968 727.848912  L 402.870794 728.523282  L 411.978892 731.418956  L 413.800512 731.685358  L 415.622132 731.738301  L 419.265371 731.615203  L 422.90861 731.280198  L 426.551849 730.697918  L 429.587882 729.998279  L 432.623915 729.081895  L 433.231121 728.870807  L 433.231121 728.870807  " clip-path="url(#plot-p281e7e24cf)" style="fill: none; stroke: #4388cf; stroke-width: 1.15; stroke-linecap: square"/>
+    <path d="M 287.501551 730.787085  L 305.717747 728.088568  L 323.933943 731.092303  L 342.15014 730.197482  L 360.366336 723.937254  L 378.582532 729.131284  L 396.798729 727.397187  L 415.014925 731.740698  L 433.231121 728.870807  " clip-path="url(#plot-p281e7e24cf)" style="fill: none; stroke: #4388cf; stroke-width: 0.9; stroke-linecap: square"/>
+    <defs>
+     <path id="plot-ma04679af0e" d="M 0 0.95  C 0.251943 0.95 0.493601 0.849902 0.671751 0.671751  C 0.849902 0.493601 0.95 0.251943 0.95 0  C 0.95 -0.251943 0.849902 -0.493601 0.671751 -0.671751  C 0.493601 -0.849902 0.251943 -0.95 0 -0.95  C -0.251943 -0.95 -0.493601 -0.849902 -0.671751 -0.671751  C -0.849902 -0.493601 -0.95 -0.251943 -0.95 0  C -0.95 0.251943 -0.849902 0.493601 -0.671751 0.671751  C -0.493601 0.849902 -0.251943 0.95 0 0.95  z " style="stroke: #4388cf; stroke-width: 0.6"/>
+    </defs>
+    <g clip-path="url(#plot-p281e7e24cf)">
+     <use xlink:href="#plot-ma04679af0e" x="287.501551" y="730.787085" style="fill: #ffffff; stroke: #4388cf; stroke-width: 0.6"/>
+     <use xlink:href="#plot-ma04679af0e" x="305.717747" y="728.088568" style="fill: #ffffff; stroke: #4388cf; stroke-width: 0.6"/>
+     <use xlink:href="#plot-ma04679af0e" x="323.933943" y="731.092303" style="fill: #ffffff; stroke: #4388cf; stroke-width: 0.6"/>
+     <use xlink:href="#plot-ma04679af0e" x="342.15014" y="730.197482" style="fill: #ffffff; stroke: #4388cf; stroke-width: 0.6"/>
+     <use xlink:href="#plot-ma04679af0e" x="360.366336" y="723.937254" style="fill: #ffffff; stroke: #4388cf; stroke-width: 0.6"/>
+     <use xlink:href="#plot-ma04679af0e" x="378.582532" y="729.131284" style="fill: #ffffff; stroke: #4388cf; stroke-width: 0.6"/>
+     <use xlink:href="#plot-ma04679af0e" x="396.798729" y="727.397187" style="fill: #ffffff; stroke: #4388cf; stroke-width: 0.6"/>
+     <use xlink:href="#plot-ma04679af0e" x="415.014925" y="731.740698" style="fill: #ffffff; stroke: #4388cf; stroke-width: 0.6"/>
+     <use xlink:href="#plot-ma04679af0e" x="433.231121" y="728.870807" style="fill: #ffffff; stroke: #4388cf; stroke-width: 0.6"/>
+    </g>
    </g>
    <g id="plot-nbs-70+-male">
-    <path d="M 287.501551 742.038585  L 292.966409 739.889401  L 297.216855 738.456653  L 300.860095 737.488905  L 303.896127 736.920233  L 306.93216 736.590064  L 314.825845 735.986605  L 320.897911 735.730562  L 325.148356 735.737431  L 327.577183 736.039686  L 330.613215 736.704548  L 338.5069 738.662826  L 340.935727 738.965081  L 342.757346 738.992962  L 344.578966 738.793821  L 347.007792 738.236748  L 350.043825 737.247553  L 355.508684 735.385003  L 357.93751 734.82793  L 359.759129 734.628789  L 362.187956 734.67684  L 365.223988 735.008556  L 369.474434 735.756662  L 375.5465 736.821895  L 378.582532 737.098125  L 390.119457 737.496053  L 397.405935 737.557216  L 399.227555 737.339749  L 401.049175 736.911212  L 403.478001 736.110991  L 411.371686 733.274686  L 413.193305 732.910109  L 415.014925 732.775792  L 420.479784 732.887333  L 424.73023 733.215773  L 428.373469 733.749354  L 431.409502 734.420055  L 433.231121 734.937513  L 433.231121 734.937513  " clip-path="url(#plot-p281e7e24cf)" style="fill: none; stroke-dasharray: 4.255,1.84; stroke-dashoffset: 0; stroke: #4388cf; stroke-width: 1.15"/>
+    <path d="M 287.501551 742.038585  L 305.717747 736.701192  L 323.933943 735.695233  L 342.15014 739.007279  L 360.366336 734.614472  L 378.582532 737.098125  L 396.798729 737.57285  L 415.014925 732.775792  L 433.231121 734.937513  " clip-path="url(#plot-p281e7e24cf)" style="fill: none; stroke-dasharray: 3.33,1.44; stroke-dashoffset: 0; stroke: #4388cf; stroke-width: 0.9"/>
+    <defs>
+     <path id="plot-mf938e772c9" d="M -0.95 0.95  L 0.95 0.95  L 0.95 -0.95  L -0.95 -0.95  z " style="stroke: #4388cf; stroke-width: 0.6; stroke-linejoin: miter"/>
+    </defs>
+    <g clip-path="url(#plot-p281e7e24cf)">
+     <use xlink:href="#plot-mf938e772c9" x="287.501551" y="742.038585" style="fill: #4388cf; stroke: #4388cf; stroke-width: 0.6; stroke-linejoin: miter"/>
+     <use xlink:href="#plot-mf938e772c9" x="305.717747" y="736.701192" style="fill: #4388cf; stroke: #4388cf; stroke-width: 0.6; stroke-linejoin: miter"/>
+     <use xlink:href="#plot-mf938e772c9" x="323.933943" y="735.695233" style="fill: #4388cf; stroke: #4388cf; stroke-width: 0.6; stroke-linejoin: miter"/>
+     <use xlink:href="#plot-mf938e772c9" x="342.15014" y="739.007279" style="fill: #4388cf; stroke: #4388cf; stroke-width: 0.6; stroke-linejoin: miter"/>
+     <use xlink:href="#plot-mf938e772c9" x="360.366336" y="734.614472" style="fill: #4388cf; stroke: #4388cf; stroke-width: 0.6; stroke-linejoin: miter"/>
+     <use xlink:href="#plot-mf938e772c9" x="378.582532" y="737.098125" style="fill: #4388cf; stroke: #4388cf; stroke-width: 0.6; stroke-linejoin: miter"/>
+     <use xlink:href="#plot-mf938e772c9" x="396.798729" y="737.57285" style="fill: #4388cf; stroke: #4388cf; stroke-width: 0.6; stroke-linejoin: miter"/>
+     <use xlink:href="#plot-mf938e772c9" x="415.014925" y="732.775792" style="fill: #4388cf; stroke: #4388cf; stroke-width: 0.6; stroke-linejoin: miter"/>
+     <use xlink:href="#plot-mf938e772c9" x="433.231121" y="734.937513" style="fill: #4388cf; stroke: #4388cf; stroke-width: 0.6; stroke-linejoin: miter"/>
+    </g>
    </g>
   </g>
   </g><g id="patch_322">
@@ -2389,7 +2557,7 @@
             <path id="m4c2b8c310d10" data-name="m4c2b8c310d" class="st54" d="M557.5,758.3v2.7"/>
           </g>
           <g id="text_160">
-            <text class="st75" transform="translate(526.6 795.3) rotate(-36) translate(-3.667 0)" style="font-size:11.65px"><tspan x="0" y="0">Total fiber</tspan></text>
+            <text class="st75" transform="translate(519.3 800.6) rotate(-36) translate(-3.667 0)" style="font-size:11.65px"><tspan x="0" y="0">Dietary fiber</tspan></text>
           </g>
         </g>
         <g id="xtick_60">
@@ -2549,7 +2717,7 @@
             <path id="m4c2b8c310d15" data-name="m4c2b8c310d" class="st54" d="M784.9,758.3v2.7"/>
           </g>
           <g id="text_173">
-            <text class="st75" transform="translate(775.4 779.7) rotate(-36) translate(-1.399 0)" style="font-size:11.65px"><tspan x="0" y="0">60+</tspan></text>
+            <text class="st75" transform="translate(775.4 779.7) rotate(-36) translate(-1.399 0)" style="font-size:11.65px"><tspan x="0" y="0">≥60</tspan></text>
           </g>
         </g>
         <g id="xtick_65">
@@ -2637,14 +2805,14 @@
         <path class="st30" d="M767,758.3h57.9"/>
       </g>
       <g id="text_181">
-        <text class="st75" transform="translate(780.6 649.7) translate(-3.056 0)" style="font-size:12px"><tspan x="0" y="0">Elderly</tspan></text>
+        <text class="st75" transform="translate(795.95 649.7)" text-anchor="middle" style="font-size:12px"><tspan x="0" y="0">Ages ≥60</tspan></text>
       </g>
     </g>
     <g id="layout-panel-f-energy_ratio" transform="translate(0 -84)">
       <g id="patch_332">
         <path class="st79" d="M505.3,974.8h89.3v-118.4h-89.3V974.8Z"/>
       </g>
-      <g id="slot-panel-f-energy_adequacy" data-rect="505.3 856.4 89.3 118.4" data-xlim="1.0579217100872924 1.5249597787786073" data-ylim="0.7463633852646152 0.9714889094430814" transform="translate(505.3 856.4) scale(0.9995082374700838 0.9994365676349958) translate(-505.27411200000006 -926.377344)" stroke-linejoin="round" stroke-linecap="butt"><g id="plot-panel-f-energy_adequacy">
+      <g id="slot-panel-f-energy_ratio" data-rect="505.3 856.4 89.3 118.4" data-xlim="1.0579217100872924 1.5249597787786073" data-ylim="0.7463633852646152 0.9714889094430814" transform="translate(505.3 856.4) scale(0.9995082374700838 0.9994365676349958) translate(-505.27411200000006 -926.377344)" stroke-linejoin="round" stroke-linecap="butt"><g id="plot-panel-f-energy_ratio">
    <g id="plot-PathCollection_13">
     <defs>
      <path id="plot-m9ed8ac8654" d="M 0 1.118034  C 0.296506 1.118034 0.580908 1.000231 0.790569 0.790569  C 1.000231 0.580908 1.118034 0.296506 1.118034 0  C 1.118034 -0.296506 1.000231 -0.580908 0.790569 -0.790569  C 0.580908 -1.000231 0.296506 -1.118034 0 -1.118034  C -0.296506 -1.118034 -0.580908 -1.000231 -0.790569 -0.790569  C -1.000231 -0.580908 -1.118034 -0.296506 -1.118034 0  C -1.118034 0.296506 -1.000231 0.580908 -0.790569 0.790569  C -0.580908 1.000231 -0.296506 1.118034 0 1.118034  z "/>
@@ -2887,10 +3055,10 @@
         <path class="st30" d="M505.3,974.8h89.3"/>
       </g>
       <g id="text_187">
-        <text class="st75" transform="translate(505.3 842)" style="font-size:12px"><tspan x="0" y="0" data-stat="R2" data-outcome="energy_adequacy">R² = 0.22</tspan></text>
+        <text class="st75" transform="translate(505.3 842)" style="font-size:12px"><tspan x="0" y="0" data-stat="R2" data-outcome="energy_ratio">R² = 0.22</tspan></text>
       </g>
       <g id="text_188">
-        <text class="st75" transform="translate(505.3 853.8)" style="font-size:12px"><tspan x="0" y="0" data-stat="slope" data-outcome="energy_adequacy">Slope = 0.34</tspan></text>
+        <text class="st75" transform="translate(505.3 853.8)" style="font-size:12px"><tspan x="0" y="0" data-stat="slope" data-outcome="energy_ratio">Slope = 0.34</tspan></text>
       </g>
       <g id="text_189">
         <text class="st75" transform="translate(523.2 829.1) translate(-5.391 0)" style="font-size:12px"><tspan x="0" y="0">Energy ratio</tspan></text>
@@ -3118,7 +3286,7 @@
         <text class="st75" transform="translate(618.9 842)" style="font-size:12px"><tspan x="0" y="0" data-stat="R2" data-outcome="fat_DI">R² = 0.45</tspan></text>
       </g>
       <g id="text_197">
-        <text class="st75" transform="translate(618.9 853.8)" style="font-size:12px"><tspan x="0" y="0" data-stat="slope" data-outcome="fat_DI">Slope = -0.71</tspan></text>
+        <text class="st75" transform="translate(618.9 853.8)" style="font-size:12px"><tspan x="0" y="0" data-stat="slope" data-outcome="fat_DI">Slope = −0.71</tspan></text>
       </g>
       <g id="text_198">
         <text class="st75" transform="translate(650 829.1) translate(-2.723 0)" style="font-size:12px"><tspan x="0" y="0">Fat DI</tspan></text>

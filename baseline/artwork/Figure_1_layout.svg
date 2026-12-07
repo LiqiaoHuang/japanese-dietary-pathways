@@ -173,62 +173,62 @@
       <g id="slot-panel-a-food-group-1" data-rect="54.8 105.2 230.7 151.3" data-xlim="-0.975 12.775" data-ylim="0.0 650.0"/><g id="matplotlib.axis_1" transform="translate(0 -84)">
         <g id="xtick_1">
           <g id="text_1">
-            <text class="st75" transform="translate(73.7 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">20-29</tspan></text>
+            <text class="st75" transform="translate(73.7 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">20–29</tspan></text>
           </g>
         </g>
         <g id="xtick_2">
           <g id="text_2">
-            <text class="st75" transform="translate(90.5 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">30-39</tspan></text>
+            <text class="st75" transform="translate(90.5 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">30–39</tspan></text>
           </g>
         </g>
         <g id="xtick_3">
           <g id="text_3">
-            <text class="st75" transform="translate(107.3 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">40-49</tspan></text>
+            <text class="st75" transform="translate(107.3 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">40–49</tspan></text>
           </g>
         </g>
         <g id="xtick_4">
           <g id="text_4">
-            <text class="st75" transform="translate(124.1 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">50-59</tspan></text>
+            <text class="st75" transform="translate(124.1 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">50–59</tspan></text>
           </g>
         </g>
         <g id="xtick_5">
           <g id="text_5">
-            <text class="st75" transform="translate(140.8 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">60-69</tspan></text>
+            <text class="st75" transform="translate(140.8 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">60–69</tspan></text>
           </g>
         </g>
         <g id="xtick_6">
           <g id="text_6">
-            <text class="st75" transform="translate(157.6 360.4) rotate(-90) translate(-1.399 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">70+</tspan></text>
+            <text class="st75" transform="translate(157.6 360.4) rotate(-90) translate(-1.399 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">≥70</tspan></text>
           </g>
         </g>
         <g id="xtick_7">
           <g id="text_7">
-            <text class="st75" transform="translate(187.8 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">20-29</tspan></text>
+            <text class="st75" transform="translate(187.8 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">20–29</tspan></text>
           </g>
         </g>
         <g id="xtick_8">
           <g id="text_8">
-            <text class="st75" transform="translate(204.6 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">30-39</tspan></text>
+            <text class="st75" transform="translate(204.6 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">30–39</tspan></text>
           </g>
         </g>
         <g id="xtick_9">
           <g id="text_9">
-            <text class="st75" transform="translate(221.4 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">40-49</tspan></text>
+            <text class="st75" transform="translate(221.4 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">40–49</tspan></text>
           </g>
         </g>
         <g id="xtick_10">
           <g id="text_10">
-            <text class="st75" transform="translate(238.2 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">50-59</tspan></text>
+            <text class="st75" transform="translate(238.2 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">50–59</tspan></text>
           </g>
         </g>
         <g id="xtick_11">
           <g id="text_11">
-            <text class="st75" transform="translate(255 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">60-69</tspan></text>
+            <text class="st75" transform="translate(255 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">60–69</tspan></text>
           </g>
         </g>
         <g id="xtick_12">
           <g id="text_12">
-            <text class="st75" transform="translate(271.7 360.4) rotate(-90) translate(-1.399 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">70+</tspan></text>
+            <text class="st75" transform="translate(271.7 360.4) rotate(-90) translate(-1.399 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">≥70</tspan></text>
           </g>
         </g>
       </g>
@@ -316,7 +316,7 @@
           <path class="st502" d="M120.9,401h8.5v-7h-8.5V401Z"/>
         </g>
         <g id="text_24">
-          <text class="st75" transform="translate(133.9 401)" style="font-size:11.25px"><tspan x="0" y="0">Milk and dairy</tspan></text>
+          <text class="st75" transform="translate(133.9 401)" style="font-size:11.25px"><tspan x="0" y="0">Dairy</tspan></text>
         </g>
       </g>
     </g>
@@ -358,62 +358,62 @@
       <g id="slot-panel-a-food-group-2" data-rect="318.5 105.2 230.7 151.3" data-xlim="-0.975 12.775" data-ylim="0.0 650.0"/><g id="matplotlib.axis_3" transform="translate(0 -84)">
         <g id="xtick_13">
           <g id="text_27">
-            <text class="st75" transform="translate(337.4 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">20-29</tspan></text>
+            <text class="st75" transform="translate(337.4 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">20–29</tspan></text>
           </g>
         </g>
         <g id="xtick_14">
           <g id="text_28">
-            <text class="st75" transform="translate(354.2 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">30-39</tspan></text>
+            <text class="st75" transform="translate(354.2 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">30–39</tspan></text>
           </g>
         </g>
         <g id="xtick_15">
           <g id="text_29">
-            <text class="st75" transform="translate(371 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">40-49</tspan></text>
+            <text class="st75" transform="translate(371 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">40–49</tspan></text>
           </g>
         </g>
         <g id="xtick_16">
           <g id="text_30">
-            <text class="st75" transform="translate(387.8 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">50-59</tspan></text>
+            <text class="st75" transform="translate(387.8 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">50–59</tspan></text>
           </g>
         </g>
         <g id="xtick_17">
           <g id="text_31">
-            <text class="st75" transform="translate(404.6 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">60-69</tspan></text>
+            <text class="st75" transform="translate(404.6 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">60–69</tspan></text>
           </g>
         </g>
         <g id="xtick_18">
           <g id="text_32">
-            <text class="st75" transform="translate(421.3 360.4) rotate(-90) translate(-1.399 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">70+</tspan></text>
+            <text class="st75" transform="translate(421.3 360.4) rotate(-90) translate(-1.399 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">≥70</tspan></text>
           </g>
         </g>
         <g id="xtick_19">
           <g id="text_33">
-            <text class="st75" transform="translate(451.6 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">20-29</tspan></text>
+            <text class="st75" transform="translate(451.6 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">20–29</tspan></text>
           </g>
         </g>
         <g id="xtick_20">
           <g id="text_34">
-            <text class="st75" transform="translate(468.3 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">30-39</tspan></text>
+            <text class="st75" transform="translate(468.3 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">30–39</tspan></text>
           </g>
         </g>
         <g id="xtick_21">
           <g id="text_35">
-            <text class="st75" transform="translate(485.1 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">40-49</tspan></text>
+            <text class="st75" transform="translate(485.1 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">40–49</tspan></text>
           </g>
         </g>
         <g id="xtick_22">
           <g id="text_36">
-            <text class="st75" transform="translate(501.9 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">50-59</tspan></text>
+            <text class="st75" transform="translate(501.9 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">50–59</tspan></text>
           </g>
         </g>
         <g id="xtick_23">
           <g id="text_37">
-            <text class="st75" transform="translate(518.7 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">60-69</tspan></text>
+            <text class="st75" transform="translate(518.7 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">60–69</tspan></text>
           </g>
         </g>
         <g id="xtick_24">
           <g id="text_38">
-            <text class="st75" transform="translate(535.5 360.4) rotate(-90) translate(-1.399 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">70+</tspan></text>
+            <text class="st75" transform="translate(535.5 360.4) rotate(-90) translate(-1.399 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">≥70</tspan></text>
           </g>
         </g>
       </g>
@@ -549,62 +549,62 @@
       <g id="slot-panel-a-food-group-3" data-rect="582.2 105.2 230.8 151.3" data-xlim="-0.975 12.775" data-ylim="0.0 650.0"/><g id="matplotlib.axis_5" transform="translate(0 -84)">
         <g id="xtick_25">
           <g id="text_54">
-            <text class="st75" transform="translate(601.2 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">20-29</tspan></text>
+            <text class="st75" transform="translate(601.2 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">20–29</tspan></text>
           </g>
         </g>
         <g id="xtick_26">
           <g id="text_55">
-            <text class="st75" transform="translate(617.9 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">30-39</tspan></text>
+            <text class="st75" transform="translate(617.9 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">30–39</tspan></text>
           </g>
         </g>
         <g id="xtick_27">
           <g id="text_56">
-            <text class="st75" transform="translate(634.7 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">40-49</tspan></text>
+            <text class="st75" transform="translate(634.7 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">40–49</tspan></text>
           </g>
         </g>
         <g id="xtick_28">
           <g id="text_57">
-            <text class="st75" transform="translate(651.5 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">50-59</tspan></text>
+            <text class="st75" transform="translate(651.5 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">50–59</tspan></text>
           </g>
         </g>
         <g id="xtick_29">
           <g id="text_58">
-            <text class="st75" transform="translate(668.3 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">60-69</tspan></text>
+            <text class="st75" transform="translate(668.3 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">60–69</tspan></text>
           </g>
         </g>
         <g id="xtick_30">
           <g id="text_59">
-            <text class="st75" transform="translate(685.1 360.4) rotate(-90) translate(-1.399 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">70+</tspan></text>
+            <text class="st75" transform="translate(685.1 360.4) rotate(-90) translate(-1.399 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">≥70</tspan></text>
           </g>
         </g>
         <g id="xtick_31">
           <g id="text_60">
-            <text class="st75" transform="translate(715.3 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">20-29</tspan></text>
+            <text class="st75" transform="translate(715.3 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">20–29</tspan></text>
           </g>
         </g>
         <g id="xtick_32">
           <g id="text_61">
-            <text class="st75" transform="translate(732.1 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">30-39</tspan></text>
+            <text class="st75" transform="translate(732.1 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">30–39</tspan></text>
           </g>
         </g>
         <g id="xtick_33">
           <g id="text_62">
-            <text class="st75" transform="translate(748.8 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">40-49</tspan></text>
+            <text class="st75" transform="translate(748.8 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">40–49</tspan></text>
           </g>
         </g>
         <g id="xtick_34">
           <g id="text_63">
-            <text class="st75" transform="translate(765.6 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">50-59</tspan></text>
+            <text class="st75" transform="translate(765.6 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">50–59</tspan></text>
           </g>
         </g>
         <g id="xtick_35">
           <g id="text_64">
-            <text class="st75" transform="translate(782.4 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">60-69</tspan></text>
+            <text class="st75" transform="translate(782.4 369) rotate(-90) translate(-2.110 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">60–69</tspan></text>
           </g>
         </g>
         <g id="xtick_36">
           <g id="text_65">
-            <text class="st75" transform="translate(799.2 360.4) rotate(-90) translate(-1.399 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">70+</tspan></text>
+            <text class="st75" transform="translate(799.2 360.4) rotate(-90) translate(-1.399 0) translate(-1.6 0)" style="font-size:11.65px"><tspan x="0" y="0">≥70</tspan></text>
           </g>
         </g>
       </g>
@@ -720,66 +720,66 @@
     <g id="panel-b-ring-values" transform="translate(0 -84)">
       <g id="patch_226">
         <g class="st423">
-          <path class="st102" d="M155.3,486.8h7.3v-6.2h-7.3V486.8Z"/>
+          <path class="st102" d="M152.3,486.8h7.3v-6.2h-7.3V486.8Z"/>
         </g>
       </g>
       <g id="patch_227">
         <g class="st416">
-          <path class="st208" d="M155.3,502.4h7.3v-6.2h-7.3V502.4Z"/>
+          <path class="st208" d="M152.3,502.4h7.3v-6.2h-7.3V502.4Z"/>
         </g>
       </g>
       <g id="patch_228">
         <g class="st414">
-          <path class="st97" d="M155.3,518h7.3v-6.2h-7.3V518Z"/>
+          <path class="st97" d="M152.3,518h7.3v-6.2h-7.3V518Z"/>
         </g>
       </g>
       <g id="patch_229">
         <g class="st422">
-          <path class="st93" d="M155.3,533.6h7.3v-6.2h-7.3V533.6Z"/>
+          <path class="st93" d="M152.3,533.6h7.3v-6.2h-7.3V533.6Z"/>
         </g>
       </g>
       <g id="patch_230">
         <g class="st418">
-          <path class="st501" d="M155.3,549.2h7.3v-6.2h-7.3V549.2Z"/>
+          <path class="st501" d="M152.3,549.2h7.3v-6.2h-7.3V549.2Z"/>
         </g>
       </g>
       <g id="patch_231">
         <g class="st415">
-          <path class="st506" d="M155.3,564.8h7.3v-6.2h-7.3V564.8Z"/>
+          <path class="st506" d="M152.3,564.8h7.3v-6.2h-7.3V564.8Z"/>
         </g>
       </g>
       <g id="text_78">
-        <text class="st75" transform="translate(166.6 486.3) translate(-1 0)" style="font-size:11px"><tspan x="0" y="0">20-29</tspan></text>
+        <text class="st75" transform="translate(166.6 486.3) translate(-4 0)" style="font-size:11px"><tspan x="0" y="0">20–29</tspan></text>
       </g>
       <g id="text_79">
         <text class="st75" transform="translate(223.9 486.3)" style="font-size:11px" text-anchor="end"><tspan x="0" y="0" data-cost-panel="b" data-age="20-29"></tspan></text>
       </g>
       <g id="text_80">
-        <text class="st75" transform="translate(166.6 501.9) translate(-1 0)" style="font-size:11px"><tspan x="0" y="0">30-39</tspan></text>
+        <text class="st75" transform="translate(166.6 501.9) translate(-4 0)" style="font-size:11px"><tspan x="0" y="0">30–39</tspan></text>
       </g>
       <g id="text_81">
         <text class="st75" transform="translate(223.9 501.9)" style="font-size:11px" text-anchor="end"><tspan x="0" y="0" data-cost-panel="b" data-age="30-39"></tspan></text>
       </g>
       <g id="text_82">
-        <text class="st75" transform="translate(166.6 517.5) translate(-1 0)" style="font-size:11px"><tspan x="0" y="0">40-49</tspan></text>
+        <text class="st75" transform="translate(166.6 517.5) translate(-4 0)" style="font-size:11px"><tspan x="0" y="0">40–49</tspan></text>
       </g>
       <g id="text_83">
         <text class="st75" transform="translate(223.9 517.5)" style="font-size:11px" text-anchor="end"><tspan x="0" y="0" data-cost-panel="b" data-age="40-49"></tspan></text>
       </g>
       <g id="text_84">
-        <text class="st75" transform="translate(166.6 533.1) translate(-1 0)" style="font-size:11px"><tspan x="0" y="0">50-59</tspan></text>
+        <text class="st75" transform="translate(166.6 533.1) translate(-4 0)" style="font-size:11px"><tspan x="0" y="0">50–59</tspan></text>
       </g>
       <g id="text_85">
         <text class="st75" transform="translate(223.9 533.1)" style="font-size:11px" text-anchor="end"><tspan x="0" y="0" data-cost-panel="b" data-age="50-59"></tspan></text>
       </g>
       <g id="text_86">
-        <text class="st75" transform="translate(166.6 548.7) translate(-1 0)" style="font-size:11px"><tspan x="0" y="0">60-69</tspan></text>
+        <text class="st75" transform="translate(166.6 548.7) translate(-4 0)" style="font-size:11px"><tspan x="0" y="0">60–69</tspan></text>
       </g>
       <g id="text_87">
         <text class="st75" transform="translate(223.9 548.7)" style="font-size:11px" text-anchor="end"><tspan x="0" y="0" data-cost-panel="b" data-age="60-69"></tspan></text>
       </g>
       <g id="text_88">
-        <text class="st75" transform="translate(166.6 564.3) translate(-1 0)" style="font-size:11px"><tspan x="0" y="0">70+</tspan></text>
+        <text class="st75" transform="translate(166.6 564.3) translate(-4 0)" style="font-size:11px"><tspan x="0" y="0">≥70</tspan></text>
       </g>
       <g id="text_89">
         <text class="st75" transform="translate(223.9 564.3)" style="font-size:11px" text-anchor="end"><tspan x="0" y="0" data-cost-panel="b" data-age="70+"></tspan></text>
@@ -792,32 +792,32 @@
       <g id="slot-panel-b-food-share" data-rect="251.7 463.6 132.3 119.1" data-xlim="-0.52 5.52" data-ylim="0.0 100.0"/><g id="matplotlib.axis_7">
         <g id="xtick_37">
           <g id="text_90">
-            <text class="st75" transform="translate(250.1 608.8) rotate(-45) translate(-2.110 0)" style="font-size:11.65px"><tspan x="0" y="0">20-29</tspan></text>
+            <text class="st75" transform="translate(250.1 608.8) rotate(-45) translate(-2.110 0)" style="font-size:11.65px"><tspan x="0" y="0">20–29</tspan></text>
           </g>
         </g>
         <g id="xtick_38">
           <g id="text_91">
-            <text class="st75" transform="translate(272 608.8) rotate(-45) translate(-2.110 0)" style="font-size:11.65px"><tspan x="0" y="0">30-39</tspan></text>
+            <text class="st75" transform="translate(272 608.8) rotate(-45) translate(-2.110 0)" style="font-size:11.65px"><tspan x="0" y="0">30–39</tspan></text>
           </g>
         </g>
         <g id="xtick_39">
           <g id="text_92">
-            <text class="st75" transform="translate(293.9 608.8) rotate(-45) translate(-2.110 0)" style="font-size:11.65px"><tspan x="0" y="0">40-49</tspan></text>
+            <text class="st75" transform="translate(293.9 608.8) rotate(-45) translate(-2.110 0)" style="font-size:11.65px"><tspan x="0" y="0">40–49</tspan></text>
           </g>
         </g>
         <g id="xtick_40">
           <g id="text_93">
-            <text class="st75" transform="translate(315.8 608.8) rotate(-45) translate(-2.110 0)" style="font-size:11.65px"><tspan x="0" y="0">50-59</tspan></text>
+            <text class="st75" transform="translate(315.8 608.8) rotate(-45) translate(-2.110 0)" style="font-size:11.65px"><tspan x="0" y="0">50–59</tspan></text>
           </g>
         </g>
         <g id="xtick_41">
           <g id="text_94">
-            <text class="st75" transform="translate(337.7 608.8) rotate(-45) translate(-2.110 0)" style="font-size:11.65px"><tspan x="0" y="0">60-69</tspan></text>
+            <text class="st75" transform="translate(337.7 608.8) rotate(-45) translate(-2.110 0)" style="font-size:11.65px"><tspan x="0" y="0">60–69</tspan></text>
           </g>
         </g>
         <g id="xtick_42">
           <g id="text_95">
-            <text class="st75" transform="translate(365.7 602.7) rotate(-45) translate(-1.399 0)" style="font-size:11.65px"><tspan x="0" y="0">70+</tspan></text>
+            <text class="st75" transform="translate(365.7 602.7) rotate(-45) translate(-1.399 0)" style="font-size:11.65px"><tspan x="0" y="0">≥70</tspan></text>
           </g>
         </g>
       </g>
@@ -859,66 +859,66 @@
     <g id="panel-c-ring-values" transform="translate(0 -84)">
       <g id="patch_272">
         <g class="st306">
-          <path class="st495" d="M567.4,486.8h7.2v-6.2h-7.2V486.8Z"/>
+          <path class="st495" d="M564.4,486.8h7.2v-6.2h-7.2V486.8Z"/>
         </g>
       </g>
       <g id="patch_273">
         <g class="st303">
-          <path class="st59" d="M567.4,502.4h7.2v-6.2h-7.2V502.4Z"/>
+          <path class="st59" d="M564.4,502.4h7.2v-6.2h-7.2V502.4Z"/>
         </g>
       </g>
       <g id="patch_274">
         <g class="st307">
-          <path class="st94" d="M567.4,518h7.2v-6.2h-7.2V518Z"/>
+          <path class="st94" d="M564.4,518h7.2v-6.2h-7.2V518Z"/>
         </g>
       </g>
       <g id="patch_275">
         <g class="st305">
-          <path class="st104" d="M567.4,533.6h7.2v-6.2h-7.2V533.6Z"/>
+          <path class="st104" d="M564.4,533.6h7.2v-6.2h-7.2V533.6Z"/>
         </g>
       </g>
       <g id="patch_276">
         <g class="st309">
-          <path class="st96" d="M567.4,549.2h7.2v-6.2h-7.2V549.2Z"/>
+          <path class="st96" d="M564.4,549.2h7.2v-6.2h-7.2V549.2Z"/>
         </g>
       </g>
       <g id="patch_277">
         <g class="st311">
-          <path class="st207" d="M567.4,564.8h7.2v-6.2h-7.2V564.8Z"/>
+          <path class="st207" d="M564.4,564.8h7.2v-6.2h-7.2V564.8Z"/>
         </g>
       </g>
       <g id="text_104">
-        <text class="st75" transform="translate(578.7 486.3) translate(-1 0)" style="font-size:11px"><tspan x="0" y="0">20-29</tspan></text>
+        <text class="st75" transform="translate(578.7 486.3) translate(-4 0)" style="font-size:11px"><tspan x="0" y="0">20–29</tspan></text>
       </g>
       <g id="text_105">
         <text class="st75" transform="translate(636.0 486.3)" style="font-size:11px" text-anchor="end"><tspan x="0" y="0" data-cost-panel="c" data-age="20-29"></tspan></text>
       </g>
       <g id="text_106">
-        <text class="st75" transform="translate(578.7 501.9) translate(-1 0)" style="font-size:11px"><tspan x="0" y="0">30-39</tspan></text>
+        <text class="st75" transform="translate(578.7 501.9) translate(-4 0)" style="font-size:11px"><tspan x="0" y="0">30–39</tspan></text>
       </g>
       <g id="text_107">
         <text class="st75" transform="translate(636.0 501.9)" style="font-size:11px" text-anchor="end"><tspan x="0" y="0" data-cost-panel="c" data-age="30-39"></tspan></text>
       </g>
       <g id="text_108">
-        <text class="st75" transform="translate(578.7 517.5) translate(-1 0)" style="font-size:11px"><tspan x="0" y="0">40-49</tspan></text>
+        <text class="st75" transform="translate(578.7 517.5) translate(-4 0)" style="font-size:11px"><tspan x="0" y="0">40–49</tspan></text>
       </g>
       <g id="text_109">
         <text class="st75" transform="translate(636.0 517.5)" style="font-size:11px" text-anchor="end"><tspan x="0" y="0" data-cost-panel="c" data-age="40-49"></tspan></text>
       </g>
       <g id="text_110">
-        <text class="st75" transform="translate(578.7 533.1) translate(-1 0)" style="font-size:11px"><tspan x="0" y="0">50-59</tspan></text>
+        <text class="st75" transform="translate(578.7 533.1) translate(-4 0)" style="font-size:11px"><tspan x="0" y="0">50–59</tspan></text>
       </g>
       <g id="text_111">
         <text class="st75" transform="translate(636.0 533.1)" style="font-size:11px" text-anchor="end"><tspan x="0" y="0" data-cost-panel="c" data-age="50-59"></tspan></text>
       </g>
       <g id="text_112">
-        <text class="st75" transform="translate(578.7 548.7) translate(-1 0)" style="font-size:11px"><tspan x="0" y="0">60-69</tspan></text>
+        <text class="st75" transform="translate(578.7 548.7) translate(-4 0)" style="font-size:11px"><tspan x="0" y="0">60–69</tspan></text>
       </g>
       <g id="text_113">
         <text class="st75" transform="translate(636.0 548.7)" style="font-size:11px" text-anchor="end"><tspan x="0" y="0" data-cost-panel="c" data-age="60-69"></tspan></text>
       </g>
       <g id="text_114">
-        <text class="st75" transform="translate(578.7 564.3) translate(-1 0)" style="font-size:11px"><tspan x="0" y="0">70+</tspan></text>
+        <text class="st75" transform="translate(578.7 564.3) translate(-4 0)" style="font-size:11px"><tspan x="0" y="0">≥70</tspan></text>
       </g>
       <g id="text_115">
         <text class="st75" transform="translate(636.0 564.3)" style="font-size:11px" text-anchor="end"><tspan x="0" y="0" data-cost-panel="c" data-age="70+"></tspan></text>
@@ -931,32 +931,32 @@
       <g id="slot-panel-c-food-share" data-rect="663.8 463.6 132.3 119.1" data-xlim="-0.52 5.52" data-ylim="0.0 100.0"/><g id="matplotlib.axis_10">
         <g id="xtick_43">
           <g id="text_116">
-            <text class="st75" transform="translate(662.2 608.8) rotate(-45) translate(-2.110 0)" style="font-size:11.65px"><tspan x="0" y="0">20-29</tspan></text>
+            <text class="st75" transform="translate(662.2 608.8) rotate(-45) translate(-2.110 0)" style="font-size:11.65px"><tspan x="0" y="0">20–29</tspan></text>
           </g>
         </g>
         <g id="xtick_44">
           <g id="text_117">
-            <text class="st75" transform="translate(684.1 608.8) rotate(-45) translate(-2.110 0)" style="font-size:11.65px"><tspan x="0" y="0">30-39</tspan></text>
+            <text class="st75" transform="translate(684.1 608.8) rotate(-45) translate(-2.110 0)" style="font-size:11.65px"><tspan x="0" y="0">30–39</tspan></text>
           </g>
         </g>
         <g id="xtick_45">
           <g id="text_118">
-            <text class="st75" transform="translate(706 608.8) rotate(-45) translate(-2.110 0)" style="font-size:11.65px"><tspan x="0" y="0">40-49</tspan></text>
+            <text class="st75" transform="translate(706 608.8) rotate(-45) translate(-2.110 0)" style="font-size:11.65px"><tspan x="0" y="0">40–49</tspan></text>
           </g>
         </g>
         <g id="xtick_46">
           <g id="text_119">
-            <text class="st75" transform="translate(727.9 608.8) rotate(-45) translate(-2.110 0)" style="font-size:11.65px"><tspan x="0" y="0">50-59</tspan></text>
+            <text class="st75" transform="translate(727.9 608.8) rotate(-45) translate(-2.110 0)" style="font-size:11.65px"><tspan x="0" y="0">50–59</tspan></text>
           </g>
         </g>
         <g id="xtick_47">
           <g id="text_120">
-            <text class="st75" transform="translate(749.8 608.8) rotate(-45) translate(-2.110 0)" style="font-size:11.65px"><tspan x="0" y="0">60-69</tspan></text>
+            <text class="st75" transform="translate(749.8 608.8) rotate(-45) translate(-2.110 0)" style="font-size:11.65px"><tspan x="0" y="0">60–69</tspan></text>
           </g>
         </g>
         <g id="xtick_48">
           <g id="text_121">
-            <text class="st75" transform="translate(777.7 602.7) rotate(-45) translate(-1.399 0)" style="font-size:11.65px"><tspan x="0" y="0">70+</tspan></text>
+            <text class="st75" transform="translate(777.7 602.7) rotate(-45) translate(-1.399 0)" style="font-size:11.65px"><tspan x="0" y="0">≥70</tspan></text>
           </g>
         </g>
       </g>
@@ -1126,42 +1126,42 @@
           <path id="mafe89049da" class="st40" d="M121.5,669c.6,0,1.1-.2,1.5-.6.3-.4.5-.9.5-1.4s-.2-1.1-.5-1.4c-.4-.4-.9-.6-1.5-.6s-1,.2-1.4.6c-.3.3-.6.8-.6,1.4s.3,1,.6,1.4C120.5,668.8,121,669,121.5,669Z"/>
         </g>
         <g id="text_146">
-          <text class="st75" transform="translate(134.5 670.5)" style="font-size:11.25px"><tspan x="0" y="0">20-29</tspan></text>
+          <text class="st75" transform="translate(134.5 670.5)" style="font-size:11.25px"><tspan x="0" y="0">20–29</tspan></text>
         </g>
         <g id="line2d_91">
           <path class="st0" d="M111.5,681.1h20"/>
           <path id="m950e995913" class="st43" d="M121.5,683.1c.6,0,1.1-.2,1.5-.6.3-.3.5-.9.5-1.4s-.2-1-.5-1.4c-.4-.4-.9-.6-1.5-.6s-1,.2-1.4.6c-.3.4-.6.9-.6,1.4s.3,1.1.6,1.4C120.5,682.9,121,683.1,121.5,683.1Z"/>
         </g>
         <g id="text_147">
-          <text class="st75" transform="translate(134.5 684.6)" style="font-size:11.25px"><tspan x="0" y="0">30-39</tspan></text>
+          <text class="st75" transform="translate(134.5 684.6)" style="font-size:11.25px"><tspan x="0" y="0">30–39</tspan></text>
         </g>
         <g id="line2d_92">
           <path class="st0" d="M111.5,695.3h20"/>
           <path id="m06849bd534" class="st48" d="M121.5,697.3c.6,0,1.1-.2,1.5-.6.3-.4.5-.9.5-1.4s-.2-1.1-.5-1.5c-.4-.3-.9-.5-1.5-.5s-1,.2-1.4.5c-.3.4-.6.9-.6,1.5s.3,1,.6,1.4C120.5,697.1,121,697.3,121.5,697.3Z"/>
         </g>
         <g id="text_148">
-          <text class="st75" transform="translate(134.5 698.8)" style="font-size:11.25px"><tspan x="0" y="0">40-49</tspan></text>
+          <text class="st75" transform="translate(134.5 698.8)" style="font-size:11.25px"><tspan x="0" y="0">40–49</tspan></text>
         </g>
         <g id="line2d_93">
           <path class="st0" d="M168.1,667h20"/>
           <path id="ma961a75e9c" class="st41" d="M178.1,669c.5,0,1.1-.2,1.4-.6.4-.4.6-.9.6-1.4s-.2-1.1-.6-1.4c-.3-.4-.9-.6-1.4-.6s-1,.2-1.4.6c-.4.3-.6.8-.6,1.4s.2,1,.6,1.4C177.1,668.8,177.6,669,178.1,669Z"/>
         </g>
         <g id="text_149">
-          <text class="st75" transform="translate(191.1 670.5)" style="font-size:11.25px"><tspan x="0" y="0">50-59</tspan></text>
+          <text class="st75" transform="translate(191.1 670.5)" style="font-size:11.25px"><tspan x="0" y="0">50–59</tspan></text>
         </g>
         <g id="line2d_94">
           <path class="st0" d="M168.1,681.1h20"/>
           <path id="m6708371cb6" class="st42" d="M178.1,683.1c.5,0,1.1-.2,1.4-.6.4-.3.6-.9.6-1.4s-.2-1-.6-1.4c-.3-.4-.9-.6-1.4-.6s-1,.2-1.4.6c-.4.4-.6.9-.6,1.4s.2,1.1.6,1.4C177.1,682.9,177.6,683.1,178.1,683.1Z"/>
         </g>
         <g id="text_150">
-          <text class="st75" transform="translate(191.1 684.6)" style="font-size:11.25px"><tspan x="0" y="0">60-69</tspan></text>
+          <text class="st75" transform="translate(191.1 684.6)" style="font-size:11.25px"><tspan x="0" y="0">60–69</tspan></text>
         </g>
         <g id="line2d_95">
           <path class="st0" d="M168.1,695.3h20"/>
           <path id="md905cbcd57" class="st49" d="M178.1,697.3c.5,0,1.1-.2,1.4-.6.4-.4.6-.9.6-1.4s-.2-1.1-.6-1.5c-.3-.3-.9-.5-1.4-.5s-1,.2-1.4.5c-.4.4-.6.9-.6,1.5s.2,1,.6,1.4C177.1,697.1,177.6,697.3,178.1,697.3Z"/>
         </g>
         <g id="text_151">
-          <text class="st75" transform="translate(191.1 698.8)" style="font-size:11.25px"><tspan x="0" y="0">70+</tspan></text>
+          <text class="st75" transform="translate(191.1 698.8)" style="font-size:11.25px"><tspan x="0" y="0">≥70</tspan></text>
         </g>
       </g>
     </g>
@@ -1255,7 +1255,7 @@
             <path id="m4c2b8c310d10" data-name="m4c2b8c310d" class="st54" d="M557.5,758.3v2.7"/>
           </g>
           <g id="text_160">
-            <text class="st75" transform="translate(526.6 795.3) rotate(-36) translate(-3.667 0)" style="font-size:11.65px"><tspan x="0" y="0">Total fiber</tspan></text>
+            <text class="st75" transform="translate(519.3 800.6) rotate(-36) translate(-3.667 0)" style="font-size:11.65px"><tspan x="0" y="0">Dietary fiber</tspan></text>
           </g>
         </g>
         <g id="xtick_60">
@@ -1368,7 +1368,7 @@
             <path id="m4c2b8c310d15" data-name="m4c2b8c310d" class="st54" d="M784.9,758.3v2.7"/>
           </g>
           <g id="text_173">
-            <text class="st75" transform="translate(775.4 779.7) rotate(-36) translate(-1.399 0)" style="font-size:11.65px"><tspan x="0" y="0">60+</tspan></text>
+            <text class="st75" transform="translate(775.4 779.7) rotate(-36) translate(-1.399 0)" style="font-size:11.65px"><tspan x="0" y="0">≥60</tspan></text>
           </g>
         </g>
         <g id="xtick_65">
@@ -1432,14 +1432,14 @@
         <path class="st30" d="M767,758.3h57.9"/>
       </g>
       <g id="text_181">
-        <text class="st75" transform="translate(780.6 649.7) translate(-3.056 0)" style="font-size:12px"><tspan x="0" y="0">Elderly</tspan></text>
+        <text class="st75" transform="translate(795.95 649.7)" text-anchor="middle" style="font-size:12px"><tspan x="0" y="0">Ages ≥60</tspan></text>
       </g>
     </g>
     <g id="layout-panel-f-energy_ratio" transform="translate(0 -84)">
       <g id="patch_332">
         <path class="st79" d="M505.3,974.8h89.3v-118.4h-89.3V974.8Z"/>
       </g>
-      <g id="slot-panel-f-energy_adequacy" data-rect="505.3 856.4 89.3 118.4" data-xlim="1.0579217100872924 1.5249597787786073" data-ylim="0.7463633852646152 0.9714889094430814"/><g id="matplotlib.axis_21">
+      <g id="slot-panel-f-energy_ratio" data-rect="505.3 856.4 89.3 118.4" data-xlim="1.0579217100872924 1.5249597787786073" data-ylim="0.7463633852646152 0.9714889094430814"/><g id="matplotlib.axis_21">
         <g id="xtick_66">
           <g id="line2d_128">
             <path id="m4c2b8c310d17" data-name="m4c2b8c310d" class="st54" d="M532.5,974.8v2.7"/>
@@ -1485,10 +1485,10 @@
         <path class="st30" d="M505.3,974.8h89.3"/>
       </g>
       <g id="text_187">
-        <text class="st75" transform="translate(505.3 842)" style="font-size:12px"><tspan x="0" y="0" data-stat="R2" data-outcome="energy_adequacy"></tspan></text>
+        <text class="st75" transform="translate(505.3 842)" style="font-size:12px"><tspan x="0" y="0" data-stat="R2" data-outcome="energy_ratio"></tspan></text>
       </g>
       <g id="text_188">
-        <text class="st75" transform="translate(505.3 853.8)" style="font-size:12px"><tspan x="0" y="0" data-stat="slope" data-outcome="energy_adequacy"></tspan></text>
+        <text class="st75" transform="translate(505.3 853.8)" style="font-size:12px"><tspan x="0" y="0" data-stat="slope" data-outcome="energy_ratio"></tspan></text>
       </g>
       <g id="text_189">
         <text class="st75" transform="translate(523.2 829.1) translate(-5.391 0)" style="font-size:12px"><tspan x="0" y="0">Energy ratio</tspan></text>

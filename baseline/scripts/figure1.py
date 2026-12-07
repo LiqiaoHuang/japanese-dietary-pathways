@@ -41,7 +41,7 @@ nbs = scores
 nutrients = pd.read_csv(INPUTS / 'nutrient_contrasts.csv')
 from scipy.stats import linregress
 fits = {name: linregress(scores.QI_common22, scores[name])
-        for name in ['energy_adequacy', 'fat_DI', 'sodium_DI']}
+        for name in ['energy_ratio', 'fat_DI', 'sodium_DI']}
 regressions = pd.DataFrame({key: dict(intercept=fit.intercept, slope=fit.slope, R2=fit.rvalue**2)
                            for key,fit in fits.items()}).T
 prices = pd.read_csv(INPUTS / 'retail_cost.csv')
@@ -195,10 +195,11 @@ def panel_d(fig,r):
             series = nbs[(nbs.age==age)&(nbs.sex==sex)].sort_values('year')
             years = series.year.to_numpy()
             observed = series.NBS_common22_percent.to_numpy()
-            samples = np.unique(np.r_[years,np.linspace(years[0],years[-1],241)])
-            smooth = PchipInterpolator(years,observed)(samples)
-            inset.plot(samples,smooth,color=colour,ls=linestyle,
-                       lw=1.15,gid=f'nbs-{age}-{sex.lower()}')
+            # Observed annual values only, joined by straight segments.
+            marker = 'o' if sex=='Female' else 's'
+            inset.plot(years,observed,color=colour,ls=linestyle,lw=.9,marker=marker,ms=1.9,
+                       mew=.6,mfc='white' if sex=='Female' else colour,
+                       gid=f'nbs-{age}-{sex.lower()}')
     inset.set(xlim=(2010.6,2019.4),ylim=(91.0,100.4),xticks=[2011,2015,2019],yticks=[92,96,100])
     inset.set_title('NBS by age and sex',pad=4)
     for side in ['top','right']:
@@ -220,18 +221,18 @@ def panel_e(fig,r):
     ax.legend(loc='upper left',handletextpad=.45,labelspacing=.27)
 
     ax = axes(fig,r,[.813,.321,.155,.518],'panel-e-sodium')
-    z = nutrients[(nutrients.nutrient=='Sodium')&(nutrients.contrast=='Elderly')].set_index('group').loc[['Elderly','Others']]
+    z = nutrients[(nutrients.nutrient=='Sodium')&(nutrients.contrast=='Older')].set_index('group').loc[['Older','Others']]
     for i,(_,value) in enumerate(z.iterrows()):
         ax.errorbar(i,value['mean'],yerr=value.sd,fmt='o',ms=4,color=['#087CA0','#59C8EB'][i],
                     ecolor='#999999',elinewidth=FRAME,capsize=0)
     ax.set_xticks([0,1],['60+','Others'],rotation=36,ha='right',rotation_mode='anchor')
     ax.set(xlim=(-.82,1.82),ylabel='Sodium DI',yticks=[1.60,1.65,1.70,1.75,1.80])
-    ax.set_title('Elderly',pad=5)
+    ax.set_title('Older',pad=5)
     note(fig,r,.114,.043,'Whiskers: SD across age–sex–year mean diets')
 
 def panel_f(fig,r):
     label(fig,r,'f')
-    variables = [('energy_adequacy','Energy ratio'),('fat_DI','Fat DI'),('sodium_DI','Sodium DI')]
+    variables = [('energy_ratio','Energy ratio'),('fat_DI','Fat DI'),('sodium_DI','Sodium DI')]
     for k,(name,title) in enumerate(variables):
         ax = axes(fig,r,[.113+k*.304,.219,.239,.589],f'panel-f-{name}')
         for age,colour in zip(AGES,AGE_COLOURS):

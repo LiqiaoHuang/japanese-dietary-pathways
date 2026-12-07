@@ -1,4 +1,4 @@
-"""Rebuild main Figures 1–2, supplementary Figures 1 and 7, and Tables 1–3 and 10."""
+"""Rebuild main Figures 1–2, Supplementary Figure 1, Supplementary Tables 1–3 and the Supplementary Table 10 note."""
 import argparse
 from pathlib import Path
 import matplotlib

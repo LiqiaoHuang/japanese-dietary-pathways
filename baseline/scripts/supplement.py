@@ -61,51 +61,9 @@ def table3():
     df.columns=['NHNS category','Mean intake (g/day)','Mean footprint (kg CO2e/day)','Mean share of diet GHG (%)']
     return df
 
-def table10():
-    df = pd.read_csv(DATA/'baseline_phosphorus.csv')
-    assert len(df)==12 and df.NHNS_year.eq(2019).all()
-    orig,corr=df.columns[-2:]
-    rows=[[age_label(r.age_years),r.sex,f'{r[orig]:.3f}',f'{r[corr]:.3f}'] for _,r in df.iterrows()]
-    rows.append(['Mean','All groups',f'{df[orig].mean():.3f}',f'{df[corr].mean():.3f}'])
-    return pd.DataFrame(rows,columns=['Age (years)','Sex','Original (g P per person per day)','Corrected (g P per person per day)'])
-
-def plot_s7(out):
-    data=pd.read_csv(DATA/'diagnostic_phosphorus.csv').replace({'Scenario':{'WASHOKU':'WSK'}})
-    assert data.profiles.eq(12).all() and len(data)==10
-    # The early diagnostic uses the published 0.0016 kg P equivalent/day reference.
-    budget=0.0016
-    ratios=data.set_index('Scenario')[['P','P_low','P_high','EF35','EF35_held']].reindex(SCENARIOS)/budget
-    ratios.to_csv(out/'Supplementary_Figure_7a_ratios.csv')
-    fractions=np.array([0,.25,.5,.75,1])
-    lines=pd.DataFrame({s: fractions*ratios.at[s,'P'] for s in SCENARIOS},index=fractions)
-    lines.rename_axis('fraction_assigned_to_freshwater').to_csv(out/'Supplementary_Figure_7b_ratios.csv')
-    fig,(left,right)=plt.subplots(1,2,figsize=(7.2,4.2))
-    for i,(label,color) in enumerate(zip(SCENARIOS,COLORS)):
-        v=ratios.loc[label]
-        left.barh(i,v.P,color=color,height=.65)
-        left.errorbar(v.P,i,xerr=[[v.P-v.P_low],[v.P_high-v.P]],fmt='none',ecolor='black',capsize=2,lw=.7)
-        left.plot(v.EF35,i,marker='D',ms=4,mfc='white',mec='black',ls='none',label='IDEA 3.5 EF3.1' if i==0 else None)
-        right.plot(fractions,lines[label],color=color,label=label,lw=1.3)
-    left.set_yticks(range(len(SCENARIOS)),SCENARIOS)
-    left.invert_yaxis()
-    left.axvline(1,color='black',ls='--',lw=.8)
-    left.set(xlabel='Ratio to central phosphorus SOS',title='a   Database comparison')
-    right.axhline(1,color='black',ls='--',lw=.8)
-    right.set(xlabel='Fraction assigned to freshwater',ylabel='Ratio to central phosphorus SOS',title='b   Receiving-water sensitivity')
-    left.legend(fontsize=6,loc='lower right')
-    right.legend(ncol=2,fontsize=6,loc='upper left')
-    for a in [left,right]:
-        a.spines[['top','right']].set_visible(False)
-        a.tick_params(labelsize=7)
-    fig.suptitle('Diagnostic results only — source formulas are inconsistent',fontsize=8)
-    fig.tight_layout(rect=[0,0,1,.95])
-    fig.savefig(out/'Supplementary_Figure_7.pdf')
-    plt.close(fig)
-
 def render(out):
-    for number,method in [(1,table1),(2,table2),(3,table3),(10,table10)]:
+    for number,method in [(1,table1),(2,table2),(3,table3)]:
         method().to_csv(out/f'Supplementary_Table_{number}.csv',index=False)
-    plot_s7(out)
 
 def notes(out):
     # T1, cross-year age contrasts and the robustness of the 2019 ordering.
@@ -135,7 +93,7 @@ def notes(out):
     change=(drink.GHG/drink.loc[drink.Case.eq('main_FIES_RPS'),'GHG'].iloc[0]-1)*100
     np.testing.assert_allclose(drink.GHG_change_pct,change,atol=.08)
     drink.to_csv(out/'Supplementary_Table_3_beverage_sensitivity.csv',index=False)
-    # T10 note concerns fertilizer applied to soil, separate from the corrected water emission inventory.
+    # T10 note: baseline mineral fertilizer applied to soil under alternative inventory assumptions.
     fert=pd.read_csv(DATA/'fertilizer_sensitivity.csv')
     budget=pd.read_csv(DATA/'central_budgets.csv').query("indicator=='mineral_p'").set_index('source').value
     fert=fert.assign(exceeds_EAT=fert.P_g_person_day>budget.at['EAT–Lancet (2019)'],

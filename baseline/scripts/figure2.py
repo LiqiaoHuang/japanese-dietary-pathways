@@ -7,7 +7,7 @@ from matplotlib.patches import Rectangle
 from . import figure_style as S
 DATA = Path(__file__).resolve().parents[1] / 'data'
 AGES = ['20-29', '30-39', '40-49', '50-59', '60-69', '70+']
-AGE3 = dict(zip(AGES, ['Young', 'Young', 'Mid', 'Mid', 'Elderly', 'Elderly']))
+AGE3 = dict(zip(AGES, ['Young', 'Young', 'Mid', 'Mid', 'Older', 'Older']))
 SEX = {'女': 'Female', '男': 'Male'}
 METS = [('GHG', 'Greenhouse gas emissions', '#E84D50'), ('Land', 'Cropland occupation', '#79B57F'),
         ('Water', 'Blue water consumption', '#4FB9E3'), ('Pfert', 'Mineral P fertilizer', '#F29A3F')]
@@ -16,9 +16,9 @@ METS = [('GHG', 'Greenhouse gas emissions', '#E84D50'), ('Land', 'Cropland occup
 def render(out):
     tot = pd.read_csv(DATA / 'baseline_footprints.csv')
     shares = pd.read_csv(DATA / 'footprint_shares.csv')
-    labels = pd.read_csv(DATA / 'footprint_ratio_labels.csv').set_index(['Gender','Age3'])
+    labels = pd.read_csv(DATA / 'footprint_ratio_labels.csv').set_index(['Sex','Age3'])
     means = pd.read_csv(DATA / 'footprint_mean_shares.csv').set_index('indicator')
-    averaged = shares.drop(columns=['Gender','Group']).groupby('indicator').mean()
+    averaged = shares.drop(columns=['Sex','Group']).groupby('indicator').mean()
     np.testing.assert_allclose(averaged,means[averaged.columns],atol=.101)
     np.testing.assert_allclose(averaged[['Meat','Seafood','Eggs','Soy products','Milk and dairy products']].sum(axis=1),
                                means['Body-building total'],atol=.11)
@@ -32,11 +32,11 @@ def render(out):
     a = S.ax(f, .02, .06, .46, .70, projection='polar'); a.set_theta_zero_location('N'); a.set_theta_direction(-1)
     # The reference ring marks a footprint-to-budget ratio of 1.
     base, scale = .45, .55; n = 6; gap = .1; width = (np.pi / 2 - gap) / n
-    keys = pd.MultiIndex.from_product([['Female', 'Male'], ['Young', 'Mid', 'Elderly']])
+    keys = pd.MultiIndex.from_product([['Female', 'Male'], ['Young', 'Mid', 'Older']])
     for j, (m, name, col) in enumerate(METS):
         col_m = 'Pfert_primary' if m == 'Pfert' else m
         v = labels[m].reindex(keys)
-        from_group_totals = tot.groupby(['Gender','Age3'])[col_m].mean().reindex(keys) / ref[m][0]
+        from_group_totals = tot.groupby(['Sex','Age3'])[col_m].mean().reindex(keys) / ref[m][0]
         np.testing.assert_allclose(from_group_totals, v, atol=.012)
         for k, (key, val) in enumerate(v.items()):
             th = j * np.pi / 2 + gap / 2 + (k + .5) * width
@@ -58,7 +58,7 @@ def render(out):
     agel = ['20-29', '30-39', '40-49', '50-59', '60-69', 'Above 70']
     for j, (m, name, _) in enumerate(METS):
         x0 = .53 + (j % 2) * .245; y0 = .05 + (j // 2) * .385; a = S.ax(f, x0, y0, .2, .22)
-        p = shares.loc[shares.indicator.eq(m)].set_index(['Gender','Group']).reindex(keys2)[order]
+        p = shares.loc[shares.indicator.eq(m)].set_index(['Sex','Group']).reindex(keys2)[order]
         np.testing.assert_allclose(p.sum(axis=1),100,atol=.45)
         bot = np.zeros(12)
         for cat in order:
@@ -75,17 +75,17 @@ def render(out):
         names = [nm for nm, _, _ in S.FG[grp]][::-1]
         for i, nm in enumerate(names):
             xx = lx + k * .16 + (i % 2) * .07; yy = ly + .035 + (i // 2) * .028
-            S.title(f, xx, yy, '●', 6.5, color=colors[nm]); S.title(f, xx + .011, yy + .001, nm.replace('Milk and dairy products', 'Dairy').replace('Tuber or starchy vegetables', 'Tubers').replace('Soy products', 'Soy'), 5.6)
+            S.title(f, xx, yy, '●', 6.5, color=colors[nm]); S.title(f, xx + .011, yy + .001, nm.replace('Milk and dairy products', 'Dairy').replace('Tuber or starchy vegetables', 'Tubers').replace('Soy products', 'Soy').replace('Noodle', 'Noodles'), 5.6)
     for i, nm in enumerate(['Seasonings', 'Snacks', 'Beverages', 'Alcohol', 'Others']):
         xx = lx + i * .095; yy = ly + .135; S.title(f, xx, yy, '●', 6.5, color=colors[nm]); S.title(f, xx + .012, yy + .001, nm, 5.8)
     S.frame(f, lx - .005, ly + .125, .475, .04, lw=.4)
     # f: Bennett decomposition between age groups (quantity vs composition), mean of sex groups
-    S.label(f, .01, .80, 'f', 10); S.title(f, .045, .805, 'Factors decomposition', 7.5)
+    S.label(f, .01, .80, 'f', 10); S.title(f, .045, .805, 'Factor decomposition', 7.5)
     g = pd.read_csv(DATA/'decomposition_pooled_means.csv').set_index('Age3')
     points = pd.read_csv(DATA/'decomposition_check.csv').set_index(['indicator','comparison'])
     for j, (m, name, col, unit) in enumerate([('Pfert', 'Mineral P fertilizer', '#F29A3F', 'g P'), ('GHG', 'Greenhouse gas emissions', '#E84D50', 'kg CO$_2$e')]):
         a = S.ax(f, .115 + j * .155, .858, .11, .085); rows = []
-        for aa, bb in [('Young', 'Mid'), ('Mid', 'Elderly')]:
+        for aa, bb in [('Young', 'Mid'), ('Mid', 'Older')]:
             qa, qb = g.at[aa, 'g'], g.at[bb, 'g']; ia, ib = g.at[aa, m] / qa, g.at[bb, m] / qb
             qe, ce = (qb - qa) * (ia + ib) / 2, (ib - ia) * (qa + qb) / 2
             assert abs(qe + ce - (g.at[bb, m] - g.at[aa, m])) < 1e-9
@@ -95,10 +95,10 @@ def render(out):
         for k, (qe, ce) in enumerate(rows):
             a.barh(k + .17, ce, height=.3, color='#F4A6A0' if ce >= 0 else '#8EC9E2', ec='#555555', lw=.3)
             a.barh(k - .17, qe, height=.3, color='white' if qe >= 0 else '#8EC9E2', ec='#C0392B', lw=.5, hatch='/////')
-        a.axvline(0, color='#555555', lw=.5); a.set_yticks([0, 1], ['Young→Mid-age', 'Mid-age→Elderly'] if j == 0 else ['', ''], fontsize=5.8)
+        a.axvline(0, color='#555555', lw=.5); a.set_yticks([0, 1], ['Young→Mid', 'Mid→Older'] if j == 0 else ['', ''], fontsize=5.8)
         S.clean(a, ('bottom',)); a.tick_params(axis='x', labelsize=5.5); a.set_xlabel(unit, fontsize=5.5, labelpad=1)
         a.text(.5, 1.08, name, transform=a.transAxes, ha='center', va='bottom', color='white', fontsize=5.6, fontweight='bold', bbox=dict(boxstyle='square,pad=.25', fc=col, ec='none'))
-    hs = [Rectangle((0, 0), 1, 1, fc='#F4A6A0', ec='#555555', lw=.3, label='Composition +'), Rectangle((0, 0), 1, 1, fc='#8EC9E2', ec='#555555', lw=.3, label='Composition −'),
+    hs = [Rectangle((0, 0), 1, 1, fc='#8EC9E2', ec='#555555', lw=.3, label='Composition −'),
           Rectangle((0, 0), 1, 1, fc='white', ec='#C0392B', hatch='/////', lw=.5, label='Quantity')]
     f.legend(handles=hs, loc='upper left', bbox_to_anchor=(.39, .135), fontsize=5.3, handlelength=1.1, handleheight=.7, labelspacing=.25, borderaxespad=0)
     points.reset_index().to_csv(out/'Figure_2f_decomposition.csv',index=False)

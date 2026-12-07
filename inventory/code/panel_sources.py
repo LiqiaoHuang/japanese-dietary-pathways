@@ -8,7 +8,7 @@ GROUPS = {
     'Tuber or starchy vegetables':range(13,17),'Oil':range(76,81),'Sugar':[17],
     'Vegetables':[*range(25,39),47],'Mushrooms':[46],'Fruits':range(39,46),
     'Seasonings':range(92,99),'Snacks':range(81,86),'Beverages':[89,90,91],'Alcohol':[86,87,88],'Others':[24]}
-AGES={'20-29':'Young','30-39':'Young','40-49':'Mid','50-59':'Mid','60-69':'Elderly','70+':'Elderly'}
+AGES={'20-29':'Young','30-39':'Young','40-49':'Mid','50-59':'Mid','60-69':'Older','70+':'Older'}
 BUDGETS = {'GHG':(0.825989211,None),
            'Land':(13e12 / 7794798739 / 365,12.6e12 / 7794798739 / 365),
            'Water':(2500e9 / 7794798739 / 365,1980e9 / 7794798739 / 365),
@@ -18,7 +18,7 @@ def main():
     dest=WORK/'panel_sources'
     dest.mkdir(exist_ok=True)
     food=pd.read_csv(WORK/'results/food_contributions_2019.csv').query("Scenario == 'Original'").copy()
-    food['Gender']=food.Sex.map({'女':'Female','男':'Male'})
+    food['Sex']=food.Sex.map({'女':'Female','男':'Male'})
     food['Group']=food.Age
     food['Fine']=food.FoodID.map({i:g for g,ids in GROUPS.items() for i in ids})
     food['Age3']=food.Group.map(AGES)
@@ -28,7 +28,7 @@ def main():
         raise ValueError("Missing or duplicate product factors for origin-adjusted phosphorus")
     food['Pfert']=food.g*food.FoodID.map(src.IDEA_original_trace)
     food['Pfert_primary']=food.g*food.FoodID.map(src.identified_feed)
-    keys=['Gender','Group']
+    keys=['Sex','Group']
     tab=food.groupby(keys,as_index=False)[['g','GHG','Land','Water','Pfert','Pfert_primary']].sum()
     tab['Age3']=tab.Group.map(AGES)
     for k,(base,alt) in BUDGETS.items():
@@ -46,7 +46,7 @@ def main():
     g=g.rename(columns={'Pfert_primary':'Pfert'})
     rows=[]
     for m in ('Pfert','GHG'):
-        for a,b in [('Young','Mid'),('Mid','Elderly')]:
+        for a,b in [('Young','Mid'),('Mid','Older')]:
             qa,qb=g.at[a,'g'],g.at[b,'g']
             ia,ib=g.at[a,m]/qa,g.at[b,m]/qb
             q=(qb-qa)*(ia+ib)/2
@@ -56,12 +56,6 @@ def main():
         dest/'Figure_2_panel_f_decomposition.csv',index=False)
     pd.Series({m:v[0] for m,v in BUDGETS.items()}).to_csv(
         dest/'Figure_2_ring_references.csv',header=['ring_reference_per_person_day'])
-    s10=food.groupby(keys)[['P_water_uncorrected','P']].sum().mul(1000).reset_index()
-    s10['sex']=s10.Gender.map({'Female':'Women','Male':'Men'})
-    s10=s10.rename(columns={'Group':'age_years','P_water_uncorrected':'original_g_P_to_unspecified_water_person_day',
-                            'P':'corrected_g_P_to_unspecified_water_person_day'}).assign(NHNS_year=2019,diet='Baseline')
-    s10[['age_years','sex','NHNS_year','diet','original_g_P_to_unspecified_water_person_day',
-         'corrected_g_P_to_unspecified_water_person_day']].to_csv(dest/'Supplementary_Table_10.csv',index=False)
 
 if __name__ == '__main__':
     main()

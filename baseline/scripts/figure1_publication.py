@@ -84,7 +84,7 @@ def render(path):
         stat = text.get('data-stat')
         value = figure1.regressions.loc[text.get('data-outcome'), stat]
         label = 'R²' if stat == 'R2' else 'Slope'
-        text.text = f'{label} = {value:.2f}'
+        text.text = f'{label} = {value:.2f}'.replace('-', '\u2212')
     artwork.write(str(path), encoding='UTF-8', xml_declaration=True)
 
 

@@ -29,7 +29,7 @@ INDICATORS = [
     ('Water', 'Blue water consumption', '#43a5d0', '#edf7fa', 'water'),
     ('Pfert', 'Mineral P fertilizer', '#ef882c', '#fff3e8', 'mineral_p'),
 ]
-KEYS = pd.MultiIndex.from_product([['Female','Male'],['Young','Mid','Elderly']],names=['Gender','Age3'])
+KEYS = pd.MultiIndex.from_product([['Female','Male'],['Young','Mid','Older']],names=['Sex','Age3'])
 
 def polar(r, angle):
     t=np.deg2rad(angle)
@@ -69,7 +69,7 @@ def chart(ax, ratios, budget):
             if k>=3:
                 ax.add_patch(Wedge((0,0),outer,rlo,rhi,width=outer-BASE,fc='none',ec=matplotlib.colors.to_rgba('#342b27',.56),
                                    hatch='////',lw=0,zorder=3))
-            age={'Elderly':'Older','Mid':'Mid','Young':'Young'}[key[1]]
+            age=key[1]
             rotation=90-ang if ang<180 else 270-ang
             ax.text(*polar((BASE+outer)/2,ang),age,ha='center',va='center',rotation=rotation,
                     rotation_mode='anchor',fontsize=4.75,weight='bold',color='white',zorder=8)
@@ -98,8 +98,8 @@ def render(baseline,out):
         raise ValueError('Unexpected checksum for Figure_2_reference.png.')
     orig=Image.open(ref).convert('RGB')
     assert orig.size==(W,H)
-    ratios=pd.read_csv(baseline/'data'/'footprint_ratio_labels.csv').set_index(['Gender','Age3']).loc[KEYS]
-    totals=pd.read_csv(baseline/'data'/'baseline_footprints.csv').groupby(['Gender','Age3']).mean(numeric_only=True).loc[KEYS]
+    ratios=pd.read_csv(baseline/'data'/'footprint_ratio_labels.csv').set_index(['Sex','Age3']).loc[KEYS]
+    totals=pd.read_csv(baseline/'data'/'baseline_footprints.csv').groupby(['Sex','Age3']).mean(numeric_only=True).loc[KEYS]
     budget=pd.read_csv(baseline/'data'/'central_budgets.csv')
     for key,_,_,_,bkey in INDICATORS:
         source='Gebara' if key=='GHG' else 'Lancet'
