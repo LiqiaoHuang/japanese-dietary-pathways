@@ -53,7 +53,7 @@ def draw(pif, means, nraw, OUT):
         "pif", ["#F4FAFC", "#ABD9E9", "#74ADD1", "#2C7BB6", "#1B4F7A"]
     )
     FS = 6.5  # one text size inside all panels
-    W, Hh = 159.2, 155.5  # mm (15.92 cm wide, as Figure 1)
+    W, Hh = 160.02, 156.3  # mm (approximately 16 cm wide, as Figure 1)
     fig = plt.figure(figsize=(W / 25.4, Hh / 25.4))
     ax = fig.add_axes([0, 0, 1, 1])
     ax.set_xlim(0, W)
@@ -178,7 +178,7 @@ def draw(pif, means, nraw, OUT):
                 y,
                 f"{b:.2f}",
                 "center",
-                RED if b < 1 else "black",
+                "black",
                 "bold" if b < 1 else "normal",
             )
             for x, s in zip(xs, order):
@@ -188,7 +188,7 @@ def draw(pif, means, nraw, OUT):
                     x,
                     y,
                     s=size(v),
-                    color="#CCCCCC" if abs(v) < 2 else BLUE if v > 0 else RED,
+                    color="#CCCCCC" if abs(v) < 2 else RED if v > 0 else BLUE,
                     edgecolor="black" if ring else "none",
                     linewidth=0.8 if ring else 0,
                     zorder=3,
@@ -213,7 +213,7 @@ def draw(pif, means, nraw, OUT):
         t(x, yt, num(v), "center", weight="bold")
     yl = yt + 5.0
     for x, v, lab in [(4, 100, "+100%"), (19, 25, "+25%"), (33, -25, "−25%"), (47, -100, "−100%")]:
-        ax.scatter(x, yl, s=size(v), color=BLUE if v > 0 else RED, edgecolor="none")
+        ax.scatter(x, yl, s=size(v), color=RED if v > 0 else BLUE, edgecolor="none")
         t(x + 3.0, yl, lab)
     ax.scatter(64, yl, s=size(50), color="white", edgecolor="black", linewidth=0.8)
     t(67, yl, "Below the reference in at least 6 of 12 groups")
