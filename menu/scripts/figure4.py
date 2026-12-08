@@ -4,7 +4,7 @@ a  for each sex-age group and pathway: menu meeting the nutrition and environmen
    day (filled), only for a seven-day rotation (open), or not found (cross)
 b  seven-day menus: change in GHG, cropland, blue water and mineral P relative to the group's 2019 diet
 c  seven-day menus: change in NBS (points) and in food cost (%)
-b, c also show benchmark weekly menus that matched each group's 2019 intake by food group under the same criteria
+b, c also show comparison menus planned with each group's 2019 intake by food group as targets under the same criteria
 Source: results/day_week_by_cell.csv and results/week2019_summary.csv
 """
 import os
@@ -23,8 +23,9 @@ plt.rcParams.update({'font.family': ['Arial', 'DejaVu Sans'], 'svg.fonttype': 'n
 FS = 6.5; BLUE, RED, GREY = '#2C7BB6', '#D73027', '#9A9A9A'
 RES = Path(os.environ.get('MENU_RESULTS', HERE / 'results'))
 m = pd.read_csv(RES / 'day_week_by_cell.csv')
-bench = pd.read_csv(RES / 'week2019_summary.csv').assign(scenario='Benchmark', state='week', NE='', wk='Y')
-assert len(bench) == 12
+COMP = '2019 food groups'  # comparison menus planned with each group's 2019 food group intakes as targets
+comp = pd.read_csv(RES / 'week2019_summary.csv').assign(scenario=COMP, state='week', NE='', wk='Y')
+assert len(comp) == 12
 order = ['Ani-25', 'Ani-50', 'Ani-75', 'Ani-100', 'PSC', 'VGT', 'VGN', 'WSK', 'Flex']
 ages = ['20-29', '30-39', '40-49', '50-59', '60-69', '70+']
 groups = [('女', a) for a in ages] + [('男', a) for a in ages]
@@ -56,8 +57,9 @@ for k, (mk, mf, mc, s_, x) in enumerate([('o', 'black', 'black', 'Conditions met
     lg.plot(x + .01, .5, mk, ms=5.2 if mk == 'o' else 3.6, mfc=mf, mec=mc, mew=.8); lg.text(x + .025, .5, s_, va='center', fontsize=FS)
 
 # b, c ------------------------------------------------------------------------------------------
-ok = ['Ani-25', 'Ani-50', 'Ani-75', 'PSC', 'WSK', 'Flex', 'Benchmark']
-y = pd.concat([m[(m.wk == 'Y') & m.scenario.isin(ok)], bench], ignore_index=True)
+ok = ['Ani-25', 'Ani-50', 'Ani-75', 'PSC', 'WSK', 'Flex', COMP]
+LABEL = {COMP: '2019 food\ngroups'}  # row label split over two lines
+y = pd.concat([m[(m.wk == 'Y') & m.scenario.isin(ok)], comp], ignore_index=True)
 y['dNBS'] = y.NBS - y.NBS2019; y['dcost'] = 100 * (y.cost / y.cost2019 - 1)
 cols = [('GHG_pct', 'GHG emissions (%)'), ('Land_pct', 'Cropland (%)'), ('Water_pct', 'Blue water (%)'), ('P_pct', 'Mineral P (%)'),
         ('dNBS', 'NBS (points)'), ('dcost', 'Food cost (%)')]
@@ -77,7 +79,7 @@ for k, (c, lab) in enumerate(cols):
     a.axvline(0, color='black', lw=.6)
     a.axhline(len(ok) - 1.5, color='#9A9A9A', lw=.5, ls='--')
     a.set_ylim(len(ok) - .5, -.5); a.set_yticks(range(len(ok)))
-    a.set_yticklabels(ok if k == 0 else [], fontsize=FS)
+    a.set_yticklabels([LABEL.get(s_, s_) for s_ in ok] if k == 0 else [], fontsize=FS)
     a.set_xlabel(lab, fontsize=FS, labelpad=2); a.tick_params(labelsize=FS)
     for sp in ['top', 'right']: a.spines[sp].set_visible(False)
 axes[0].set_xlim(-25, 2); axes[1].set_xlim(-7, 1); axes[2].set_xlim(-18, 1); axes[3].set_xlim(-22, 1)
@@ -87,22 +89,22 @@ fig.text(0.008, 0.475, 'b', fontsize=10, fontweight='bold', va='top')
 fig.text(x0 + 4 * (wdt + gap) + 0.03 - 0.035, 0.475, 'c', fontsize=10, fontweight='bold', va='top')
 for ext in ['png', 'pdf', 'svg']: fig.savefig(OUT / f'Figure_4.{ext}', dpi=600)
 src = m.loc[m.scenario.isin(order), ['sex', 'age', 'scenario', 'state', 'NE', 'wk', 'NBS', 'NBS2019', 'cost', 'cost2019', 'GHG_pct', 'Land_pct', 'Water_pct', 'P_pct', 'salt_g', 'distinct_dishes', 'short']]
-src = pd.concat([src, bench[src.columns]], ignore_index=True)
+src = pd.concat([src, comp[src.columns]], ignore_index=True)
 src['sex'] = src.sex.map({'女': 'Women', '男': 'Men'})
 src.to_csv(OUT / 'Figure_4_source_data.csv', index=False, encoding='utf-8-sig')
-# Pathway menus relative to the benchmark menu of the same group (percentage points; NBS in points)
-pair = y[y.scenario != 'Benchmark'].merge(y[y.scenario == 'Benchmark'], on=['sex', 'age'], suffixes=('', '_b'))
+# Pathway menus relative to the comparison menu of the same group (percentage points; NBS in points)
+pair = y[y.scenario != COMP].merge(y[y.scenario == COMP], on=['sex', 'age'], suffixes=('', '_c'))
 rows = []
-for sc in [s_ for s_ in ok if s_ != 'Benchmark']:
+for sc in [s_ for s_ in ok if s_ != COMP]:
     g = pair[pair.scenario == sc]
     row = {'scenario': sc, 'groups': len(g)}
     for c in ['GHG_pct', 'Land_pct', 'Water_pct', 'P_pct', 'dNBS', 'dcost']:
         row[f'median_{c}'] = round(float(g[c].median()), 2)
-        row[f'median_diff_{c}'] = round(float((g[c] - g[c + '_b']).median()), 2)
-    row['groups_GHG_below_benchmark'] = int((g.GHG_pct < g.GHG_pct_b).sum())
-    row['groups_cost_below_benchmark'] = int((g.dcost < g.dcost_b).sum())
+        row[f'median_diff_{c}'] = round(float((g[c] - g[c + '_c']).median()), 2)
+    row['groups_GHG_below_comparison'] = int((g.GHG_pct < g.GHG_pct_c).sum())
+    row['groups_cost_below_comparison'] = int((g.dcost < g.dcost_c).sum())
     rows.append(row)
-b0 = y[y.scenario == 'Benchmark']
-rows.append({'scenario': 'Benchmark', 'groups': len(b0), **{f'median_{c}': round(float(b0[c].median()), 2) for c in ['GHG_pct', 'Land_pct', 'Water_pct', 'P_pct', 'dNBS', 'dcost']}})
-pd.DataFrame(rows).astype({'groups_GHG_below_benchmark': 'Int64', 'groups_cost_below_benchmark': 'Int64'}).to_csv(OUT / 'Figure_4_benchmark_differences.csv', index=False, encoding='utf-8-sig')
+c0 = y[y.scenario == COMP]
+rows.append({'scenario': COMP, 'groups': len(c0), **{f'median_{c}': round(float(c0[c].median()), 2) for c in ['GHG_pct', 'Land_pct', 'Water_pct', 'P_pct', 'dNBS', 'dcost']}})
+pd.DataFrame(rows).astype({'groups_GHG_below_comparison': 'Int64', 'groups_cost_below_comparison': 'Int64'}).to_csv(OUT / 'Figure_4_comparison_differences.csv', index=False, encoding='utf-8-sig')
 print(count.to_dict())

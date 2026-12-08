@@ -1,4 +1,4 @@
-"""Solve all one-day, week, benchmark, diagnostic and tolerance models with local factors."""
+"""Solve all one-day, week, 2019 comparison, diagnostic and tolerance models with local factors."""
 import os
 from pathlib import Path
 import subprocess

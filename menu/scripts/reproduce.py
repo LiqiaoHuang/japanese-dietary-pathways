@@ -132,9 +132,9 @@ def workbook_tables(records, cells, one_day):
     day['selection'] = day.objective.map({'costmin':'lowest cost', 'feasNE':'first found', 'envmin':'smallest largest footprint change','verified':'verified feasible menu'})
     day = day[['layer','sex','age','pathway_or_pattern','selection','breakfast','lunch','dinner','NBS','NBS2019',
                *FOOTPRINTS,'salt_g']].round(2)
-    bench = pd.read_csv(records / 'week2019_summary.csv')
-    bench = translate(bench[bench.status.isin(SUCCESS)])[[c for c in week_cols if c != 'pathway']].round(2)
-    result = {'Seven-day menus': week_days, 'Seven-day summary': week, 'Single-day menus': day, '2019 benchmark': bench}
+    comparison = pd.read_csv(records / 'week2019_summary.csv')
+    comparison = translate(comparison[comparison.status.isin(SUCCESS)])[[c for c in week_cols if c != 'pathway']].round(2)
+    result = {'Seven-day menus': week_days, 'Seven-day summary': week, 'Single-day menus': day, 'Comparison menus': comparison}
     path = records / 'sensitivity_menus.csv'
     if path.is_file():
         evidence = translate(pd.read_csv(path))
@@ -195,7 +195,7 @@ def main():
             assert n.loc[('cap_P', 'Women')].tolist() == [30, 0, 2] and n.loc[('cap_P', 'Men')].tolist() == [1, 31, 2]
         extra.to_csv(dest / 'Table_S8_sensitivity.csv', index=False)
     keys = {'Seven-day menus':['sex','age','pathway','day'], 'Seven-day summary':['sex','age','pathway'],
-            'Single-day menus':['layer','sex','age','pathway_or_pattern'], '2019 benchmark':['sex','age'],
+            'Single-day menus':['layer','sex','age','pathway_or_pattern'], 'Comparison menus':['sex','age'],
             'Sensitivity menus':['task','sex','age','pathway','day']}
     for sheet,frame in workbook_tables(records,cells,one_day).items():
         columns = keys[sheet]

@@ -7,7 +7,7 @@
   nuts      Flex with nuts and seeds (NHNS food 24) as a ninth matched group, scale 25 g/person/day, counted in the
             summed deviation bound: seven-day B and all conditions, one-day feas and feasNE
   budget    seven-day model with all conditions plus a cap on the seven-day mean GHG emissions (1.267 kg CO2e, the
-            highest benchmark covering all GHGs) or mineral P fertilizer use (Springmann et al., 5.62 g P), for every
+            highest budget covering all GHGs) or mineral P fertilizer use (Springmann et al., 5.62 g P), for every
             combination with a qualifying week
 
 The combinations are read from results/day_week_by_cell.csv and results/week_diagnose.csv. Everything else follows

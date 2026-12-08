@@ -35,4 +35,4 @@ The NHNS, household expenditure and retail price surveys publish statistical agg
 - Family Income and Expenditure Survey, 2019, and Retail Price Survey, 2019, Statistics Bureau of Japan. [FIES annual tables](https://www.e-stat.go.jp/stat-search/files?stat_infid=000031909558) · [Retail Price Survey](https://www.e-stat.go.jp/stat-search/files?page=1&layout=datalist&lid=000001246839)
 - Ministry of Health, Labour and Welfare. Dietary Reference Intakes for Japanese, 2025. The published table uses the age-harmonized reference values in this module.
 - Gebara et al. (2025), food-sector allocation and daily budgets. [Nature Food](https://doi.org/10.1038/s43016-025-01133-y)
-- Willett et al. (2019) and Springmann et al. (2018), food-production benchmarks. [The Lancet](https://doi.org/10.1016/S0140-6736(18)31788-4) · [Nature](https://doi.org/10.1038/s41586-018-0594-0)
+- Willett et al. (2019) and Springmann et al. (2018), food production budgets. [The Lancet](https://doi.org/10.1016/S0140-6736(18)31788-4) · [Nature](https://doi.org/10.1038/s41586-018-0594-0)
